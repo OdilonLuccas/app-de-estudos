@@ -17,6 +17,19 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -yqq nsis && ./windows/montar-pacote.sh
       - uses: actions/upload-artifact@v4
         with: { name: instalador, path: dist/*.exe }
+  docker:
+    name: Docker
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up -d --build --wait
+      - run: |
+          curl -sf http://localhost:8095/ | grep -q 'App de estudos'
+          curl -sf -X POST -H 'content-type: application/json' -d '{"nome":"Lia"}' http://localhost:8095/api/perfis > /dev/null
+          docker compose down && docker compose up -d --wait
+          curl -sf http://localhost:8095/api/perfis | grep -q Lia
+          test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: exemplo.com' http://localhost:8095/api/perfis)" = 403
   telas-windows:
     name: Telas no Windows
     runs-on: windows-latest

@@ -24,7 +24,7 @@ let ultima = { em: 0, v: null }; async function novidade() {
 const FONTES = { google: (q) => 'https://news.google.com/rss/search?hl=pt-BR&gl=BR&ceid=BR:pt-419&q=' + encodeURIComponent(q), g1: () => 'https://g1.globo.com/rss/g1/concursos-e-emprego/', educacao: () => 'https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml', cert: () => 'https://www.cert.br/rss/certbr-rss.xml' };
 const erro = (status, msg) => Object.assign(new Error(msg), { status });
 
-export function criar({ porta = 8095, dados = process.platform === 'win32' ? path.join(process.env.APPDATA, 'AppEstudos') : path.join(os.homedir(), '.local/share/app-estudos'), portaCelular = 8096 } = {}) {
+export function criar({ porta = 8095, dados = process.platform === 'win32' ? path.join(process.env.APPDATA, 'AppEstudos') : path.join(os.homedir(), '.local/share/app-estudos'), portaCelular = 8096, escuta = '127.0.0.1', materiais = os.homedir() } = {}) { // escuta e materiais só mudam no Docker
   const pasta = path.join(dados, 'perfis'), copias = path.join(dados, 'copias'), lixeira = path.join(dados, 'lixeira');
   for (const p of [pasta, copias, lixeira]) fs.mkdirSync(p, { recursive: true, mode: 0o700 });
   const chaves = new Map(), bilhetes = new Map(), guardadas = new Map(); let celular = null;
@@ -84,7 +84,7 @@ export function criar({ porta = 8095, dados = process.platform === 'win32' ? pat
       x.versao++; gravar(x); return publico(x);
     }
     if (sub === 'pastas' && m === 'GET') { // para escolher a pasta dos materiais
-      const p = path.resolve(busca.get('p') || os.homedir());
+      const p = path.resolve(busca.get('p') || materiais);
       try { return { pasta: p, acima: path.dirname(p), pastas: fs.readdirSync(p, { withFileTypes: true }).filter((x) => x.isDirectory() && !x.name.startsWith('.')).map((x) => x.name).sort((a, b) => a.localeCompare(b, 'pt', { numeric: true })) }; } catch { throw erro(404, 'Não consegui abrir esta pasta'); }
     }
     if (sub === 'biblioteca' && m === 'GET') {
@@ -138,9 +138,10 @@ export function criar({ porta = 8095, dados = process.platform === 'win32' ? pat
     } catch (e) { if (!e.status) console.error(e); mandar(e.status || 500, JSON.stringify({ erro: e.status ? e.message : 'Algo deu errado' }), TIPOS['.json']); }
   });
   srv.on('close', () => { celular?.fechar(); textos.fechar(); });
-  return new Promise((ok, ruim) => srv.once('error', ruim).listen(porta, '127.0.0.1', () => ok(srv)));
+  return new Promise((ok, ruim) => srv.once('error', ruim).listen(porta, escuta, () => ok(srv)));
 }
 if (process.argv[1] && fs.realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const s = await criar({ porta: +process.env.PORTA || 8095, ...(process.env.DADOS && { dados: process.env.DADOS }) });
+  const s = await criar({ porta: +process.env.PORTA || 8095, ...(process.env.DADOS && { dados: process.env.DADOS }), ...(process.env.ESCUTA && { escuta: process.env.ESCUTA }), ...(process.env.MATERIAIS && { materiais: process.env.MATERIAIS }) });
+  for (const x of ['SIGTERM', 'SIGINT']) process.once(x, () => { s.close(() => process.exit()); s.closeAllConnections(); setTimeout(() => process.exit(), 3000).unref(); });
   console.log('App de estudos em http://localhost:' + s.address().port);
 }

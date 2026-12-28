@@ -85,10 +85,21 @@ cd app-de-estudos
 
 **Windows:** baixe o instalador em [Releases](https://github.com/OdilonLuccas/app-de-estudos/releases/latest). Ele traz tudo o que precisa. Como não tem assinatura paga, o Windows pode mostrar um aviso antes de abrir.
 
+**Docker**, para quem já usa:
+
+```bash
+git clone https://github.com/OdilonLuccas/app-de-estudos.git
+cd app-de-estudos
+MATERIAIS=/pasta/dos/seus/pdfs docker compose up -d
+```
+
+Abra `http://localhost:8095`. Na Biblioteca, os seus arquivos aparecem em `/materiais`, só para leitura. Os perfis ficam no volume `dados` e continuam lá quando você atualiza. Para usar outra porta, ponha `PORTA=8100` antes do comando. Só o próprio computador acessa: não abra o app para a internet. A conexão com o celular não funciona pelo Docker.
+
 | Sistema | Situação |
 |---|---|
 | Linux | Testado e em uso (Debian 13) |
-| Windows | Instalador pronto, **ainda sem teste em um Windows de verdade** |
+| Windows | Instalador testado do começo ao fim em Windows, a cada mudança |
+| Docker | Testado no Linux |
 | Android | Versão antiga no código, ainda não publicada |
 
 ## Antes de confiar no conteúdo

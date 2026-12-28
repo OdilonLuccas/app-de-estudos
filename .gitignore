@@ -1,3 +1,5 @@
 desenho/
 dist/
 node_modules/
+materiais/
+.env

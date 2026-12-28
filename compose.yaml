@@ -1,0 +1,21 @@
+# docker compose up -d   e abra http://localhost:8095
+services:
+  estudos:
+    build: .
+    image: app-de-estudos
+    container_name: app-de-estudos
+    restart: unless-stopped
+    environment:
+      PORTA: ${PORTA:-8095}
+    ports:
+      # Só este computador acessa. O app não foi feito para ficar aberto na internet.
+      - "127.0.0.1:${PORTA:-8095}:${PORTA:-8095}"
+    volumes:
+      - dados:/dados
+      # Pasta dos seus PDFs e áudios, só para leitura.
+      - "${MATERIAIS:-./materiais}:/materiais:ro"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  dados:

@@ -1,0 +1,7 @@
+// EXEMPLO. Perguntas ligadas às aulas de um curso seu: "## começo do nome da aula", "~ tela do laboratório", "Q pergunta | certa | errada | errada | errada :: explicação", "! aviso sobre algo do material"
+## Aula 43 - Arquitetura TCP-IP
+~ viagem:local
+Q Para que serve o ARP? | Descobrir o endereço MAC a partir do IP | Descobrir o IP a partir do nome do site | Escolher a melhor rota na internet | Dividir pacotes grandes em partes :: O pacote IP viaja dentro de um quadro Ethernet, que precisa do MAC de destino.
+Q Como o pedido ARP é enviado na rede local? | Em broadcast, para todos | Direto para o servidor DNS | Só para o roteador | Em multicast para os switches :: Quem pergunta ainda não sabe o MAC, então precisa falar com todos.
+Q No pedido ARP (REQUEST), qual campo ainda está vazio? | O MAC do destino | O IP do destino | O MAC de quem pergunta | O IP de quem pergunta :: É justamente o que se quer descobrir. A resposta (REPLY) traz esse dado.
+! Exemplo de aviso: o RARP serve para a máquina descobrir o <b>próprio</b> IP, e não o de outra.

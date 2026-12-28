@@ -1,0 +1,49 @@
+## fac-1
+= Comece pelo incômodo :: O que no trabalho ou no curso dá errado sempre? Daí sai um tema com sentido para você.
+= Recorte :: Diminua com três perguntas: <b>quem, onde e quando</b>. "Segurança" vira "phishing em um hospital, em 2026".
+= Pergunta, objetivo e justificativa :: Pergunta: o que quero saber. Objetivo: o que vou fazer. Justificativa: por que importa.
+E Transforme "computação em nuvem" em um problema de pesquisa. :: Quem? Pequenas empresas | O quê? O custo de sair do servidor próprio | Onde e quando? Em Sergipe, nos últimos 2 anos | Resposta: a mudança para a nuvem reduziu o custo de TI de pequenas empresas de Sergipe?
+! Se a resposta é só sim ou não, sem dado para medir, reescreva a pergunta.
+Q Delimitar o tema significa: | reduzir a quem, onde e quando | aumentar o número de páginas | trocar de orientador | escolher a capa :: O recorte deixa o trabalho possível.
+Q Os objetivos específicos são: | etapas para chegar ao objetivo geral | resultados já prontos | opiniões do autor | a lista de autores :: Cada um costuma virar uma seção.
+Q A parte que explica por que o trabalho importa é a: | justificativa | metodologia | referência | hipótese :: Mostra o valor prático e acadêmico.
+## fac-2
+= Pelo caminho :: Bibliográfica, documental, de campo, estudo de caso, experimental.
+= Pelo tipo de dado :: <b>Quantitativa</b> mede. <b>Qualitativa</b> interpreta. A mista usa as duas.
+= Pelo objetivo :: Exploratória conhece um assunto novo. Descritiva mostra como é. Explicativa busca a causa.
+= Escolher :: Pergunte: que dado eu consigo mesmo obter no meu prazo?
+E Você quer entender por que colegas não usam a senha forte. Que método cabe? :: A pergunta é "por quê", sobre motivos | Entrevistas mostram motivos | Poucas pessoas, mais fundo | Resposta: qualitativa, com entrevistas
+! Pesquisa com pessoas pode exigir aprovação do Comitê de Ética <b>antes</b> de coletar dados.
+Q Analisar leis e relatórios sem tratamento de outros autores é pesquisa: | documental | bibliográfica | experimental | de opinião :: A bibliográfica usa livros e artigos já analisados.
+Q Pesquisa que busca a causa de um fato é: | explicativa | exploratória | descritiva | documental :: Ela responde ao porquê.
+Q Entrevistar pessoas para o TCC pode exigir: | aprovação em Comitê de Ética | registro em cartório | patente | autorização da ABNT :: Consulte o orientador antes de começar.
+## fac-3
+= Direta :: As palavras exatas do autor. Curta, até 3 linhas: entre aspas, no texto. Longa: recuo, letra menor, sem aspas.
+= Indireta :: A ideia com suas palavras. Precisa de autor e ano. A página é opcional.
+= Citação de citação :: Você leu Silva dentro do livro de Souza. Use <b>apud</b>, só quando não achar o original.
+= Forma atual :: Desde 2023, o nome entre parênteses vai só com a inicial maiúscula: (Silva, 2024, p. 10).
+E Transforme em citação indireta: "O phishing explora a pressa das pessoas" (Lima, 2025, p. 8). :: Entenda a ideia: a pressa facilita o golpe | Escreva do seu jeito | Dê o crédito | Resposta: Segundo Lima (2025), o golpe funciona melhor com quem está com pressa
+! Trocar três palavras por sinônimos ainda é plágio se não houver crédito.
+Q Pela norma de 2023, a forma entre parênteses é: | (Silva, 2024) | (SILVA, 2024) | (silva 2024) | [Silva: 2024] :: A NBR 10520 deixou de usar tudo em maiúsculas.
+Q O termo "apud" indica: | citação de citação | tradução livre | grifo do autor | obra sem data :: Significa "citado por".
+Q Uma citação indireta deve trazer: | autor e ano | aspas e página | só o título | recuo de 4 cm :: Não leva aspas, pois as palavras são suas.
+## fac-4
+= Livro :: SOBRENOME, Nome. <b>Título</b>. Edição. Cidade: Editora, ano.
+= Artigo :: SOBRENOME, Nome. Título do artigo. <b>Nome da revista</b>, cidade, volume, número, páginas, ano.
+= Site :: Autor ou entidade. <b>Título</b>. Ano. Disponível em: endereço. Acesso em: dia mês ano.
+= Forma :: Alinhada à esquerda, espaço simples, uma linha em branco entre elas.
+E Monte a referência: livro "Redes", de Ana Costa, 2ª edição, editora Alfa, São Paulo, 2024. :: Sobrenome primeiro: COSTA, Ana. | Título em destaque e edição: Redes. 2. ed. | Local, editora e ano: São Paulo: Alfa, 2024. | Resposta: COSTA, Ana. Redes. 2. ed. São Paulo: Alfa, 2024.
+! Programas ajudam, mas erram. Confira cada referência gerada por gerador ou IA: ela pode nem existir.
+Q Na referência de artigo, o destaque vai para: | o nome da revista | o título do artigo | o autor | o ano :: No livro, o destaque é no título.
+Q As referências ficam alinhadas: | à esquerda | no centro | à direita | justificadas com recuo :: Com espaço simples entre as linhas.
+Q Uma IA sugeriu uma referência. O certo é: | conferir se a obra existe e abrir a fonte | copiar direto | trocar o ano | citar a IA como autora do livro :: IAs podem inventar títulos.
+## fac-5
+= Tempo :: Para 15 minutos, cerca de 10 slides. Metade do tempo vai para método e resultados.
+= Slide :: Um título que já diz a conclusão. Uma imagem ou três linhas. Letra grande.
+= Fala :: Ensaie em voz alta, com relógio, duas vezes. Leve o começo decorado: ajuda no nervosismo.
+= Perguntas :: Ouça até o fim, repita com suas palavras e responda curto.
+E Um slide tem o título "Resultados" e 12 linhas. Como melhorar? :: Qual é a descoberta principal? | Ponha no título: "Treino reduziu cliques pela metade" | Deixe só o gráfico | Resposta: o resto você fala
+! Não leia o slide. A banca lê mais rápido do que você fala.
+Q O melhor título de slide é: | Treino reduziu cliques pela metade | Resultados | Gráfico 1 | Continuação :: Ele já entrega a conclusão.
+Q Para 15 minutos, um bom número de slides é cerca de: | 10 | 40 | 60 | 2 :: Pouco mais de um minuto em cada.
+Q Diante de uma pergunta longa da banca, o melhor é: | repetir com suas palavras e responder curto | interromper | ler o slide | pedir para pular :: Você ganha tempo e mostra que entendeu.

@@ -1,0 +1,10 @@
+// EXEMPLO. Treino para as provas de um curso seu: "## começo do nome da disciplina", "Q número da aula | pergunta | certa | errada | errada | errada :: explicação"
+## Fundamentos de Sistemas Operacionais
+Q 1 | Qual é o papel do núcleo (kernel)? | Controlar o acesso dos programas ao hardware | Editar textos, planilhas e apresentações | Desenhar só os ícones | Navegar na internet :: Ele gerencia processos, memória, arquivos e dispositivos.
+Q 5 | Qual a diferença entre programa e processo? | Processo é o programa em execução | Programa é o processo em execução | Processo é o arquivo no disco | Não há diferença :: O mesmo programa pode gerar vários processos.
+Q 12 | Um processo espera a leitura do disco. Em que estado está? | Bloqueado | Pronto | Em execução | Terminado :: Quando a leitura acaba, ele volta para pronto e disputa a CPU.
+Q 13 | O que as threads de um mesmo processo compartilham? | A memória do processo | A pilha de cada uma | Os registradores | Nada :: Cada uma tem sua pilha e seus registradores. Por isso a troca entre elas é mais leve.
+Q 15 | O que a exclusão mútua evita? | Dois processos na região crítica ao mesmo tempo | Dois usuários com o mesmo nome no sistema | A falta de espaço em disco | O desligamento da máquina :: Semáforos e mutex servem para isso.
+Q 18 | Como funciona o escalonamento Round Robin? | Cada processo roda por uma fatia de tempo | O processo mais curto roda até o fim | O mais antigo roda até o fim | O maior roda primeiro :: Fatia muito pequena gera trocas demais. Muito grande, demora a responder.
+Q 27 | O que acontece em uma falta de página (page fault)? | A página pedida não está na RAM e é buscada | O disco perde um arquivo e avisa o usuário | A impressora fica sem papel | O programa é apagado :: É normal na memória virtual. Em excesso, o sistema fica lento (thrashing).
+Q 34 | Um hipervisor tipo 1 roda: | direto sobre o hardware | dentro do navegador | sobre um sistema comum, como aplicativo | só em celulares :: VMware ESXi é tipo 1. VirtualBox é tipo 2, pois roda sobre outro sistema.

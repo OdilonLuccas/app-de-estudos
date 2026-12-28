@@ -1,0 +1,121 @@
+## enf-1
+= O que se mede :: São cinco medidas: <b>temperatura, pulso, respiração, pressão arterial e saturação de oxigênio</b>. A dor costuma ser avaliada junto.
+= Antes de medir :: Deixe a pessoa descansar alguns minutos, sentada e com o braço apoiado na altura do coração. Conversa, bexiga cheia e esforço alteram a pressão.
+= Como contar :: Conte o pulso por <b>1 minuto inteiro</b> se estiver irregular. Conte a respiração sem avisar, porque a pessoa muda o ritmo quando percebe.
+E Repouso: pulso 112, respiração 24, saturação 91%. O que chama atenção? :: Pulso acima de 100: taquicardia | Respiração acima de 20: taquipneia | Saturação abaixo de 95% | Resposta: avaliar a pessoa, comunicar logo e registrar com horário
+! Um número sozinho não fecha a avaliação. Quem tem doença pulmonar crônica pode ter outra meta de saturação.
+~ sinais vitais; pressão arterial; frequência cardíaca; saturação
+Q Por que contar a respiração sem avisar a pessoa? | Porque ela pode mudar o ritmo sem querer | Porque é proibido avisar | Porque o relógio não funciona | Porque a pressão sobe no mesmo instante :: A respiração pode ser controlada pela vontade.
+## enf-2
+= Por que importa :: As mãos levam microrganismos de uma pessoa para outra. Muita infecção no serviço de saúde começa assim.
+= Os 5 momentos :: Dois são <b>antes</b>: tocar o paciente e fazer procedimento limpo. Três são <b>depois</b>: risco com fluidos, tocar o paciente e tocar o que está perto dele.
+= Álcool ou sabão :: Álcool a 70% serve quando as mãos parecem limpas, por 20 a 30 segundos. Água e sabão quando há sujeira visível, de 40 a 60 segundos.
+E Você vai trocar um curativo. Em que horas higienizar? :: Antes de tocar o paciente | Antes do procedimento limpo e de calçar as luvas | Depois de tirar as luvas | Resposta: nas três, porque a luva pode furar e contamina ao ser retirada
+! A luva não substitui a higiene. Trocar de luva entre pacientes sem higienizar as mãos é erro.
+~ higiene das mãos; higienização; infecção; precaução
+Q Qual dos momentos protege principalmente o paciente? | Antes de procedimento limpo | Após tocar o paciente | Após risco com fluidos | Após tocar superfícies próximas :: Os momentos "antes" protegem o paciente. Os "depois" protegem você e o ambiente.
+## enf-3
+= Conferir :: Confira paciente, medicamento, dose, via e hora. Depois, <b>registre</b>. Pergunte sobre alergias antes.
+= A conta das gotas :: Em macrogotas: <b>volume ÷ (3 × horas)</b>. O 3 vem de 60 minutos ÷ 20 gotas. Em microgotas por minuto: <b>volume ÷ horas</b>.
+= A regra de três :: Escreva o que há no frasco e, embaixo, o que foi prescrito, com as mesmas unidades.
+E Prescrição: 250 mg. Frasco: 500 mg em 10 mL. Quantos mL? :: Escreva 500 mg para 10 mL | Embaixo, 250 mg para x mL | x = 250 × 10 ÷ 500 | Resposta: 5 mL
+! Dose estranha, letra ilegível ou dúvida: pare e confirme com quem prescreveu. Este conteúdo é para estudo e não substitui o protocolo do serviço.
+~ administração de medicamentos; gotejamento; dose; prescrição
+Q Em microgotas, 240 mL em 8 horas são: | 30 microgotas por minuto | 10 microgotas por minuto | 80 microgotas por minuto | 60 microgotas por minuto :: 240 ÷ 8 = 30. Em macrogotas seriam 10.
+## enf-4
+= Para que serve :: O processo organiza o raciocínio e deixa registrado o porquê de cada cuidado.
+= As etapas :: <b>Avaliação</b> colhe dados. <b>Diagnóstico</b> interpreta. <b>Planejamento</b> define resultado e prescrição. <b>Implementação</b> executa. <b>Evolução</b> confere.
+= Quem faz :: Toda a equipe participa. Diagnóstico e prescrição de enfermagem cabem ao <b>enfermeiro</b>. O técnico executa e anota.
+E Idoso acamado, pele do sacro avermelhada. Como aplicar? :: Avaliação: examinar a pele e aplicar Braden | Diagnóstico: risco de lesão por pressão | Planejamento e implementação: mudar de posição e hidratar a pele | Resposta: na evolução, conferir se a pele melhorou e ajustar o plano
+! Não confunda: o diagnóstico médico nomeia a doença. O de enfermagem descreve a resposta da pessoa.
+~ processo de enfermagem; sistematização da assistência; diagnóstico de enfermagem
+@ Resolução Cofen nº 736/2024 | https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/ | 28/12/2026
+Q Qual sequência está certa? | Avaliação, diagnóstico, planejamento, implementação, evolução | Diagnóstico, avaliação, evolução, planejamento, implementação | Planejamento, avaliação, diagnóstico, evolução, implementação | Implementação, diagnóstico, avaliação, planejamento, evolução :: Primeiro conhecer, depois nomear, planejar, fazer e conferir.
+## enf-5
+= Por que aparece :: Pressão, atrito, umidade, má nutrição e pouca mobilidade somam forças contra a pele.
+= Os estágios :: 1: pele inteira, vermelhidão que não some. 2: perda parcial ou bolha. 3: aparece gordura. 4: aparece músculo, tendão ou osso. Coberta por tecido morto: <b>não classificável</b>.
+= Prevenir :: Mude a posição conforme o plano, em geral <b>a cada 2 horas</b> no leito. Alivie os calcanhares, cuide da umidade e da alimentação.
+E Bolha com líquido claro no calcanhar. Qual estágio? :: A pele não está mais íntegra | Não se vê gordura | A perda é parcial | Resposta: estágio 2
+! Não massageie área avermelhada sobre osso. Isso pode piorar a lesão.
+~ lesão por pressão; escala de Braden; mudança de decúbito
+Q Ferida com gordura visível, sem músculo nem osso aparente: | estágio 3 | estágio 1 | estágio 2 | estágio 4 :: No estágio 4 aparecem músculo, tendão ou osso.
+## art-1
+= Descrever :: Diga o que está ali, sem opinar: pessoas, objetos, cores, luz e lugar. Demore um minuto olhando.
+= Analisar :: Veja como foi feito. Para onde o olho vai primeiro? As linhas são retas ou agitadas? A luz vem de onde?
+= Interpretar :: Junte com a época, o autor e o título. Só então diga o que a obra pode significar.
+E Pintura com figura pequena, céu imenso e cores frias. O que dizer? :: Descrever: pessoa sozinha diante do céu | Analisar: contraste de tamanho e tons frios | Interpretar: a composição diminui a pessoa | Resposta: sugere solidão ou a força da natureza
+! "Gostei" não é análise. Diga o que na imagem causou a sensação.
+~ composição visual; linguagem visual; elementos da arte
+Q "As linhas diagonais dão movimento" é uma frase de: | análise | descrição | opinião | biografia :: Ela explica o efeito de uma escolha do artista.
+## art-2
+= O contexto :: Cidades italianas ricas, como <b>Florença</b>, e famílias como os Médici pagavam artistas. É o mecenato.
+= As novidades :: Perspectiva com ponto de fuga, estudo do corpo e uso da tinta a óleo.
+= Os nomes :: <b>Leonardo</b>: Mona Lisa e A Última Ceia. <b>Michelangelo</b>: Davi e Capela Sistina. <b>Rafael</b>: A Escola de Atenas.
+E Por que A Última Ceia é renascentista? :: As linhas da sala convergem para a cabeça de Cristo | Os apóstolos formam grupos equilibrados | Cada rosto mostra uma emoção | Resposta: une perspectiva, ordem e interesse pelo humano
+! Tema religioso não quer dizer medieval. O Renascimento pintou muitos, mas com outra forma.
+~ Renascimento; perspectiva; humanismo; Leonardo da Vinci
+Q O que era o mecenato? | Pessoas ricas pagando artistas | Uma técnica de pintura | Uma lei contra imagens | Um tipo de escultura :: Os Médici, de Florença, são o exemplo mais citado.
+## art-3
+= O contexto :: A Igreja Católica reagia à Reforma Protestante e queria imagens que emocionassem.
+= A forma :: Diagonais, corpos em movimento, luz forte contra fundo escuro e muito ornamento.
+= No Brasil :: Chegou forte no século XVIII, com o ouro de <b>Minas Gerais</b>. Destaques: Aleijadinho na escultura e Mestre Ataíde na pintura.
+E Compare o Davi de Michelangelo com o de Bernini. :: Michelangelo: parado, antes da luta | Bernini: corpo torcido, lançando a pedra | Um é calma, o outro é ação | Resposta: o primeiro é renascentista, e o segundo é barroco
+! O Barroco brasileiro é mais tardio que o europeu. Não erre o século.
+~ Barroco; Aleijadinho; claro-escuro; Contrarreforma
+Q O auge do Barroco mineiro está ligado: | ao ciclo do ouro | ao ciclo do café | à industrialização | à chegada da fotografia :: O ouro pagou igrejas e artistas no século XVIII.
+## art-4
+= O que mudou :: A tinta em tubo facilitou pintar na rua. A fotografia já registrava a realidade, e o pintor ficou livre para outra busca.
+= A técnica :: Pinceladas curtas, cores lado a lado e sombras coloridas, em vez de preto.
+= Os nomes :: Monet, Renoir, Degas, Pissarro e <b>Berthe Morisot</b>. Depois vêm os pós-impressionistas: Van Gogh, Cézanne e Gauguin.
+E Um quadro mostra um lago com manchas de cor, quase sem contorno. Como identificar? :: O tema é simples, sem história heroica | A pincelada aparece | O reflexo e a luz são o centro | Resposta: características impressionistas, como nas Ninfeias de Monet
+! Impressionismo não é Expressionismo. O primeiro registra a luz, e o segundo deforma para mostrar emoção.
+~ Impressionismo; Monet; pós-impressionismo
+Q Qual fator ajudou a pintura ao ar livre? | A tinta vendida em tubos | O fim da fotografia | A proibição de ateliês | A invenção do cinema :: O material ficou fácil de carregar.
+## art-5
+= Antes de 22 :: Em 1917, a exposição de <b>Anita Malfatti</b> recebeu uma crítica dura de Monteiro Lobato e uniu os modernistas.
+= A Semana :: De 13 a 17 de fevereiro de 1922, no Theatro Municipal de São Paulo, houve música, poesia e artes visuais. Parte do público vaiou.
+= Depois :: Vieram o Manifesto Antropófago, em 1928, e uma fase mais social, com <b>Portinari</b>.
+E Por que o Abaporu é antropófago? :: Usa ideias vindas da arte europeia | Traz cacto, sol e cores brasileiras | Deforma o corpo de propósito | Resposta: "devora" o que vem de fora e cria algo próprio
+! Tarsila não esteve na Semana de 1922. É pegadinha comum.
+~ Semana de Arte Moderna; Modernismo; Tarsila do Amaral; antropofagia
+Q Onde aconteceu a Semana de 22? | No Theatro Municipal de São Paulo | No Theatro Municipal do Rio | No MASP | Em Ouro Preto :: O MASP só seria fundado em 1947.
+## prg-1
+= Guardar :: <b>idade = 30</b> guarda 30 com o nome idade. Depois, use o nome no lugar do número.
+= Os tipos :: Texto vai entre aspas: "Ana". Inteiro: 30. Decimal usa ponto: 1.75. Lógico: True ou False.
+= Converter :: Texto não soma como número. Em Python, <b>int("30")</b> vira o número 30.
+E Peça dois números e some, em Python. :: a = int(input("Primeiro: ")) | b = int(input("Segundo: ")) | print(a + b) | Resposta: sem o int, "2" e "3" virariam "23"
+! O nome diferencia maiúsculas: Idade e idade são duas variáveis em Python.
+~ variáveis; tipos de dados; Python
+Q Depois de x = 5 e x = x + 1, quanto vale x? | 6 | 5 | 1 | Erro :: Primeiro calcula o lado direito, 5 + 1. Depois guarda.
+## prg-2
+= Se, senão :: <b>if</b> testa. <b>else</b> é o que sobra. Em Python, o recuo mostra o que está dentro.
+= Vários casos :: Com <b>elif</b>, o programa para no primeiro que for verdadeiro. Por isso a ordem importa.
+= Juntar condições :: <b>and</b> exige as duas. <b>or</b> aceita uma. <b>not</b> inverte.
+E Nota 7 ou mais passa, de 5 a 6,9 recupera, abaixo reprova. :: if nota >= 7: aprovado | elif nota >= 5: recuperação | else: reprovado | Resposta: teste 7, 6.9, 5 e 4.9, que são os limites
+! Se você testar nota >= 5 primeiro, quem tirou 9 cai em recuperação.
+~ estrutura condicional; if; else; operadores lógicos
+Q Num if seguido de vários elif, quantos blocos são executados? | No máximo um | Todos os verdadeiros | Sempre dois | Nenhum :: Achou um verdadeiro, pula os outros.
+## prg-3
+= Percorrer :: <b>for nome in nomes:</b> passa por cada item da lista, do primeiro ao último.
+= Enquanto :: <b>while tentativas < 3:</b> repete enquanto for verdade. Algo lá dentro precisa mudar a condição.
+= Acumular :: Comece com <b>total = 0</b> antes do laço e some dentro dele.
+E Some os números de 1 a 5. :: total = 0 | for i in range(1, 6): | total = total + i, dentro do laço | Resposta: 15
+! Se total = 0 ficar dentro do laço, ele zera a cada volta.
+~ laço de repetição; for; while
+Q O que falta em "i = 0; while i < 3: print(i)"? | Aumentar o i dentro do laço | Um segundo print | Trocar 3 por 0 | Apagar o i :: Sem mudar o i, o laço nunca acaba.
+## prg-4
+= Criar e chamar :: <b>def dobro(n): return n * 2</b> cria. <b>dobro(4)</b> chama e vale 8.
+= Uma tarefa :: Boa função faz uma coisa só e tem nome de ação: calcular_total, enviar_email.
+= Testar :: Chame com casos simples e com os estranhos: zero, vazio, negativo.
+E Faça uma função que calcula 10% de desconto. :: def com_desconto(preco): | return preco * 0.9 | print(com_desconto(50)) | Resposta: 45.0
+! Mostrar com print não devolve. Quem chamou recebe None e a conta seguinte quebra.
+~ funções; parâmetros; retorno; escopo
+Q Em def soma(a, b), a chamada soma(2, 3) faz: | a valer 2 e b valer 3 | a valer 3 e b valer 2 | a e b valerem 5 | um laço de 2 a 3 :: Os valores entram na ordem em que foram escritos.
+## prg-5
+= Os três lugares :: Seus arquivos, a <b>área de preparação</b> (git add) e o <b>histórico</b> (git commit).
+= Branch e merge :: Crie uma linha com <b>git switch -c nova-tela</b>. Quando ficar pronta, junte com <b>git merge</b>.
+= Boa mensagem :: Diga o que mudou: "Corrige cálculo do frete". "Ajustes" não ajuda ninguém depois.
+E Corrigir um erro sem mexer na versão principal. :: git switch -c corrige-login | alterar e testar o arquivo | git add login.py e git commit -m "Corrige login vazio" | Resposta: git push -u origin corrige-login e abrir um pull request
+! Nunca grave senhas no repositório. Mesmo apagadas depois, elas continuam no histórico.
+~ Git; GitHub; controle de versão; branch
+Q Qual comando mostra o que mudou e o que está preparado? | git status | git push | git clone | git init :: Use sempre antes do commit.

@@ -1,0 +1,183 @@
+## mtm-1
+= Pense em uma conta de luz :: Existe um valor fixo e um valor que cresce com o uso. Toda situação assim é função do 1º grau: <b>f(x) = ax + b</b>.
+= O que cada letra faz :: <b>b</b> é o começo, quando x é zero. <b>a</b> é quanto muda a cada passo. Se a é positivo, a reta sobe. Se é negativo, desce.
+= Achar a e b com dois pontos :: a é a mudança em y dividida pela mudança em x. Depois troque um ponto na conta e ache b.
+E Com 2 kg de encomenda paga-se R$ 16. Com 5 kg, R$ 25. Quanto custa 10 kg? :: a = (25 − 16) ÷ (5 − 2) = 3 | b = 16 − 3 × 2 = 10 | f(x) = 3x + 10 | Resposta: 3 × 10 + 10 = R$ 40
+! Dobrar x não dobra o preço quando existe valor fixo. Regra de três só funciona se b é zero.
+Q Uma reta passa por (0, 4) e (2, 10). A função é: | f(x) = 3x + 4 | f(x) = 4x + 3 | f(x) = 2x + 4 | f(x) = 6x + 4 :: b = 4 e a = (10 − 4) ÷ 2 = 3.
+Q Plano A: R$ 20 fixos mais R$ 2 por hora. Plano B: R$ 4 por hora. Com quantas horas custam o mesmo? | 10 | 5 | 8 | 20 :: 20 + 2x = 4x, então 2x = 20.
+Q Uma vela de 20 cm perde 2 cm por hora. Sua altura após x horas é: | 20 − 2x | 2x − 20 | 20 + 2x | 18x :: Começa em 20 e diminui 2 a cada hora.
+## mtm-2
+= A forma :: O caminho de uma bola jogada para cima é uma parábola. A fórmula é <b>f(x) = ax² + bx + c</b>, com a diferente de zero.
+= Raízes :: São os pontos onde ela toca o chão, f(x) = 0. Use delta = b² − 4ac e x = (−b ± √delta) ÷ 2a.
+= Vértice :: É o ponto mais alto ou mais baixo. O x do vértice fica <b>no meio das raízes</b>, em −b ÷ 2a.
+E O lucro é L(x) = −x² + 10x − 16. Quantas vendas dão o maior lucro, e qual é ele? :: x do vértice = −10 ÷ −2 = 5 | L(5) = −25 + 50 − 16 | Resposta: 5 vendas, com lucro de 9
+! Pergunta "para qual valor" pede o x. Pergunta "qual o máximo" pede o y. Leia de novo antes de marcar.
+Q As raízes de uma parábola são 2 e 8. O x do vértice é: | 5 | 10 | 6 | 3 :: Fica no meio: (2 + 8) ÷ 2.
+Q O delta de x² − 6x + 9 = 0 vale: | 0 | 36 | 72 | −36 :: 36 − 36 = 0, então há uma raiz só, x = 3.
+Q Em f(x) = 2x² − 8, as raízes são: | 2 e −2 | 4 e −4 | 8 e −8 | 0 e 4 :: 2x² = 8, x² = 4.
+## mtm-3
+= Área é cobrir :: Retângulo: base × altura. Triângulo é metade disso. Trapézio: soma das bases × altura ÷ 2. Círculo: π × r².
+= Volume é encher :: Prisma e cilindro: área da base × altura. Pirâmide e cone: o mesmo, dividido por 3.
+= Unidades :: 1 m = 100 cm, mas 1 m² = <b>10.000</b> cm² e 1 m³ = 1.000 litros. 1 litro = 1.000 cm³.
+= Escala :: Se o lado dobra, a área fica 4 vezes maior e o volume, 8 vezes.
+E Uma piscina redonda tem 4 m de diâmetro e 1 m de altura. Quantos litros cabem? Use π = 3. :: O raio é metade: 2 m | Área da base = 3 × 2² = 12 m² | Volume = 12 × 1 = 12 m³ | Resposta: 12.000 litros
+! A questão costuma dar o diâmetro. O raio é a metade.
+Q O lado de um quadrado triplicou. A área ficou: | 9 vezes maior | 3 vezes maior | 6 vezes maior | 12 vezes maior :: 3 × 3 = 9.
+Q Um cone e um cilindro têm mesma base e altura. O volume do cone é: | um terço do cilindro | metade do cilindro | igual ao cilindro | o triplo do cilindro :: Por isso a fórmula divide por 3.
+Q Quantos pisos de 50 cm × 50 cm cobrem uma sala de 4 m × 3 m? | 48 | 24 | 12 | 60 :: A sala tem 12 m². Cada piso, 0,25 m². 12 ÷ 0,25 = 48.
+## mtm-4
+= Três medidas do centro :: Média: soma tudo e divide. Mediana: o do meio, em ordem. Moda: o que mais repete.
+= Quando a média engana :: Um valor muito alto puxa a média. Em salários, a mediana costuma mostrar melhor a situação.
+= Média ponderada :: Multiplique cada nota pelo peso, some e divida pela soma dos <b>pesos</b>.
+= Probabilidade :: "E", em eventos independentes, multiplica. "Ou", em eventos que não ocorrem juntos, soma.
+E Notas 6 (peso 2) e 9 (peso 3). Qual é a média? :: 6 × 2 = 12 | 9 × 3 = 27 | 12 + 27 = 39 e pesos 2 + 3 = 5 | Resposta: 39 ÷ 5 = 7,8
+! Com quantidade par de números, a mediana é a média dos dois do meio.
+Q A mediana de 3, 9, 5, 7 é: | 6 | 5 | 7 | 9 :: Em ordem: 3, 5, 7, 9. (5 + 7) ÷ 2.
+Q Jogando duas moedas, a chance de sair cara nas duas é: | 1/4 | 1/2 | 1/3 | 3/4 :: 1/2 × 1/2.
+Q Cinco pessoas ganham 2, 2, 2, 2 e 22 mil. A medida que melhor representa a maioria é: | a mediana | a média | a soma | o maior valor :: A média seria 6 mil, que ninguém ganha.
+## nat-1
+= Dois tipos de célula :: <b>Procarionte</b>: sem núcleo separado, como a bactéria. <b>Eucarionte</b>: com núcleo, como em animais, plantas e fungos.
+= Quem faz o quê :: Núcleo guarda o DNA. Mitocôndria libera energia. Ribossomo monta proteína. Complexo golgiense empacota. Lisossomo digere.
+= Membrana :: Escolhe o que entra. Na <b>osmose</b>, a água vai para onde há mais soluto. No transporte ativo, a célula gasta energia.
+E Por que a salada murcha quando recebe sal? :: Fora da folha há mais sal | A água vai para onde há mais soluto | A água sai das células | Resposta: por osmose
+! Vírus não tem célula. Antibiótico age em bactéria, não em vírus.
+Q Antibiótico não cura gripe porque ela é causada por: | vírus | bactéria | fungo | protozoário :: Antibióticos agem em estruturas das bactérias.
+Q Uma célula com muito gasto de energia tem muitas: | mitocôndrias | vesículas | paredes celulares | cápsulas :: É o caso das células do músculo.
+Q Transporte contra a diferença de concentração, com gasto de energia, é: | ativo | osmose | difusão simples | difusão facilitada :: Exemplo: bomba de sódio e potássio.
+## nat-2
+= Níveis :: População é um grupo da mesma espécie. Comunidade reúne as populações. Ecossistema soma os seres e o ambiente.
+= Cadeia alimentar :: Produtor, consumidores e decompositores. A cada nível, só cerca de <b>10%</b> da energia passa adiante.
+= Ciclo do carbono :: Fotossíntese tira CO₂ do ar. Respiração, decomposição e queima devolvem. Queimar combustível fóssil devolve carbono guardado por milhões de anos.
+= Relações :: Mutualismo: os dois ganham. Comensalismo: um ganha e o outro fica igual. Parasitismo: um ganha e o outro perde.
+E Um rio tem mercúrio. Quem terá mais: a alga, o peixe pequeno ou o peixe grande? :: O mercúrio não sai fácil do corpo | O peixe pequeno come muita alga | O grande come muitos pequenos | Resposta: o peixe grande, no topo da cadeia
+! Efeito estufa é natural e necessário. O problema é o aumento causado pelas emissões.
+Q A retirada dos predadores de uma área tende a causar, primeiro: | aumento das presas | sumiço das plantas aquáticas | aumento dos predadores | fim dos decompositores :: Sem quem as coma, as presas se multiplicam e consomem mais plantas.
+Q Orquídea que vive sobre a árvore sem prejudicá-la é exemplo de: | comensalismo ou inquilinismo | parasitismo | predação | competição :: Ela só usa a árvore como apoio.
+Q A leguminosa ajuda o solo porque suas raízes abrigam bactérias que fixam: | nitrogênio | carbono | fósforo | oxigênio :: Por isso se usa a rotação de culturas.
+## nat-3
+= Palavras-chave :: Gene é um trecho de DNA. Alelos são versões do gene. Genótipo é a combinação. Fenótipo é o que aparece.
+= O quadro de cruzamento :: Coloque os alelos de um pai em cima e os do outro ao lado. Preencha e conte.
+= Sangue :: Tipos A e B são dominantes sobre O e aparecem juntos em AB. O negativo doa hemácias para todos. AB positivo recebe de todos.
+E Pai AO e mãe BO. Quais tipos os filhos podem ter? :: Pai manda A ou O | Mãe manda B ou O | Combinações: AB, AO, BO, OO | Resposta: AB, A, B ou O, com 25% cada
+! A chance de cada filho é sempre a mesma. Ter três meninas não aumenta a chance de vir menino.
+Q Um casal Aa × aa tem qual chance de filho aa? | 50% | 25% | 75% | 100% :: Aa manda A ou a, e aa só manda a.
+Q Doador universal de hemácias é o tipo: | O negativo | AB positivo | A positivo | B negativo :: Não tem os antígenos A, B e Rh.
+Q A cor da pele bronzeada pelo sol é mudança no: | fenótipo | genótipo | número de cromossomos | alelo recessivo :: O ambiente mudou a aparência, não os genes herdados.
+## nat-4
+= Velocidade média :: Distância total dividida pelo tempo total. Pare para o lanche e o tempo continua contando.
+= Aceleração :: É quanto a velocidade muda por segundo. Na queda livre, cresce cerca de 10 m/s a cada segundo.
+= As três leis de Newton :: 1ª: sem força resultante, tudo segue como está. 2ª: F = m × a. 3ª: toda ação tem reação, em corpos diferentes.
+= Massa e peso :: Massa não muda, em kg. Peso é força, em newtons: P = m × g.
+E Um carro a 20 m/s freia e para em 4 s. Qual foi a aceleração? :: Mudança na velocidade: 0 − 20 = −20 | Divida pelo tempo: −20 ÷ 4 | Resposta: −5 m/s², ou seja, perdeu 5 m/s por segundo
+! No ônibus que freia, nada empurra você para a frente. Seu corpo só continua o movimento, por inércia.
+Q O peso de uma pessoa de 70 kg, com g = 10 m/s², é: | 700 N | 70 N | 7 N | 7.000 N :: P = 70 × 10.
+Q O cinto de segurança protege porque se opõe à: | inércia do corpo | gravidade da Terra | reação do banco | força do motor :: O corpo tende a continuar em movimento.
+Q Uma viagem de 240 km teve 3 h dirigindo e 1 h parado. A velocidade média foi: | 60 km/h | 80 km/h | 240 km/h | 48 km/h :: O tempo total é 4 h.
+## nat-5
+= Energia muda de forma :: Potencial no alto, cinética no movimento, térmica no calor, química no alimento, elétrica na tomada.
+= Potência :: É a rapidez com que se usa energia. Chuveiro tem potência alta: gasta muito em pouco tempo.
+= Lei de Ohm :: V = R × i. Potência elétrica: P = V × i.
+= Ligações na casa :: Em paralelo, cada aparelho recebe a mesma tensão e funciona sozinho. Em série, se um queima, todos param.
+E Chuveiro de 5.500 W, 20 min por dia, 30 dias, a R$ 1 o kWh. Qual o custo? :: 5.500 W = 5,5 kW | 20 min × 30 = 600 min = 10 h | 5,5 × 10 = 55 kWh | Resposta: R$ 55
+! Transforme antes de multiplicar: watt em quilowatt e minuto em hora.
+Q Um aparelho em 220 V puxa 5 A. A potência é: | 1.100 W | 44 W | 225 W | 215 W :: P = 220 × 5.
+Q As lâmpadas de casa são ligadas em paralelo para: | funcionarem de forma independente | gastarem zero energia | dividirem a tensão | somarem a resistência :: Todas recebem a mesma tensão.
+Q Uma fonte de energia renovável é: | eólica | carvão mineral | gás natural | petróleo :: O vento se renova sem parar.
+## nat-6
+= O átomo :: Prótons (+) e nêutrons no núcleo. Elétrons (−) em volta. Número de massa = prótons + nêutrons.
+= Tabela periódica :: Cada coluna é uma família, com comportamento parecido. Gases nobres já são estáveis.
+= Ligações :: Iônica: metal com ametal, um doa e outro recebe. Covalente: ametais compartilham. Metálica: elétrons livres, por isso o metal conduz.
+= Balancear :: Nada some na reação. O número de átomos de cada tipo tem de ser igual nos dois lados.
+E Balanceie H₂ + O₂ → H₂O. :: À direita há 1 oxigênio, à esquerda 2 | Coloque 2 na água: 2 H₂O | Agora há 4 hidrogênios à direita | Resposta: 2 H₂ + O₂ → 2 H₂O
+! Isótopos têm o mesmo número de prótons e massas diferentes. Continuam sendo o mesmo elemento.
+Q Carbono-12 e carbono-14 são: | isótopos | íons | elementos diferentes | moléculas :: Os dois têm 6 prótons.
+Q Um átomo tem 17 prótons e 18 nêutrons. Seu número de massa é: | 35 | 17 | 18 | 1 :: 17 + 18.
+Q O cobre conduz eletricidade porque tem: | elétrons livres | prótons soltos | íons parados | ligação covalente :: É a marca da ligação metálica.
+## nat-7
+= Ácidos e bases :: Ácidos liberam H⁺ na água. Bases liberam OH⁻. Juntos, se neutralizam e formam sal e água.
+= A escala :: De 0 a 14. Cada ponto muda 10 vezes. pH 4 é 10 vezes mais ácido que pH 5.
+= Chuva ácida :: Óxidos de enxofre e de nitrogênio, das queimas, reagem com a água da atmosfera e formam ácidos.
+= Tratar a água :: Coagulação e floculação juntam a sujeira. Decantação deposita. Filtração retém. O cloro mata os microrganismos.
+E Um lago foi de pH 7 para pH 5. Quantas vezes ficou mais ácido? :: A diferença é de 2 pontos | Cada ponto vale 10 vezes | 10 × 10 | Resposta: 100 vezes
+! pH menor significa mais ácido. O número engana.
+Q A azia, excesso de ácido no estômago, melhora com: | uma base fraca | um ácido fraco | água com sal | vinagre :: A base neutraliza parte do ácido.
+Q No tratamento da água, o cloro serve para: | matar microrganismos | juntar a sujeira | retirar areia | corrigir a cor :: É a desinfecção.
+Q A chuva ácida se relaciona principalmente com gases de: | enxofre e nitrogênio | hélio e neônio | oxigênio e hidrogênio | argônio e ozônio :: SO₂ e óxidos de nitrogênio vêm da queima de combustíveis.
+## hum-1
+= Antes de 1500 :: Milhões de indígenas, de muitos povos e línguas, já viviam aqui. "Descobrimento" é o olhar do europeu.
+= Economia colonial :: Pau-brasil, açúcar no Nordeste, ouro em Minas. Portugal controlava o comércio: a colônia só vendia para ele.
+= Escravização e resistência :: Milhões de africanos foram trazidos à força. Houve resistência sempre: fugas, revoltas e quilombos, como Palmares.
+= Império :: Independência em 1822, feita pela elite e com a escravidão mantida. Café, Guerra do Paraguai e a Lei Áurea, em 1888.
+E Por que a independência não mudou a vida da maioria? :: Quem conduziu? A elite agrária e o príncipe | O que ela queria manter? Terra e trabalho escravizado | A estrutura social ficou igual | Resposta: foi ruptura política, não social
+! A Lei de Terras, de 1850, exigiu compra para ter terra. Isso excluiu pobres e libertos.
+Q A Lei de Terras, de 1850, teve como efeito: | dificultar o acesso de pobres à terra | distribuir terra a libertos | acabar com o latifúndio | criar a reforma agrária :: A posse passou a depender de compra.
+Q O Quilombo dos Palmares representa: | resistência à escravização | aliança com os senhores | colonização holandesa | uma missão jesuíta :: Reuniu milhares de pessoas no século XVII.
+Q O pacto colonial obrigava a colônia a: | comerciar só com a metrópole | criar indústrias | eleger governadores | abolir impostos :: Portugal garantia lucro e exclusividade.
+## hum-2
+= Primeira República (1889 a 1930) :: Poder das oligarquias, coronéis, voto aberto e fraude. Café com leite: São Paulo e Minas.
+= Era Vargas (1930 a 1945) :: Leis trabalhistas, indústria de base, propaganda e, no Estado Novo, ditadura com censura.
+= Democracia e golpe (1946 a 1964) :: Juscelino e Brasília, com crescimento e dívida. Em 1964, militares derrubam João Goulart.
+= Ditadura e volta (1964 a 1988) :: Censura, tortura e AI-5. "Milagre" com desigualdade. Anistia em 1979, Diretas Já em 1984, Constituição em 1988.
+E Vargas deu direitos ao trabalhador e controlou os sindicatos. Isso é contradição? :: Direitos traziam apoio popular | Sindicato dependia do Estado | O governo ganhava apoio e evitava greve | Resposta: era parte do mesmo projeto, o trabalhismo
+! As Diretas Já não venceram: a emenda caiu em 1984, e Tancredo foi eleito de forma indireta.
+Q O movimento Diretas Já pedia: | eleição direta para presidente | o fim da CLT | a volta da monarquia | a mudança da capital :: A emenda não foi aprovada, mas a pressão continuou.
+Q O Plano de Metas, "50 anos em 5", foi de: | Juscelino Kubitschek | Getúlio Vargas | Jânio Quadros | João Goulart :: Energia, transporte, indústria e Brasília.
+Q O "milagre econômico" da ditadura combinou crescimento com: | concentração de renda | liberdade de imprensa | queda da dívida externa | reforma agrária ampla :: O bolo cresceu, mas não foi dividido.
+## hum-3
+= Cidade :: A indústria e a mecanização do campo atraíram e empurraram pessoas para a cidade. Faltou moradia, e surgiram periferias.
+= Clima e relevo :: Biomas: Amazônia, Cerrado, Caatinga, Mata Atlântica, Pampa e Pantanal. O Cerrado guarda nascentes de grandes rios.
+= Globalização :: Produção espalhada pelo mundo, em busca de menor custo. Informação rápida e desigualdade entre países.
+= População :: O Brasil envelhece: nascem menos pessoas e vive-se mais. Isso muda saúde, trabalho e previdência.
+E Por que asfaltar toda a cidade piora as enchentes? :: O solo coberto não absorve água | A água corre mais rápido para os rios | O rio recebe tudo de uma vez | Resposta: por impermeabilização do solo
+! Caatinga não é bioma "pobre". É exclusiva do Brasil e tem grande variedade de espécies.
+Q O bioma que só existe no Brasil é: | a Caatinga | o Pampa | a Amazônia | o Pantanal :: Os demais avançam por países vizinhos.
+Q O envelhecimento da população aumenta a demanda por: | cuidados de saúde de longo prazo | novas maternidades | vagas em creche | escolas infantis :: Há mais idosos e menos nascimentos.
+Q Uma medida que ajuda a reduzir enchentes é: | criar áreas verdes e piso permeável | canalizar todos os rios | asfaltar as praças | ocupar as margens :: A água precisa infiltrar no solo.
+## hum-4
+= Gregos :: Sócrates pergunta. Platão separa o mundo sensível do mundo das ideias. Aristóteles valoriza a experiência e a virtude no meio-termo.
+= Poder e contrato :: Hobbes: sem Estado há guerra. Locke: o Estado protege vida, liberdade e propriedade. Rousseau: a vontade geral.
+= Moral :: Kant: aja como se sua regra pudesse valer para todos. Utilitaristas: busque o maior bem para o maior número.
+= Sociedade :: Durkheim: fato social. Weber: ação social e dominação. Marx: classes e exploração do trabalho.
+E "Não minto, mesmo que a mentira me ajude, pois todos mentirem destruiria a confiança." Quem pensa assim? :: Ele olha a consequência? Não é o principal | Ele testa se a regra vale para todos | Isso é o imperativo categórico | Resposta: Kant
+! Hobbes defende um poder forte. Locke admite resistir ao governo que viola direitos.
+Q Para Hobbes, os homens criam o Estado para: | sair do medo e da guerra | distribuir a riqueza | eleger o melhor filósofo | voltar à natureza :: No estado de natureza, a vida seria insegura.
+Q Julgar uma ação pelo bem-estar que ela gera é típico do: | utilitarismo | kantismo | estoicismo | platonismo :: O critério é a consequência.
+Q Para Weber, a obediência baseada em leis e cargos é a dominação: | racional-legal | carismática | tradicional | divina :: É a base da burocracia moderna.
+## lin-1
+= Seis peças :: Emissor, receptor, mensagem, canal, código e assunto. Cada função põe o foco em uma.
+= Foco em pessoas :: Emotiva: no emissor, com "eu". Conativa: no receptor, com "você" e imperativo.
+= Foco no resto :: Referencial: assunto. Fática: canal. Metalinguística: código. Poética: a própria mensagem.
+E Um poema que fala sobre como escrever poemas. Qual função se destaca? :: Trabalha a forma: há função poética | Mas o assunto é a própria escrita | A linguagem fala dela mesma | Resposta: metalinguística, junto com a poética
+! Um texto mistura várias funções. A pergunta quer a que <b>predomina</b>.
+Q "Estou triste, sinto sua falta." Predomina a função: | emotiva | conativa | fática | referencial :: O foco está em quem fala.
+Q Uma campanha diz "Vacine-se". A função é: | conativa | metalinguística | poética | fática :: O imperativo tenta agir sobre o leitor.
+Q Um filme sobre a produção de um filme usa a função: | metalinguística | fática | conativa | emotiva :: O cinema fala do cinema.
+## lin-2
+= De semelhança :: Metáfora compara sem "como". Personificação dá ação humana a coisas. Sinestesia mistura sentidos.
+= De troca :: Metonímia troca por algo próximo: autor pela obra, parte pelo todo, marca pelo produto.
+= De oposição :: Antítese aproxima contrários. Paradoxo junta contrários que parecem impossíveis. Ironia diz o oposto do que pensa.
+E "É ferida que dói e não se sente." Que figura é essa? :: Doer e não sentir se opõem | Os dois acontecem ao mesmo tempo | Isso parece impossível | Resposta: paradoxo
+! Na antítese, os contrários convivem: "dia e noite". No paradoxo, eles se contradizem na mesma ideia.
+Q "O vento sussurrava na janela." Há: | personificação | metonímia | antítese | eufemismo :: Sussurrar é ação humana.
+Q "Um cheiro doce e macio." Há: | sinestesia | hipérbole | paradoxo | ironia :: Mistura olfato, paladar e tato.
+Q "Tomei dois copos." A figura é: | metonímia | metáfora | hipérbole | antítese :: O recipiente está no lugar do conteúdo.
+## lin-3
+= A língua muda :: No espaço, no tempo, no grupo social e na situação. Mudança não é defeito.
+= Formal e informal :: A norma-padrão é uma das variedades. É cobrada em provas e documentos. A informal cabe na conversa.
+= No ENEM :: A resposta certa costuma <b>reconhecer</b> a variedade e sua função. Desconfie da opção que chama de erro ou ignorância.
+E Um cordel escreve "nóis vai". A questão pergunta o efeito. Como pensar? :: Quem fala? Um personagem popular | Para quê? Marcar origem e voz | Há julgamento? O texto valoriza a fala | Resposta: caracteriza o grupo social do personagem
+! Dizer que toda forma vale em qualquer lugar também é errado. O critério é a adequação.
+Q Em um e-mail para a direção da empresa, espera-se: | registro formal | gírias do grupo | abreviações de mensagem | linguagem infantil :: A situação pede formalidade.
+Q "Vossa mercê" virou "você". É variação: | histórica | regional | situacional | profissional :: A mudança aconteceu ao longo do tempo.
+Q Termos como "habeas corpus" e "liminar" são exemplo de: | jargão profissional | gíria jovem | regionalismo | arcaísmo popular :: É a linguagem de um grupo de trabalho.
+## lin-4
+= Antes de escrever :: Leia o tema e sublinhe as palavras centrais. Fugir do tema zera. Reserve 10 minutos para o plano.
+= Introdução :: Contexto em uma ou duas frases, o problema e a <b>tese</b>, com os dois argumentos que virão.
+= Desenvolvimento :: Dois parágrafos. Em cada um: ideia, explicação, exemplo ou dado e fechamento. Ligue com conectivos.
+= Conclusão no ENEM :: Proposta com cinco itens: <b>agente, ação, meio, finalidade e detalhe</b>. Respeite os direitos humanos.
+E "O governo deve investir em educação." Como completar esta proposta? :: Agente: Ministério da Educação | Ação e meio: criar oficinas digitais nas escolas, com verba federal | Finalidade: reduzir a exclusão digital de idosos | Detalhe: aulas aos sábados, com monitores
+! Repertório só vale se conversar com o argumento. Citação decorada e solta não ajuda.
+Q Na redação do ENEM, NÃO é item da proposta de intervenção: | a opinião do leitor | o agente | a finalidade | o meio de execução :: Os cinco são agente, ação, meio, finalidade e detalhamento.
+Q "Entretanto" serve para: | opor ideias | somar ideias | concluir | dar exemplo :: Equivale a porém e contudo.
+Q O melhor lugar para apresentar a tese é: | a introdução | o título | o último parágrafo | o rodapé :: O leitor precisa saber cedo o que será defendido.

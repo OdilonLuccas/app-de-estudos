@@ -1,0 +1,132 @@
+# mtm | Matemática do ensino médio | Ensino médio e ENEM
+## Funções do 1º grau
+> Uma função do 1º grau tem a forma f(x) = ax + b. O gráfico é uma reta.
+* <b>a</b> é quanto sobe a cada passo. <b>b</b> é o valor de partida, quando x = 0.
+C Em f(x) = 3x + 5, o que é o 5? :: O valor inicial: onde a reta corta o eixo y.
+Q Um táxi cobra R$ 5 fixos mais R$ 3 por km. Quanto custa uma corrida de 8 km? | R$ 29 | R$ 24 | R$ 40 | R$ 64 :: 5 + 3 × 8 = 5 + 24 = 29.
+Q Se f(x) = 2x − 6, qual é a raiz da função? | 3 | −6 | 2 | −3 :: Raiz é onde f(x) = 0: 2x = 6, então x = 3.
+Q Quando a é negativo, a reta: | desce | sobe | fica na horizontal | vira uma parábola :: A função é decrescente.
+## Funções do 2º grau
+> A função f(x) = ax² + bx + c tem gráfico em forma de parábola.
+* <b>a positivo</b>: boca para cima, tem mínimo. <b>a negativo</b>: boca para baixo, tem máximo. O vértice fica em x = −b/2a.
+C Como achar o x do vértice? :: x = −b ÷ (2a).
+Q Quais são as raízes de x² − 5x + 6 = 0? | 2 e 3 | 1 e 6 | −2 e −3 | 5 e 6 :: Dois números que somam 5 e multiplicam 6.
+Q Se delta é negativo, a equação do 2º grau: | não tem raiz real | tem duas raízes reais | tem uma raiz real | tem raiz zero :: Não existe raiz quadrada real de número negativo.
+Q Em f(x) = −x² + 4x, o maior valor de f(x) é: | 4 | 2 | 8 | 0 :: O vértice é x = −4 ÷ −2 = 2. f(2) = −4 + 8 = 4.
+## Geometria: áreas e volumes
+> Área mede superfície. Volume mede o espaço dentro.
+* Triângulo: base × altura ÷ 2. Círculo: π × r². Prisma e cilindro: área da base × altura.
+C Quantos litros cabem em 1 m³? :: 1.000 litros.
+Q Qual é a área de um triângulo de base 10 e altura 6? | 30 | 60 | 16 | 32 :: 10 × 6 ÷ 2 = 30.
+Q Uma caixa de 2 m × 1 m × 0,5 m comporta quantos litros? | 1.000 | 100 | 350 | 10.000 :: O volume é 1 m³, que são 1.000 litros.
+Q Um triângulo retângulo tem catetos 3 e 4. A hipotenusa mede: | 5 | 7 | 12 | 25 :: Pitágoras: 9 + 16 = 25, e a raiz de 25 é 5.
+## Estatística e probabilidade
+> Média, mediana e moda resumem dados. Probabilidade compara o que se quer com tudo o que pode acontecer.
+* <b>Mediana</b>: ponha em ordem e pegue o do meio. <b>Moda</b>: o que mais aparece.
+C Probabilidade é igual a quê? :: Casos favoráveis ÷ casos possíveis.
+Q Qual é a mediana de 7, 2, 9, 4, 5? | 5 | 9 | 5,4 | 7 :: Em ordem: 2, 4, 5, 7, 9. O do meio é 5.
+Q Num dado comum, qual é a chance de sair número maior que 4? | 1/3 | 1/2 | 2/3 | 1/6 :: Servem 5 e 6: 2 de 6, ou 1/3.
+Q As notas foram 6, 7 e 8. Qual é a média? | 7 | 6 | 7,5 | 21 :: 21 ÷ 3 = 7.
+
+# nat | Ciências da Natureza | Ensino médio e ENEM
+## Biologia: células
+> A célula é a menor unidade da vida. Cada parte dela tem uma função.
+* <b>Mitocôndria</b> produz energia. <b>Ribossomo</b> produz proteína. <b>Cloroplasto</b> faz fotossíntese.
+C Bactéria tem núcleo organizado? :: Não. Ela é procarionte.
+Q Qual organela realiza a respiração celular? | Mitocôndria | Ribossomo | Lisossomo | Complexo golgiense :: Ela produz ATP, a energia da célula.
+Q O que a célula vegetal tem e a animal não tem? | Parede de celulose e cloroplasto | Núcleo e membrana | Mitocôndria | Ribossomo :: A parede dá sustentação e o cloroplasto faz fotossíntese.
+## Biologia: ecologia
+> Estuda como os seres vivos se relacionam entre si e com o ambiente.
+* A energia <b>diminui</b> a cada nível da cadeia. Venenos que não se degradam <b>aumentam</b>: é a magnificação trófica.
+C Quem são os produtores na cadeia alimentar? :: Seres que fazem o próprio alimento, como plantas e algas.
+Q Ao longo da cadeia alimentar, a energia disponível: | diminui | aumenta | não muda | desaparece no primeiro nível :: Parte se perde como calor e no gasto dos próprios seres.
+Q O excesso de esgoto num lago, que faz as algas crescerem demais, causa: | eutrofização | erosão | chuva ácida | inversão térmica :: Depois, a decomposição consome o oxigênio e os peixes morrem.
+Q Uma relação em que os dois seres ganham é: | mutualismo | parasitismo | predação | competição :: Um exemplo é o líquen: fungo e alga.
+## Biologia: genética
+> Os genes passam características dos pais para os filhos.
+* Letra <b>maiúscula</b> é dominante e aparece com uma só cópia. A <b>recessiva</b> só aparece em dose dupla: aa.
+C Aa é homozigoto ou heterozigoto? :: Heterozigoto: tem duas versões diferentes.
+Q No cruzamento Aa × Aa, qual é a chance de nascer aa? | 25% | 50% | 75% | 0% :: As combinações são AA, Aa, Aa e aa: 1 em 4.
+Q Pais sem uma doença têm um filho com ela. A característica deve ser: | recessiva | dominante | contagiosa | impossível :: Os dois pais carregam o gene sem manifestar.
+## Física: movimento e forças
+> Velocidade diz quanto se anda por tempo. Força muda o movimento.
+* <b>km/h para m/s</b>: divida por 3,6. <b>Força</b> = massa × aceleração.
+C O que diz a 3ª lei de Newton? :: Toda ação tem uma reação de mesma força e sentido contrário, em outro corpo.
+Q Um carro percorre 180 km em 3 h. A velocidade média é: | 60 km/h | 540 km/h | 90 km/h | 45 km/h :: 180 ÷ 3 = 60.
+Q 72 km/h são quantos m/s? | 20 | 259,2 | 7,2 | 36 :: 72 ÷ 3,6 = 20.
+Q Que força acelera um corpo de 5 kg a 2 m/s²? | 10 N | 2,5 N | 7 N | 3 N :: F = 5 × 2 = 10 N.
+## Física: energia e eletricidade
+> A energia não some: ela muda de forma. A conta de luz mede energia em kWh.
+* <b>Energia = potência × tempo</b>. Para kWh, use kW e horas.
+C Como passar watt para quilowatt? :: Divida por 1.000.
+Q Um chuveiro de 5.000 W ligado por 30 minutos gasta: | 2,5 kWh | 150 kWh | 5 kWh | 10 kWh :: 5 kW × 0,5 h = 2,5 kWh.
+Q Pela lei de Ohm, 12 V sobre 4 Ω geram uma corrente de: | 3 A | 48 A | 8 A | 0,33 A :: i = 12 ÷ 4 = 3 A.
+Q Numa usina hidrelétrica, a sequência de energia é: | potencial, cinética, elétrica | elétrica, térmica, cinética | química, elétrica, nuclear | térmica, potencial, elétrica :: A água no alto cai, gira a turbina e o gerador produz eletricidade.
+## Química: átomos e ligações
+> A matéria é feita de átomos, que se ligam para ficar estáveis.
+* <b>Iônica</b>: um doa e outro recebe elétrons (metal com ametal). <b>Covalente</b>: compartilham.
+C O que o número atômico indica? :: A quantidade de prótons.
+Q A ligação do sal de cozinha (NaCl) é: | iônica | covalente | metálica | de hidrogênio :: O sódio doa um elétron ao cloro.
+Q Um átomo com 11 prótons e 10 elétrons é: | um cátion | um ânion | neutro | um isótopo neutro :: Perdeu um elétron, então ficou positivo.
+## Química: pH e meio ambiente
+> O pH mede se algo é ácido, neutro ou básico. A escala usual vai de 0 a 14, a 25 °C.
+* <b>Abaixo de 7</b> é ácido. <b>7</b> é neutro. <b>Acima de 7</b> é básico. Cada ponto vale 10 vezes.
+C Suco de limão é ácido ou básico? :: Ácido, com pH perto de 2.
+Q Para corrigir um solo ácido, o agricultor pode usar: | calcário | vinagre | ácido sulfúrico | sal de cozinha :: O calcário tem caráter básico e neutraliza a acidez.
+Q Uma solução de pH 3, comparada a uma de pH 5, é: | 100 vezes mais ácida | 2 vezes mais ácida | 100 vezes mais básica | igual :: São 2 pontos de diferença: 10 × 10.
+
+# hum | Ciências Humanas | Ensino médio e ENEM
+## Brasil Colônia e Império
+> A colônia produzia para Portugal, com grandes fazendas e trabalho escravizado. O Império foi de 1822 a 1889.
+* <b>Plantation</b>: grande propriedade, um só produto, exportação e escravização. <b>1888</b>: Lei Áurea. <b>1889</b>: República.
+C Quais eram as marcas da plantation? :: Latifúndio, monocultura, exportação e mão de obra escravizada.
+Q A Lei Áurea, de 1888: | aboliu a escravidão, sem garantir terra nem renda aos libertos | deu terra aos libertos | criou a República | proibiu só o tráfico :: A falta de reparação ajuda a explicar desigualdades de hoje.
+Q A economia açucareira no Brasil colonial se baseou em: | monocultura para exportação | pequenas propriedades familiares | indústria | trabalho assalariado :: Era o modelo de plantation.
+## Brasil República
+> A República passou por coronelismo, Era Vargas, democracia, ditadura militar e redemocratização.
+* <b>1930</b> Vargas chega ao poder. <b>1937</b> Estado Novo. <b>1964</b> golpe militar. <b>1985</b> volta do governo civil. <b>1988</b> Constituição.
+C O que foi o voto de cabresto? :: O voto controlado pelos coronéis na Primeira República.
+Q A CLT, que reuniu as leis trabalhistas, foi criada no governo: | Getúlio Vargas | Juscelino Kubitschek | Castelo Branco | Dom Pedro II :: Em 1943, durante o Estado Novo.
+Q O AI-5, de 1968, ficou marcado por: | aumentar a repressão e fechar o Congresso | dar anistia | convocar eleições diretas | criar a Constituição atual :: Suspendeu garantias, como o habeas corpus em crimes políticos.
+Q A Constituição de 1988 é chamada de cidadã porque: | ampliou direitos sociais e políticos | foi escrita por militares | acabou com as eleições | criou o voto só para homens :: Ela criou, por exemplo, o SUS e ampliou direitos trabalhistas.
+## Geografia: cidade e ambiente
+> O Brasil ficou urbano muito rápido, no século XX, e as cidades cresceram com desigualdade.
+* <b>Conurbação</b>: cidades que se encostam. <b>Gentrificação</b>: a área valoriza e expulsa os mais pobres. <b>Ilha de calor</b>: centro mais quente.
+C O que é êxodo rural? :: A saída em massa do campo para a cidade.
+Q O centro da cidade fica mais quente que os arredores por causa: | do asfalto, dos prédios e da falta de verde | da altitude | da chuva | do vento do mar :: É a ilha de calor.
+Q Um bairro popular recebe obras e fica caro, e os moradores antigos saem. Isso é: | gentrificação | conurbação | êxodo rural | desertificação :: A valorização empurra os mais pobres para longe.
+## Filosofia e sociologia
+> A filosofia pergunta o porquê das coisas. A sociologia estuda como a sociedade funciona.
+* <b>Marx</b>: luta de classes. <b>Weber</b>: ação social. <b>Durkheim</b>: fato social, que vem de fora e pressiona.
+C Quem disse "penso, logo existo"? :: Descartes.
+Q Para Durkheim, um costume que pressiona a pessoa, vindo de fora dela, é: | um fato social | uma ação social | mais-valia | um tipo ideal :: O fato social é exterior, geral e coercitivo.
+Q Na alegoria da caverna, de Platão, as sombras representam: | as aparências que tomamos por verdade | a ciência | a democracia | os deuses :: Sair da caverna é buscar o conhecimento.
+
+# lin | Linguagens | Ensino médio e ENEM
+## Funções da linguagem
+> Todo texto tem uma intenção principal. É ela que define a função da linguagem.
+* <b>Emotiva</b>: eu sinto. <b>Conativa</b>: convence você. <b>Referencial</b>: informa. <b>Metalinguística</b>: fala da própria língua. <b>Fática</b>: testa o canal. <b>Poética</b>: capricha na forma.
+C "Alô, está me ouvindo?" é qual função? :: Fática: testa o canal.
+Q "Compre já e ganhe um brinde!" Qual função predomina? | Conativa | Referencial | Emotiva | Fática :: O verbo no imperativo tenta convencer o leitor.
+Q Um verbete de dicionário usa principalmente a função: | metalinguística | poética | emotiva | conativa :: É a língua explicando a própria língua.
+Q Uma notícia objetiva usa principalmente a função: | referencial | emotiva | poética | fática :: O foco é a informação.
+## Figuras de linguagem
+> São usos especiais da língua para dar mais força à ideia.
+* <b>Metáfora</b>: compara sem "como". <b>Comparação</b>: usa "como". <b>Hipérbole</b>: exagera. <b>Eufemismo</b>: suaviza. <b>Ironia</b>: diz o contrário.
+C "Ele partiu desta para melhor" é qual figura? :: Eufemismo: suaviza a morte.
+Q "Já te disse isso um milhão de vezes." A figura é: | hipérbole | eufemismo | metonímia | ironia :: É um exagero para dar ênfase.
+Q "Minha vida é uma novela." A figura é: | metáfora | comparação | hipérbole | antítese :: Compara sem usar "como".
+Q "Li Machado de Assis nas férias." A figura é: | metonímia | metáfora | ironia | eufemismo :: O autor foi usado no lugar da obra.
+## Variação linguística
+> A língua muda conforme o lugar, a época, o grupo e a situação. Nenhuma variedade é inferior.
+* Pergunte: <b>onde</b> (regional), <b>quando</b> (histórica), <b>quem</b> (social), <b>em que situação</b> (formal ou informal).
+C O que é preconceito linguístico? :: Julgar alguém como inferior pelo modo de falar.
+Q "Mandioca", "aipim" e "macaxeira" são exemplo de variação: | regional | histórica | de erro gramatical | profissional :: O nome muda conforme o lugar.
+Q Falar de um jeito com amigos e de outro numa entrevista mostra: | adequação à situação | erro | falta de estudo | preconceito :: O falante ajusta o registro ao contexto.
+## Redação dissertativa
+> A dissertação defende um ponto de vista com argumentos. No ENEM, termina com uma proposta de intervenção.
+* Proposta completa: <b>quem</b> faz, <b>o quê</b>, <b>como</b>, <b>para quê</b> e um <b>detalhe</b>.
+C Quais são as partes da dissertação? :: Introdução com a tese, desenvolvimento com argumentos e conclusão.
+C Quantas competências o ENEM avalia na redação? :: Cinco, de até 200 pontos cada.
+Q A tese é: | o ponto de vista defendido | o título | um exemplo | a proposta de intervenção :: Ela aparece logo na introdução.
+Q Na proposta de intervenção do ENEM, o "agente" é: | quem vai realizar a ação | o meio usado | a finalidade | o tema :: Por exemplo, o Ministério da Educação.

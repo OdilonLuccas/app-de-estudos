@@ -1,0 +1,6428 @@
+{
+ "cartoes": [
+  {
+   "id": "mat-1-c1",
+   "topico": "mat-1",
+   "p": "Quanto é 2 + 3 × 4?",
+   "r": "14. Multiplica antes: 3 × 4 = 12; 2 + 12."
+  },
+  {
+   "id": "mat-1-c2",
+   "topico": "mat-1",
+   "p": "Quanto é (2 + 3) × 4?",
+   "r": "20. Parênteses primeiro: 5 × 4."
+  },
+  {
+   "id": "mat-1-c3",
+   "topico": "mat-1",
+   "p": "Quanto é 18 − 6 ÷ 3?",
+   "r": "16. Divide antes: 6 ÷ 3 = 2; 18 − 2."
+  },
+  {
+   "id": "mat-1-c4",
+   "topico": "mat-1",
+   "p": "Quanto é 7 × 8?",
+   "r": "56. \"5, 6, 7, 8\": 56 = 7 × 8."
+  },
+  {
+   "id": "mat-1-c5",
+   "topico": "mat-1",
+   "p": "Quanto é 144 ÷ 12?",
+   "r": "12. Porque 12 × 12 = 144."
+  },
+  {
+   "id": "mat-2-c1",
+   "topico": "mat-2",
+   "p": "Quanto é 2/7 + 3/7?",
+   "r": "5/7. Baixo igual: soma os de cima."
+  },
+  {
+   "id": "mat-2-c2",
+   "topico": "mat-2",
+   "p": "Quanto é 1/2 + 1/4?",
+   "r": "3/4. 1/2 = 2/4; 2/4 + 1/4."
+  },
+  {
+   "id": "mat-2-c3",
+   "topico": "mat-2",
+   "p": "Simplifique 6/8",
+   "r": "3/4. Divide cima e baixo por 2."
+  },
+  {
+   "id": "mat-2-c4",
+   "topico": "mat-2",
+   "p": "Quanto é 2/3 de 30?",
+   "r": "20. 30 ÷ 3 = 10; 10 × 2."
+  },
+  {
+   "id": "mat-2-c5",
+   "topico": "mat-2",
+   "p": "Quanto é 3/4 de 8?",
+   "r": "6. 8 ÷ 4 = 2; 2 × 3."
+  },
+  {
+   "id": "mat-3-c1",
+   "topico": "mat-3",
+   "p": "0,5 é qual fração?",
+   "r": "1/2 (a metade)."
+  },
+  {
+   "id": "mat-3-c2",
+   "topico": "mat-3",
+   "p": "Quanto é 0,25 + 0,5?",
+   "r": "0,75. 25 centavos + 50 centavos."
+  },
+  {
+   "id": "mat-3-c3",
+   "topico": "mat-3",
+   "p": "Quanto é 2,5 × 4?",
+   "r": "10. 2 × 4 = 8 e 0,5 × 4 = 2."
+  },
+  {
+   "id": "mat-3-c4",
+   "topico": "mat-3",
+   "p": "Quanto é 1,2 × 0,5?",
+   "r": "0,6. Vezes 0,5 é a metade."
+  },
+  {
+   "id": "mat-4-c1",
+   "topico": "mat-4",
+   "p": "10% de 250",
+   "r": "25. Divide por 10."
+  },
+  {
+   "id": "mat-4-c2",
+   "topico": "mat-4",
+   "p": "5% de 80",
+   "r": "4. 10% = 8; metade = 4."
+  },
+  {
+   "id": "mat-4-c3",
+   "topico": "mat-4",
+   "p": "25% de 60",
+   "r": "15. Um quarto: 60 ÷ 4."
+  },
+  {
+   "id": "mat-4-c4",
+   "topico": "mat-4",
+   "p": "R$ 200 com 15% de desconto",
+   "r": "R$ 170. 10% = 20, 5% = 10 → 30 de desconto."
+  },
+  {
+   "id": "mat-4-c5",
+   "topico": "mat-4",
+   "p": "R$ 1.000 com 20% de aumento",
+   "r": "R$ 1.200."
+  },
+  {
+   "id": "mat-4-c6",
+   "topico": "mat-4",
+   "p": "30 é quantos % de 120?",
+   "r": "25%. 30 ÷ 120 = 0,25."
+  },
+  {
+   "id": "por-1-c1",
+   "topico": "por-1",
+   "p": "Onde costuma estar a ideia principal do parágrafo?",
+   "r": "Na primeira frase."
+  },
+  {
+   "id": "por-1-c2",
+   "topico": "por-1",
+   "p": "Como achar a ideia principal em 1 frase?",
+   "r": "\"De quem/do que fala?\" + \"o que diz sobre isso?\""
+  },
+  {
+   "id": "por-2-c1",
+   "topico": "por-2",
+   "p": "\"Casa\" é substantivo, adjetivo ou verbo?",
+   "r": "Substantivo: é um nome (a casa)."
+  },
+  {
+   "id": "por-2-c2",
+   "topico": "por-2",
+   "p": "Em \"o carro azul\", o que é \"azul\"?",
+   "r": "Adjetivo: característica do carro."
+  },
+  {
+   "id": "por-2-c3",
+   "topico": "por-2",
+   "p": "Em \"ele correu\", o que é \"correu\"?",
+   "r": "Verbo: ação (corro, corri, correrei)."
+  },
+  {
+   "id": "por-3-c1",
+   "topico": "por-3",
+   "p": "Na prova vale \"o texto diz\" ou \"eu acho\"?",
+   "r": "Só o que o texto diz. Aponte a frase que prova."
+  },
+  {
+   "id": "por-4-c1",
+   "topico": "por-4",
+   "p": "\"___ você saiu?\" (início)",
+   "r": "Por que (separado, sem acento)."
+  },
+  {
+   "id": "por-4-c2",
+   "topico": "por-4",
+   "p": "\"Saí ___ estava cansado.\"",
+   "r": "Porque (junto): explicação, troca por \"pois\"."
+  },
+  {
+   "id": "por-4-c3",
+   "topico": "por-4",
+   "p": "\"Você saiu ___?\" (no fim)",
+   "r": "Por quê (separado, com acento)."
+  },
+  {
+   "id": "por-4-c4",
+   "topico": "por-4",
+   "p": "\"Quero ir, ___ estou cansado.\" Mas ou mais?",
+   "r": "Mas (oposição = porém)."
+  },
+  {
+   "id": "por-4-c5",
+   "topico": "por-4",
+   "p": "\"Um ___ aluno\" / \"Dormi ___\"",
+   "r": "Mau aluno (≠ bom) · dormi mal (≠ bem)."
+  },
+  {
+   "id": "por-4-c6",
+   "topico": "por-4",
+   "p": "\"Moro aqui ___ 5 anos.\" Há ou a?",
+   "r": "Há (tempo passado, troca por \"faz\")."
+  },
+  {
+   "id": "por-4-c7",
+   "topico": "por-4",
+   "p": "Proparoxítona leva acento?",
+   "r": "Sempre. Ex.: lâmpada, médico, público."
+  },
+  {
+   "id": "por-5-c1",
+   "topico": "por-5",
+   "p": "Pode vírgula entre sujeito e verbo?",
+   "r": "Nunca. \"O fiscal entregou\", sem vírgula."
+  },
+  {
+   "id": "por-6-c1",
+   "topico": "por-6",
+   "p": "\"Houve\" ou \"houveram\" muitos aprovados?",
+   "r": "Houve. Haver = existir não tem plural."
+  },
+  {
+   "id": "por-6-c2",
+   "topico": "por-6",
+   "p": "\"Faz\" ou \"fazem\" dois anos?",
+   "r": "Faz. Tempo passado fica no singular."
+  },
+  {
+   "id": "por-7-c1",
+   "topico": "por-7",
+   "p": "\"Menas\" existe?",
+   "r": "Não. Sempre \"menos\"."
+  },
+  {
+   "id": "por-8-c1",
+   "topico": "por-8",
+   "p": "Teste da crase",
+   "r": "Troque por masculino: apareceu \"ao\"? Tem crase."
+  },
+  {
+   "id": "por-8-c2",
+   "topico": "por-8",
+   "p": "Crase antes de verbo?",
+   "r": "Nunca. \"Começou a estudar.\""
+  },
+  {
+   "id": "por-9-c1",
+   "topico": "por-9",
+   "p": "Assisti ___ filme",
+   "r": "Ao filme (assistir = ver pede \"a\")."
+  },
+  {
+   "id": "por-9-c2",
+   "topico": "por-9",
+   "p": "Prefiro ler ___ ver TV",
+   "r": "A ver TV (nunca \"do que\")."
+  },
+  {
+   "id": "por-10-c1",
+   "topico": "por-10",
+   "p": "\"Porém, contudo, entretanto\" indicam...",
+   "r": "Oposição."
+  },
+  {
+   "id": "por-10-c2",
+   "topico": "por-10",
+   "p": "\"Portanto, logo, assim\" indicam...",
+   "r": "Conclusão."
+  },
+  {
+   "id": "mat-5-c1",
+   "topico": "mat-5",
+   "p": "Regra de três direta ou inversa: mais velocidade, menos tempo",
+   "r": "Inversa."
+  },
+  {
+   "id": "mat-6-c1",
+   "topico": "mat-6",
+   "p": "3x = 12. x = ?",
+   "r": "4. O 3 passa dividindo."
+  },
+  {
+   "id": "mat-6-c2",
+   "topico": "mat-6",
+   "p": "x + 7 = 10. x = ?",
+   "r": "3. O 7 passa subtraindo."
+  },
+  {
+   "id": "mat-7-c1",
+   "topico": "mat-7",
+   "p": "MMC de 4 e 6",
+   "r": "12."
+  },
+  {
+   "id": "mat-7-c2",
+   "topico": "mat-7",
+   "p": "MDC de 12 e 18",
+   "r": "6."
+  },
+  {
+   "id": "mat-8-c1",
+   "topico": "mat-8",
+   "p": "1 hora tem quantos minutos? E 1 km, quantos metros?",
+   "r": "60 minutos · 1.000 metros."
+  },
+  {
+   "id": "mat-9-c1",
+   "topico": "mat-9",
+   "p": "Fórmula dos juros simples",
+   "r": "J = C × i × t (taxa em decimal)."
+  },
+  {
+   "id": "mat-10-c1",
+   "topico": "mat-10",
+   "p": "Quando \"se P então Q\" é falsa?",
+   "r": "Só quando P é V e Q é F."
+  },
+  {
+   "id": "mat-10-c2",
+   "topico": "mat-10",
+   "p": "Quando uma frase com \"e\" é verdadeira?",
+   "r": "Só quando todas as partes são V."
+  },
+  {
+   "id": "con-1-c1",
+   "topico": "con-1",
+   "p": "Quais são os 5 fundamentos da República?",
+   "r": "Soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político."
+  },
+  {
+   "id": "con-1-c2",
+   "topico": "con-1",
+   "p": "Como diferenciar fundamento de objetivo?",
+   "r": "Os objetivos começam com verbo: construir, garantir, erradicar, promover."
+  },
+  {
+   "id": "con-2-c1",
+   "topico": "con-2",
+   "p": "Quando se pode entrar numa casa sem consentimento?",
+   "r": "Em flagrante, desastre ou para prestar socorro, a qualquer hora. Com ordem judicial, só durante o dia."
+  },
+  {
+   "id": "con-2-c2",
+   "topico": "con-2",
+   "p": "A manifestação do pensamento é livre. O que é proibido?",
+   "r": "O anonimato."
+  },
+  {
+   "id": "con-3-c1",
+   "topico": "con-3",
+   "p": "Qual remédio protege a liberdade de ir e vir?",
+   "r": "Habeas corpus."
+  },
+  {
+   "id": "con-3-c2",
+   "topico": "con-3",
+   "p": "Falta uma lei para eu exercer um direito constitucional. Qual remédio uso?",
+   "r": "Mandado de injunção."
+  },
+  {
+   "id": "con-4-c1",
+   "topico": "con-4",
+   "p": "O que significa LIMPE?",
+   "r": "Legalidade, impessoalidade, moralidade, publicidade e eficiência."
+  },
+  {
+   "id": "con-4-c2",
+   "topico": "con-4",
+   "p": "Qual é a validade de um concurso público?",
+   "r": "Até 2 anos, prorrogável uma vez, por igual período."
+  },
+  {
+   "id": "con-5-c1",
+   "topico": "con-5",
+   "p": "Depois de quanto tempo vem a estabilidade?",
+   "r": "3 anos de efetivo exercício, com avaliação especial de desempenho."
+  },
+  {
+   "id": "adm-1-c1",
+   "topico": "adm-1",
+   "p": "Quais são os 5 elementos do ato administrativo?",
+   "r": "Competência, finalidade, forma, motivo e objeto."
+  },
+  {
+   "id": "adm-1-c2",
+   "topico": "adm-1",
+   "p": "Anular ou revogar: qual é para ato ilegal?",
+   "r": "Anular. Revogar é para ato legal que não é mais conveniente."
+  },
+  {
+   "id": "adm-2-c1",
+   "topico": "adm-2",
+   "p": "Multar um restaurante sujo é qual poder?",
+   "r": "Poder de polícia: limita a atividade do particular pelo bem de todos."
+  },
+  {
+   "id": "adm-2-c2",
+   "topico": "adm-2",
+   "p": "Advertir um servidor é qual poder?",
+   "r": "Poder disciplinar."
+  },
+  {
+   "id": "adm-3-c1",
+   "topico": "adm-3",
+   "p": "Quais são as 5 modalidades da Lei 14.133?",
+   "r": "Pregão, concorrência, concurso, leilão e diálogo competitivo."
+  },
+  {
+   "id": "adm-3-c2",
+   "topico": "adm-3",
+   "p": "Qual é a diferença entre dispensa e inexigibilidade?",
+   "r": "Na dispensa, daria para competir, mas a lei libera. Na inexigibilidade, a competição é inviável."
+  },
+  {
+   "id": "adm-4-c1",
+   "topico": "adm-4",
+   "p": "Existe improbidade por descuido (culpa)?",
+   "r": "Não. Desde a Lei 14.230/2021, é preciso dolo."
+  },
+  {
+   "id": "sus-1-c1",
+   "topico": "sus-1",
+   "p": "O que diz o art. 196 da Constituição?",
+   "r": "A saúde é direito de todos e dever do Estado."
+  },
+  {
+   "id": "sus-2-c1",
+   "topico": "sus-2",
+   "p": "Qual é a diferença entre igualdade e equidade no SUS?",
+   "r": "Equidade é dar mais a quem precisa mais."
+  },
+  {
+   "id": "sus-2-c2",
+   "topico": "sus-2",
+   "p": "O que é integralidade?",
+   "r": "Cuidado completo: prevenir, tratar e reabilitar."
+  },
+  {
+   "id": "sus-3-c1",
+   "topico": "sus-3",
+   "p": "De quanto em quanto tempo acontece a Conferência de Saúde?",
+   "r": "A cada 4 anos."
+  },
+  {
+   "id": "sus-4-c1",
+   "topico": "sus-4",
+   "p": "Os empregados da EBSERH seguem qual regime?",
+   "r": "CLT, com entrada por concurso público."
+  },
+  {
+   "id": "ti-1-c1",
+   "topico": "ti-1",
+   "p": "Em qual camada OSI trabalha o roteador?",
+   "r": "Camada 3, rede."
+  },
+  {
+   "id": "ti-1-c2",
+   "topico": "ti-1",
+   "p": "TCP ou UDP: qual garante a entrega?",
+   "r": "TCP. O UDP é mais rápido, mas não confirma."
+  },
+  {
+   "id": "ti-2-c1",
+   "topico": "ti-2",
+   "p": "Para que serve o DNS?",
+   "r": "Transforma nomes, como site.com, em endereços IP. Porta 53."
+  },
+  {
+   "id": "ti-2-c2",
+   "topico": "ti-2",
+   "p": "Para que serve o DHCP?",
+   "r": "Entrega endereço IP e outras configurações de forma automática."
+  },
+  {
+   "id": "ti-3-c1",
+   "topico": "ti-3",
+   "p": "O que é CID?",
+   "r": "Confidencialidade, integridade e disponibilidade."
+  },
+  {
+   "id": "ti-3-c2",
+   "topico": "ti-3",
+   "p": "Vulnerabilidade ou ameaça: qual é a fraqueza?",
+   "r": "Vulnerabilidade. A ameaça é quem ou o que pode explorá-la."
+  },
+  {
+   "id": "ti-4-c1",
+   "topico": "ti-4",
+   "p": "AES é simétrico ou assimétrico? E RSA?",
+   "r": "AES é simétrico. RSA é assimétrico."
+  },
+  {
+   "id": "ti-4-c2",
+   "topico": "ti-4",
+   "p": "O hash permite voltar ao texto original?",
+   "r": "Não. É uma função de mão única, usada para conferir integridade."
+  },
+  {
+   "id": "ti-5-c1",
+   "topico": "ti-5",
+   "p": "Vírus ou worm: qual se espalha sozinho pela rede?",
+   "r": "Worm. O vírus precisa de um arquivo e de alguém que o execute."
+  },
+  {
+   "id": "ti-5-c2",
+   "topico": "ti-5",
+   "p": "O que é ransomware?",
+   "r": "Programa que cifra os arquivos e pede resgate."
+  },
+  {
+   "id": "ti-6-c1",
+   "topico": "ti-6",
+   "p": "O que significa chmod 755?",
+   "r": "Dono faz tudo (7). Grupo e outros leem e executam (5)."
+  },
+  {
+   "id": "ti-6-c2",
+   "topico": "ti-6",
+   "p": "Onde ficam os arquivos de configuração do sistema?",
+   "r": "Em /etc."
+  },
+  {
+   "id": "ti-7-c1",
+   "topico": "ti-7",
+   "p": "O que é chave estrangeira?",
+   "r": "Um campo que aponta para uma chave candidata, em geral a primária, de outra tabela."
+  },
+  {
+   "id": "ti-7-c2",
+   "topico": "ti-7",
+   "p": "O que significa ACID?",
+   "r": "Atomicidade, consistência, isolamento e durabilidade."
+  },
+  {
+   "id": "ti-8-c1",
+   "topico": "ti-8",
+   "p": "Webmail é IaaS, PaaS ou SaaS?",
+   "r": "SaaS: o programa pronto, pelo navegador."
+  },
+  {
+   "id": "ti-8-c2",
+   "topico": "ti-8",
+   "p": "O que é elasticidade?",
+   "r": "Aumentar e diminuir recursos rapidamente, conforme a demanda."
+  },
+  {
+   "id": "ti-9-c1",
+   "topico": "ti-9",
+   "p": "Qual é a diferença entre incidente e problema?",
+   "r": "Incidente é a interrupção ou piora. Problema é a causa, conhecida ou possível."
+  },
+  {
+   "id": "ti-10-c1",
+   "topico": "ti-10",
+   "p": "Quem ordena o Product Backlog?",
+   "r": "O Product Owner."
+  },
+  {
+   "id": "ti-11-c1",
+   "topico": "ti-11",
+   "p": "O que é dado pessoal sensível?",
+   "r": "Origem racial ou étnica, religião, opinião política, filiação sindical, saúde, vida sexual, genética ou biometria."
+  },
+  {
+   "id": "mtm-1-c1",
+   "topico": "mtm-1",
+   "p": "Em f(x) = 3x + 5, o que é o 5?",
+   "r": "O valor inicial: onde a reta corta o eixo y."
+  },
+  {
+   "id": "mtm-2-c1",
+   "topico": "mtm-2",
+   "p": "Como achar o x do vértice?",
+   "r": "x = −b ÷ (2a)."
+  },
+  {
+   "id": "mtm-3-c1",
+   "topico": "mtm-3",
+   "p": "Quantos litros cabem em 1 m³?",
+   "r": "1.000 litros."
+  },
+  {
+   "id": "mtm-4-c1",
+   "topico": "mtm-4",
+   "p": "Probabilidade é igual a quê?",
+   "r": "Casos favoráveis ÷ casos possíveis."
+  },
+  {
+   "id": "nat-1-c1",
+   "topico": "nat-1",
+   "p": "Bactéria tem núcleo organizado?",
+   "r": "Não. Ela é procarionte."
+  },
+  {
+   "id": "nat-2-c1",
+   "topico": "nat-2",
+   "p": "Quem são os produtores na cadeia alimentar?",
+   "r": "Seres que fazem o próprio alimento, como plantas e algas."
+  },
+  {
+   "id": "nat-3-c1",
+   "topico": "nat-3",
+   "p": "Aa é homozigoto ou heterozigoto?",
+   "r": "Heterozigoto: tem duas versões diferentes."
+  },
+  {
+   "id": "nat-4-c1",
+   "topico": "nat-4",
+   "p": "O que diz a 3ª lei de Newton?",
+   "r": "Toda ação tem uma reação de mesma força e sentido contrário, em outro corpo."
+  },
+  {
+   "id": "nat-5-c1",
+   "topico": "nat-5",
+   "p": "Como passar watt para quilowatt?",
+   "r": "Divida por 1.000."
+  },
+  {
+   "id": "nat-6-c1",
+   "topico": "nat-6",
+   "p": "O que o número atômico indica?",
+   "r": "A quantidade de prótons."
+  },
+  {
+   "id": "nat-7-c1",
+   "topico": "nat-7",
+   "p": "Suco de limão é ácido ou básico?",
+   "r": "Ácido, com pH perto de 2."
+  },
+  {
+   "id": "hum-1-c1",
+   "topico": "hum-1",
+   "p": "Quais eram as marcas da plantation?",
+   "r": "Latifúndio, monocultura, exportação e mão de obra escravizada."
+  },
+  {
+   "id": "hum-2-c1",
+   "topico": "hum-2",
+   "p": "O que foi o voto de cabresto?",
+   "r": "O voto controlado pelos coronéis na Primeira República."
+  },
+  {
+   "id": "hum-3-c1",
+   "topico": "hum-3",
+   "p": "O que é êxodo rural?",
+   "r": "A saída em massa do campo para a cidade."
+  },
+  {
+   "id": "hum-4-c1",
+   "topico": "hum-4",
+   "p": "Quem disse \"penso, logo existo\"?",
+   "r": "Descartes."
+  },
+  {
+   "id": "lin-1-c1",
+   "topico": "lin-1",
+   "p": "\"Alô, está me ouvindo?\" é qual função?",
+   "r": "Fática: testa o canal."
+  },
+  {
+   "id": "lin-2-c1",
+   "topico": "lin-2",
+   "p": "\"Ele partiu desta para melhor\" é qual figura?",
+   "r": "Eufemismo: suaviza a morte."
+  },
+  {
+   "id": "lin-3-c1",
+   "topico": "lin-3",
+   "p": "O que é preconceito linguístico?",
+   "r": "Julgar alguém como inferior pelo modo de falar."
+  },
+  {
+   "id": "lin-4-c1",
+   "topico": "lin-4",
+   "p": "Quais são as partes da dissertação?",
+   "r": "Introdução com a tese, desenvolvimento com argumentos e conclusão."
+  },
+  {
+   "id": "lin-4-c2",
+   "topico": "lin-4",
+   "p": "Quantas competências o ENEM avalia na redação?",
+   "r": "Cinco, de até 200 pontos cada."
+  },
+  {
+   "id": "fac-1-c1",
+   "topico": "fac-1",
+   "p": "Qual é a diferença entre tema e problema?",
+   "r": "Tema é o assunto. Problema é a pergunta de pesquisa."
+  },
+  {
+   "id": "fac-2-c1",
+   "topico": "fac-2",
+   "p": "Pesquisa com entrevistas abertas costuma ser quali ou quantitativa?",
+   "r": "Qualitativa."
+  },
+  {
+   "id": "fac-3-c1",
+   "topico": "fac-3",
+   "p": "O que é citação indireta?",
+   "r": "Dizer a ideia do autor com suas palavras, dando o crédito."
+  },
+  {
+   "id": "fac-4-c1",
+   "topico": "fac-4",
+   "p": "Em que ordem ficam as referências no sistema autor-data?",
+   "r": "Em ordem alfabética."
+  },
+  {
+   "id": "fac-5-c1",
+   "topico": "fac-5",
+   "p": "Qual é a ordem de uma boa apresentação de TCC?",
+   "r": "Problema, objetivo, método, resultados e conclusão."
+  },
+  {
+   "id": "enf-1-c1",
+   "topico": "enf-1",
+   "p": "Como se chama a frequência cardíaca abaixo de 60 em adulto?",
+   "r": "Bradicardia. Acima de 100, taquicardia."
+  },
+  {
+   "id": "enf-1-c2",
+   "topico": "enf-1",
+   "p": "O que é taquipneia?",
+   "r": "Respiração mais rápida que o normal."
+  },
+  {
+   "id": "enf-2-c1",
+   "topico": "enf-2",
+   "p": "Quando usar água e sabão em vez de álcool?",
+   "r": "Quando as mãos estão visivelmente sujas ou com sangue e outros fluidos."
+  },
+  {
+   "id": "enf-2-c2",
+   "topico": "enf-2",
+   "p": "Luva dispensa a higiene das mãos?",
+   "r": "Não. Higienize antes de calçar e depois de tirar."
+  },
+  {
+   "id": "enf-3-c1",
+   "topico": "enf-3",
+   "p": "Quantas gotas tem 1 mL no equipo comum (macrogotas)?",
+   "r": "20 gotas. No microgotas são 60."
+  },
+  {
+   "id": "enf-3-c2",
+   "topico": "enf-3",
+   "p": "Qual é a conta de gotas por minuto, com o tempo em horas?",
+   "r": "Volume em mL dividido por (3 × horas)."
+  },
+  {
+   "id": "enf-4-c1",
+   "topico": "enf-4",
+   "p": "Quais etapas são privativas do enfermeiro?",
+   "r": "O diagnóstico e a prescrição de enfermagem."
+  },
+  {
+   "id": "enf-4-c2",
+   "topico": "enf-4",
+   "p": "O que significa SOAP na anotação?",
+   "r": "Subjetivo, objetivo, avaliação e plano."
+  },
+  {
+   "id": "enf-5-c1",
+   "topico": "enf-5",
+   "p": "Para que serve a escala de Braden?",
+   "r": "Avaliar o risco de lesão por pressão. Quanto menor a nota, maior o risco."
+  },
+  {
+   "id": "enf-5-c2",
+   "topico": "enf-5",
+   "p": "Quais regiões mais sofrem em quem fica deitado de costas?",
+   "r": "Sacro, calcanhares, cotovelos e parte de trás da cabeça."
+  },
+  {
+   "id": "art-1-c1",
+   "topico": "art-1",
+   "p": "Quais são as cores primárias na pintura tradicional?",
+   "r": "Vermelho, amarelo e azul."
+  },
+  {
+   "id": "art-1-c2",
+   "topico": "art-1",
+   "p": "O que são cores complementares?",
+   "r": "As que ficam opostas no círculo cromático, como azul e laranja."
+  },
+  {
+   "id": "art-2-c1",
+   "topico": "art-2",
+   "p": "O que é sfumato?",
+   "r": "Passagem suave entre luz e sombra, sem contorno duro. Leonardo usou na Mona Lisa."
+  },
+  {
+   "id": "art-2-c2",
+   "topico": "art-2",
+   "p": "Quem pintou o teto da Capela Sistina?",
+   "r": "Michelangelo."
+  },
+  {
+   "id": "art-3-c1",
+   "topico": "art-3",
+   "p": "Quem é o maior nome da escultura barroca mineira?",
+   "r": "Aleijadinho, Antônio Francisco Lisboa."
+  },
+  {
+   "id": "art-3-c2",
+   "topico": "art-3",
+   "p": "Qual pintor italiano é lembrado pelo claro-escuro dramático?",
+   "r": "Caravaggio."
+  },
+  {
+   "id": "art-4-c1",
+   "topico": "art-4",
+   "p": "De onde vem o nome Impressionismo?",
+   "r": "Do quadro \"Impressão, nascer do sol\", de Monet."
+  },
+  {
+   "id": "art-4-c2",
+   "topico": "art-4",
+   "p": "Van Gogh era impressionista?",
+   "r": "Ele costuma ser classificado como pós-impressionista."
+  },
+  {
+   "id": "art-5-c1",
+   "topico": "art-5",
+   "p": "Tarsila do Amaral participou da Semana de 1922?",
+   "r": "Não. Ela estava na Europa e se juntou ao grupo depois."
+  },
+  {
+   "id": "art-5-c2",
+   "topico": "art-5",
+   "p": "Quem escreveu o Manifesto Antropófago?",
+   "r": "Oswald de Andrade, em 1928."
+  },
+  {
+   "id": "prg-1-c1",
+   "topico": "prg-1",
+   "p": "Em Python, o que input() devolve?",
+   "r": "Sempre um texto. Use int() ou float() para fazer contas."
+  },
+  {
+   "id": "prg-1-c2",
+   "topico": "prg-1",
+   "p": "Qual a diferença entre = e ==?",
+   "r": "Um = guarda um valor. Dois == comparam."
+  },
+  {
+   "id": "prg-2-c1",
+   "topico": "prg-2",
+   "p": "Em Python, o que elif faz?",
+   "r": "Testa outra condição, só se as anteriores falharam."
+  },
+  {
+   "id": "prg-2-c2",
+   "topico": "prg-2",
+   "p": "Quanto vale: não (verdadeiro e falso)?",
+   "r": "Verdadeiro."
+  },
+  {
+   "id": "prg-3-c1",
+   "topico": "prg-3",
+   "p": "Em Python, quais números range(3) produz?",
+   "r": "0, 1 e 2."
+  },
+  {
+   "id": "prg-3-c2",
+   "topico": "prg-3",
+   "p": "O que é um laço infinito?",
+   "r": "O que nunca termina, porque a condição nunca fica falsa."
+  },
+  {
+   "id": "prg-4-c1",
+   "topico": "prg-4",
+   "p": "O que é um parâmetro?",
+   "r": "Um nome que recebe o valor passado na chamada da função."
+  },
+  {
+   "id": "prg-4-c2",
+   "topico": "prg-4",
+   "p": "Em Python, o que uma função sem return devolve?",
+   "r": "None."
+  },
+  {
+   "id": "prg-5-c1",
+   "topico": "prg-5",
+   "p": "Git e GitHub são a mesma coisa?",
+   "r": "Não. Git é a ferramenta. GitHub é um site que hospeda projetos Git."
+  },
+  {
+   "id": "prg-5-c2",
+   "topico": "prg-5",
+   "p": "Para que serve uma branch?",
+   "r": "Trabalhar em uma linha separada, sem mexer na principal."
+  }
+ ],
+ "questoes": [
+  {
+   "id": "mat-1-q1",
+   "topico": "mat-1",
+   "p": "Quanto é 2 + 3 × 4?",
+   "o": [
+    "14",
+    "20",
+    "9",
+    "10"
+   ],
+   "e": "Multiplica antes: 3 × 4 = 12. Depois soma: 2 + 12 = 14."
+  },
+  {
+   "id": "mat-1-q2",
+   "topico": "mat-1",
+   "p": "Quanto é 10 + 4 × 2?",
+   "o": [
+    "18",
+    "28",
+    "16",
+    "42"
+   ],
+   "e": "Multiplica antes: 4 × 2 = 8. Depois soma: 10 + 8 = 18."
+  },
+  {
+   "id": "mat-1-q3",
+   "topico": "mat-1",
+   "p": "Quanto é 7 + 5 × 3?",
+   "o": [
+    "22",
+    "36",
+    "15",
+    "38"
+   ],
+   "e": "Multiplica antes: 5 × 3 = 15. Depois soma: 7 + 15 = 22."
+  },
+  {
+   "id": "mat-1-q4",
+   "topico": "mat-1",
+   "p": "Quanto é 20 + 2 × 6?",
+   "o": [
+    "32",
+    "132",
+    "28",
+    "46"
+   ],
+   "e": "Multiplica antes: 2 × 6 = 12. Depois soma: 20 + 12 = 32."
+  },
+  {
+   "id": "mat-1-q5",
+   "topico": "mat-1",
+   "p": "Quanto é (6 + 2) × 3?",
+   "o": [
+    "24",
+    "12",
+    "15",
+    "11"
+   ],
+   "e": "Parênteses primeiro: 6 + 2 = 8. Depois 8 × 3 = 24."
+  },
+  {
+   "id": "mat-1-q6",
+   "topico": "mat-1",
+   "p": "Quanto é (9 + 4) × 2?",
+   "o": [
+    "26",
+    "17",
+    "38",
+    "15"
+   ],
+   "e": "Parênteses primeiro: 9 + 4 = 13. Depois 13 × 2 = 26."
+  },
+  {
+   "id": "mat-1-q7",
+   "topico": "mat-1",
+   "p": "Quanto é 20 − 15 ÷ 3?",
+   "o": [
+    "15",
+    "1,67",
+    "2",
+    "25"
+   ],
+   "e": "Divide antes: 15 ÷ 3 = 5. Depois 20 − 5 = 15."
+  },
+  {
+   "id": "mat-1-q8",
+   "topico": "mat-1",
+   "p": "Quanto é 30 − 12 ÷ 6?",
+   "o": [
+    "28",
+    "3",
+    "12",
+    "32"
+   ],
+   "e": "Divide antes: 12 ÷ 6 = 2. Depois 30 − 2 = 28."
+  },
+  {
+   "id": "mat-2-q1",
+   "topico": "mat-2",
+   "p": "Quanto é 1/7 + 4/7?",
+   "o": [
+    "5/7",
+    "5/14",
+    "4/7",
+    "3/7"
+   ],
+   "e": "O número de baixo é igual: some só os de cima. 1 + 4 = 5."
+  },
+  {
+   "id": "mat-2-q2",
+   "topico": "mat-2",
+   "p": "Quanto é 2/9 + 5/9?",
+   "o": [
+    "7/9",
+    "7/18",
+    "10/9",
+    "3/9"
+   ],
+   "e": "O número de baixo é igual: some só os de cima. 2 + 5 = 7."
+  },
+  {
+   "id": "mat-2-q3",
+   "topico": "mat-2",
+   "p": "Quanto é 1/2 + 1/4?",
+   "o": [
+    "3/4",
+    "2/6",
+    "1/8",
+    "1/4"
+   ],
+   "e": "Deixe os números de baixo iguais: 1/2 = 2/4. Depois 2/4 + 1/4 = 3/4."
+  },
+  {
+   "id": "mat-2-q4",
+   "topico": "mat-2",
+   "p": "Quanto é 1/3 + 1/6?",
+   "o": [
+    "1/2",
+    "2/9",
+    "1/18",
+    "1/6"
+   ],
+   "e": "Deixe os números de baixo iguais: 1/3 = 2/6. Depois 2/6 + 1/6 = 1/2."
+  },
+  {
+   "id": "mat-2-q5",
+   "topico": "mat-2",
+   "p": "Quanto é 1/3 × 2/5?",
+   "o": [
+    "2/15",
+    "3/8",
+    "5/6",
+    "2/8"
+   ],
+   "e": "Multiplique reto: cima 1 × 2 = 2; baixo 3 × 5 = 15."
+  },
+  {
+   "id": "mat-2-q6",
+   "topico": "mat-2",
+   "p": "Quanto é 3/4 × 1/2?",
+   "o": [
+    "3/8",
+    "4/6",
+    "6/4",
+    "3/6"
+   ],
+   "e": "Multiplique reto: cima 3 × 1 = 3; baixo 4 × 2 = 8."
+  },
+  {
+   "id": "mat-2-q7",
+   "topico": "mat-2",
+   "p": "Quanto é 1/2 ÷ 1/4?",
+   "o": [
+    "2",
+    "1/8",
+    "1/2",
+    "4"
+   ],
+   "e": "Mantém a primeira, vira a segunda e multiplica: 1/2 × 4/1 = 4/2 = 2."
+  },
+  {
+   "id": "mat-2-q8",
+   "topico": "mat-2",
+   "p": "Quanto é 2/3 de 30?",
+   "o": [
+    "20",
+    "10",
+    "15",
+    "27"
+   ],
+   "e": "Divida pelo de baixo: 30 ÷ 3 = 10. Multiplique pelo de cima: 10 × 2 = 20."
+  },
+  {
+   "id": "mat-2-q9",
+   "topico": "mat-2",
+   "p": "Quanto é 3/4 de 20?",
+   "o": [
+    "15",
+    "5",
+    "6,67",
+    "16"
+   ],
+   "e": "Divida pelo de baixo: 20 ÷ 4 = 5. Multiplique pelo de cima: 5 × 3 = 15."
+  },
+  {
+   "id": "mat-3-q1",
+   "topico": "mat-3",
+   "p": "Quanto é 2,5 + 1,25?",
+   "o": [
+    "3,75",
+    "3,48",
+    "4,75",
+    "0,375"
+   ],
+   "e": "Alinhe as vírgulas: 2,50 + 1,25 = 3,75."
+  },
+  {
+   "id": "mat-3-q2",
+   "topico": "mat-3",
+   "p": "Quanto é 5,2 + 2,35?",
+   "o": [
+    "7,55",
+    "7,28",
+    "8,55",
+    "0,755"
+   ],
+   "e": "Alinhe as vírgulas: 5,20 + 2,35 = 7,55."
+  },
+  {
+   "id": "mat-3-q3",
+   "topico": "mat-3",
+   "p": "Quanto é 10 − 4,5?",
+   "o": [
+    "5,5",
+    "6,5",
+    "5,2",
+    "14,5"
+   ],
+   "e": "Alinhe as vírgulas e complete com zero: 10,00 − 4,50 = 5,50."
+  },
+  {
+   "id": "mat-3-q4",
+   "topico": "mat-3",
+   "p": "Quanto é 7,3 − 2,15?",
+   "o": [
+    "5,15",
+    "6,15",
+    "4,85",
+    "9,45"
+   ],
+   "e": "Alinhe as vírgulas e complete com zero: 7,30 − 2,15 = 5,15."
+  },
+  {
+   "id": "mat-3-q5",
+   "topico": "mat-3",
+   "p": "Quanto é 2,5 × 4?",
+   "o": [
+    "10",
+    "100",
+    "1",
+    "6,5"
+   ],
+   "e": "Faça a conta e confira o tamanho: 2,5 × 4 = 10."
+  },
+  {
+   "id": "mat-3-q6",
+   "topico": "mat-3",
+   "p": "Quanto é 1,2 × 0,5?",
+   "o": [
+    "0,6",
+    "6",
+    "0,06",
+    "1,7"
+   ],
+   "e": "Faça a conta e confira o tamanho: 1,2 × 0,5 = 0,6."
+  },
+  {
+   "id": "mat-3-q7",
+   "topico": "mat-3",
+   "p": "Como se escreve 5/100 com vírgula?",
+   "o": [
+    "0,05",
+    "0,5",
+    "5,00",
+    "0,005"
+   ],
+   "e": "Dividir por 100 anda a vírgula 2 casas para a esquerda: 0,05."
+  },
+  {
+   "id": "mat-3-q8",
+   "topico": "mat-3",
+   "p": "Qual número é maior?",
+   "o": [
+    "0,5",
+    "0,45",
+    "0,05",
+    "0,405"
+   ],
+   "e": "Complete com zeros: 0,500 é maior que 0,450, 0,405 e 0,050."
+  },
+  {
+   "id": "mat-4-q1",
+   "topico": "mat-4",
+   "p": "Quanto é 10% de 250?",
+   "o": [
+    "25",
+    "2,5",
+    "240"
+   ],
+   "e": "10% é 10/100. 250 × 10 ÷ 100 = 25."
+  },
+  {
+   "id": "mat-4-q2",
+   "topico": "mat-4",
+   "p": "Quanto é 5% de 80?",
+   "o": [
+    "4",
+    "16",
+    "0,4",
+    "75"
+   ],
+   "e": "5% é 5/100. 80 × 5 ÷ 100 = 4."
+  },
+  {
+   "id": "mat-4-q3",
+   "topico": "mat-4",
+   "p": "Quanto é 25% de 60?",
+   "o": [
+    "15",
+    "2,4",
+    "1,5",
+    "35"
+   ],
+   "e": "25% é 25/100. 60 × 25 ÷ 100 = 15."
+  },
+  {
+   "id": "mat-4-q4",
+   "topico": "mat-4",
+   "p": "Quanto é 30% de 200?",
+   "o": [
+    "60",
+    "6,67",
+    "6",
+    "170"
+   ],
+   "e": "30% é 30/100. 200 × 30 ÷ 100 = 60."
+  },
+  {
+   "id": "mat-4-q5",
+   "topico": "mat-4",
+   "p": "Um produto de R$ 200 teve 15% de desconto. Qual é o preço final?",
+   "o": [
+    "R$ 170",
+    "R$ 30",
+    "R$ 185",
+    "R$ 230"
+   ],
+   "e": "O desconto é R$ 30. Então 200 − 30 = 170."
+  },
+  {
+   "id": "mat-4-q6",
+   "topico": "mat-4",
+   "p": "Um produto de R$ 80 teve 25% de desconto. Qual é o preço final?",
+   "o": [
+    "R$ 60",
+    "R$ 20",
+    "R$ 55",
+    "R$ 100"
+   ],
+   "e": "O desconto é R$ 20. Então 80 − 20 = 60."
+  },
+  {
+   "id": "mat-4-q7",
+   "topico": "mat-4",
+   "p": "Um salário de R$ 1.000 teve aumento de 20%. Quanto ficou?",
+   "o": [
+    "R$ 1.200",
+    "R$ 1.020",
+    "R$ 200",
+    "R$ 800"
+   ],
+   "e": "O aumento é de R$ 200. Então 1.000 + 200 = 1.200."
+  },
+  {
+   "id": "mat-4-q8",
+   "topico": "mat-4",
+   "p": "30 é quantos por cento de 120?",
+   "o": [
+    "25%",
+    "30%",
+    "40%",
+    "4%"
+   ],
+   "e": "30 ÷ 120 = 0,25, que é 25%."
+  },
+  {
+   "id": "mat-5-q1",
+   "topico": "mat-5",
+   "p": "Qual é a razão entre 40 e 20?",
+   "o": [
+    "2",
+    "1/2",
+    "20",
+    "60"
+   ],
+   "e": "Razão é divisão, na ordem do enunciado: 40 ÷ 20 = 2."
+  },
+  {
+   "id": "mat-5-q2",
+   "topico": "mat-5",
+   "p": "2 canetas custam R$ 6. Quanto custam 4?",
+   "o": [
+    "R$ 12",
+    "R$ 10",
+    "R$ 24",
+    "R$ 3"
+   ],
+   "e": "Cada item custa R$ 3. 4 × 3 = 12."
+  },
+  {
+   "id": "mat-5-q3",
+   "topico": "mat-5",
+   "p": "3 cadernos custam R$ 24. Quanto custam 5?",
+   "o": [
+    "R$ 40",
+    "R$ 29",
+    "R$ 120",
+    "R$ 8"
+   ],
+   "e": "Cada item custa R$ 8. 5 × 8 = 40."
+  },
+  {
+   "id": "mat-5-q4",
+   "topico": "mat-5",
+   "p": "4 pedreiros fazem um serviço em 6 dias. No mesmo ritmo, em quantos dias 8 pedreiros fazem?",
+   "o": [
+    "3",
+    "12",
+    "6",
+    "24"
+   ],
+   "e": "É inversa. O serviço todo são 4 × 6 = 24. Dividido por 8: 3 dias."
+  },
+  {
+   "id": "mat-5-q5",
+   "topico": "mat-5",
+   "p": "6 máquinas fazem um serviço em 10 dias. No mesmo ritmo, em quantos dias 3 máquinas fazem?",
+   "o": [
+    "20",
+    "5",
+    "10",
+    "60"
+   ],
+   "e": "É inversa. O serviço todo são 6 × 10 = 60. Dividido por 3: 20 dias."
+  },
+  {
+   "id": "mat-5-q6",
+   "topico": "mat-5",
+   "p": "Uma viagem dura 3 h a 80 km/h. A 120 km/h, quanto dura?",
+   "o": [
+    "2 h",
+    "4 h 30 min",
+    "3 h",
+    "2 h 30 min"
+   ],
+   "e": "A distância é 3 × 80 = 240 km. A 120 km/h: 240 ÷ 120 = 2 h."
+  },
+  {
+   "id": "mat-6-q1",
+   "topico": "mat-6",
+   "p": "Se x − 3 = 9, quanto vale x?",
+   "o": [
+    "12",
+    "6",
+    "27",
+    "9"
+   ],
+   "e": "O 3 passa somando: x = 9 + 3 = 12."
+  },
+  {
+   "id": "mat-6-q2",
+   "topico": "mat-6",
+   "p": "Se x − 7 = 10, quanto vale x?",
+   "o": [
+    "17",
+    "3",
+    "70",
+    "10"
+   ],
+   "e": "O 7 passa somando: x = 10 + 7 = 17."
+  },
+  {
+   "id": "mat-6-q3",
+   "topico": "mat-6",
+   "p": "Se 2x = 10, quanto vale x?",
+   "o": [
+    "5",
+    "8",
+    "20",
+    "12"
+   ],
+   "e": "O 2 multiplica, então passa dividindo: 10 ÷ 2 = 5."
+  },
+  {
+   "id": "mat-6-q4",
+   "topico": "mat-6",
+   "p": "Se 3x = 12, quanto vale x?",
+   "o": [
+    "4",
+    "9",
+    "36",
+    "15"
+   ],
+   "e": "O 3 multiplica, então passa dividindo: 12 ÷ 3 = 4."
+  },
+  {
+   "id": "mat-6-q5",
+   "topico": "mat-6",
+   "p": "Se 2x + 3 = 11, quanto vale x?",
+   "o": [
+    "4",
+    "8",
+    "7",
+    "5,5"
+   ],
+   "e": "Tire 3: 2x = 8. Divida por 2: x = 4."
+  },
+  {
+   "id": "mat-6-q6",
+   "topico": "mat-6",
+   "p": "Se 4x + 5 = 25, quanto vale x?",
+   "o": [
+    "5",
+    "20",
+    "7,5",
+    "6,25"
+   ],
+   "e": "Tire 5: 4x = 20. Divida por 4: x = 5."
+  },
+  {
+   "id": "mat-6-q7",
+   "topico": "mat-6",
+   "p": "Natália tem o triplo da idade de Ana. Natália tem 12 anos. Qual é a idade de Ana?",
+   "o": [
+    "4 anos",
+    "36 anos",
+    "9 anos",
+    "15 anos"
+   ],
+   "e": "3x = 12, então x = 12 ÷ 3 = 4."
+  },
+  {
+   "id": "mat-7-q1",
+   "topico": "mat-7",
+   "p": "Qual é o MMC de 4 e 6?",
+   "o": [
+    "12",
+    "48",
+    "2",
+    "10"
+   ],
+   "e": "É o menor número que está na tabuada dos dois: 12."
+  },
+  {
+   "id": "mat-7-q2",
+   "topico": "mat-7",
+   "p": "Qual é o MMC de 6 e 8?",
+   "o": [
+    "24",
+    "96",
+    "2",
+    "14"
+   ],
+   "e": "É o menor número que está na tabuada dos dois: 24."
+  },
+  {
+   "id": "mat-7-q3",
+   "topico": "mat-7",
+   "p": "Qual é o MMC de 5 e 10?",
+   "o": [
+    "10",
+    "100",
+    "5",
+    "15"
+   ],
+   "e": "É o menor número que está na tabuada dos dois: 10."
+  },
+  {
+   "id": "mat-7-q4",
+   "topico": "mat-7",
+   "p": "Qual é o MDC de 12 e 18?",
+   "o": [
+    "6",
+    "36",
+    "7",
+    "1"
+   ],
+   "e": "É o maior número que divide os dois sem sobra: 6."
+  },
+  {
+   "id": "mat-7-q5",
+   "topico": "mat-7",
+   "p": "Qual é o MDC de 10 e 15?",
+   "o": [
+    "5",
+    "30",
+    "6",
+    "1"
+   ],
+   "e": "É o maior número que divide os dois sem sobra: 5."
+  },
+  {
+   "id": "mat-7-q6",
+   "topico": "mat-7",
+   "p": "Qual é o MDC de 16 e 24?",
+   "o": [
+    "8",
+    "48",
+    "9",
+    "1"
+   ],
+   "e": "É o maior número que divide os dois sem sobra: 8."
+  },
+  {
+   "id": "mat-7-q7",
+   "topico": "mat-7",
+   "p": "Um remédio é tomado de 6 em 6 horas e outro de 8 em 8. Tomados juntos agora, em quantas horas coincidem de novo?",
+   "o": [
+    "24",
+    "14",
+    "48",
+    "2"
+   ],
+   "e": "Quando algo se repete e queremos o próximo encontro, usamos o MMC. MMC de 6 e 8 = 24."
+  },
+  {
+   "id": "mat-8-q1",
+   "topico": "mat-8",
+   "p": "Quantos minutos há em 2 horas e meia?",
+   "o": [
+    "150",
+    "120",
+    "230",
+    "250"
+   ],
+   "e": "2 × 60 = 120, mais 30 = 150."
+  },
+  {
+   "id": "mat-8-q2",
+   "topico": "mat-8",
+   "p": "Quantos gramas há em 1,5 kg?",
+   "o": [
+    "1.500",
+    "150",
+    "15",
+    "15.000"
+   ],
+   "e": "1 kg = 1.000 g. 1,5 × 1.000 = 1.500."
+  },
+  {
+   "id": "mat-8-q3",
+   "topico": "mat-8",
+   "p": "Quantos metros há em 3,2 km?",
+   "o": [
+    "3.200",
+    "320",
+    "32",
+    "32.000"
+   ],
+   "e": "1 km = 1.000 m. 3,2 × 1.000 = 3.200."
+  },
+  {
+   "id": "mat-8-q4",
+   "topico": "mat-8",
+   "p": "Para terminar o mesmo trabalho em menos dias, as horas por dia:",
+   "o": [
+    "aumentam",
+    "diminuem",
+    "ficam iguais"
+   ],
+   "e": "Menos dias pedem mais horas por dia. São grandezas inversas."
+  },
+  {
+   "id": "mat-8-q5",
+   "topico": "mat-8",
+   "p": "2 máquinas em 3 horas fazem 60 peças. Quantas peças 4 máquinas fazem em 5 horas?",
+   "o": [
+    "200",
+    "120",
+    "100",
+    "240"
+   ],
+   "e": "Uma máquina faz 60 ÷ 2 ÷ 3 = 10 por hora. 10 × 4 × 5 = 200."
+  },
+  {
+   "id": "mat-8-q6",
+   "topico": "mat-8",
+   "p": "3 máquinas em 4 horas fazem 120 peças. Quantas peças 5 máquinas fazem em 6 horas?",
+   "o": [
+    "300",
+    "200",
+    "180",
+    "600"
+   ],
+   "e": "Uma máquina faz 120 ÷ 3 ÷ 4 = 10 por hora. 10 × 5 × 6 = 300."
+  },
+  {
+   "id": "mat-9-q1",
+   "topico": "mat-9",
+   "p": "Qual é o juro simples de R$ 200 a 2% ao mês por 1 mês?",
+   "o": [
+    "R$ 4",
+    "R$ 204",
+    "R$ 40",
+    "R$ 400"
+   ],
+   "e": "J = C × i × t = 200 × 0,02 × 1 = 4."
+  },
+  {
+   "id": "mat-9-q2",
+   "topico": "mat-9",
+   "p": "Qual é o juro simples de R$ 1.000 a 3% ao mês por 4 meses?",
+   "o": [
+    "R$ 120",
+    "R$ 1.120",
+    "R$ 1.200",
+    "R$ 12.000"
+   ],
+   "e": "J = C × i × t = 1.000 × 0,03 × 4 = 120."
+  },
+  {
+   "id": "mat-9-q3",
+   "topico": "mat-9",
+   "p": "Qual é o juro simples de R$ 500 a 2% ao mês por 6 meses?",
+   "o": [
+    "R$ 60",
+    "R$ 560",
+    "R$ 600",
+    "R$ 6.000"
+   ],
+   "e": "J = C × i × t = 500 × 0,02 × 6 = 60."
+  },
+  {
+   "id": "mat-9-q4",
+   "topico": "mat-9",
+   "p": "Você aplicou R$ 1.000 a 5% ao mês, juros simples, por 2 meses. Qual é o montante?",
+   "o": [
+    "R$ 1.100",
+    "R$ 100",
+    "R$ 1.050",
+    "R$ 2.000"
+   ],
+   "e": "Juros: 100. Montante é o capital mais os juros: 1.100."
+  },
+  {
+   "id": "mat-9-q5",
+   "topico": "mat-9",
+   "p": "Você aplicou R$ 400 a 10% ao mês, juros simples, por 3 meses. Qual é o montante?",
+   "o": [
+    "R$ 520",
+    "R$ 120",
+    "R$ 440",
+    "R$ 1.200"
+   ],
+   "e": "Juros: 120. Montante é o capital mais os juros: 520."
+  },
+  {
+   "id": "mat-9-q6",
+   "topico": "mat-9",
+   "p": "Como se escreve 5% em decimal?",
+   "o": [
+    "0,05",
+    "0,5",
+    "5,0",
+    "0,005"
+   ],
+   "e": "5% = 5 ÷ 100 = 0,05."
+  },
+  {
+   "id": "mat-10-q1",
+   "topico": "mat-10",
+   "p": "\"O Brasil está na América do Sul OU a Terra é plana.\" Essa frase é:",
+   "o": [
+    "Verdadeira",
+    "Falsa",
+    "Impossível de saber"
+   ],
+   "e": "No \"ou\", basta uma parte verdadeira."
+  },
+  {
+   "id": "mat-10-q2",
+   "topico": "mat-10",
+   "p": "\"2 + 2 = 4 E 5 é par.\" Essa frase é:",
+   "o": [
+    "Falsa",
+    "Verdadeira",
+    "Impossível de saber"
+   ],
+   "e": "No \"e\", todas as partes precisam ser verdadeiras, e 5 não é par."
+  },
+  {
+   "id": "mat-10-q3",
+   "topico": "mat-10",
+   "p": "\"Se P, então Q\" só é falsa quando:",
+   "o": [
+    "P é verdadeira e Q é falsa",
+    "P é falsa e Q é verdadeira",
+    "as duas são falsas",
+    "as duas são verdadeiras"
+   ],
+   "e": "A promessa só é quebrada quando a condição acontece e o resultado não."
+  },
+  {
+   "id": "mat-10-q4",
+   "topico": "mat-10",
+   "p": "Qual é a negação de \"Todo servidor é pontual\"?",
+   "o": [
+    "Algum servidor não é pontual",
+    "Nenhum servidor é pontual",
+    "Todo servidor é atrasado",
+    "Algum servidor é pontual"
+   ],
+   "e": "Para negar \"todo\", basta um caso contrário."
+  },
+  {
+   "id": "mat-10-q5",
+   "topico": "mat-10",
+   "p": "Qual é a negação de \"Estudo e trabalho\"?",
+   "o": [
+    "Não estudo ou não trabalho",
+    "Não estudo e não trabalho",
+    "Estudo ou trabalho",
+    "Se estudo, então trabalho"
+   ],
+   "e": "Negue as duas partes e troque o \"e\" por \"ou\"."
+  },
+  {
+   "id": "mat-10-q6",
+   "topico": "mat-10",
+   "p": "\"Se chove, a rua molha\" equivale a:",
+   "o": [
+    "Se a rua não molha, não chove",
+    "Se a rua molha, chove",
+    "Se não chove, a rua não molha",
+    "Chove e a rua não molha"
+   ],
+   "e": "Inverta a ordem e negue as duas partes."
+  },
+  {
+   "id": "por-1-q1",
+   "topico": "por-1",
+   "p": "Qual é a ideia principal?",
+   "o": [
+    "A água é essencial para o corpo",
+    "A água regula a temperatura",
+    "Especialistas bebem muita água"
+   ],
+   "e": "A 1ª frase traz a ideia; as outras explicam por quê.",
+   "texto": "A água é essencial para o corpo humano. Ela ajuda a controlar a temperatura, transporta nutrientes e elimina toxinas. Por isso, especialistas recomendam beber água ao longo de todo o dia."
+  },
+  {
+   "id": "por-3-q1",
+   "topico": "por-3",
+   "p": "Segundo o texto:",
+   "o": [
+    "Sessões curtas e frequentes funcionam melhor",
+    "Estudar muitas horas seguidas é o melhor",
+    "Descansar atrapalha o aprendizado"
+   ],
+   "e": "\"No entanto\" muda o rumo: a ideia do autor vem depois dele.",
+   "texto": "Muitas pessoas acreditam que estudar muitas horas seguidas é o melhor caminho. No entanto, pesquisas mostram que o cérebro aprende mais com sessões curtas e frequentes, intercaladas com descanso."
+  },
+  {
+   "id": "por-3-q2",
+   "topico": "por-3",
+   "p": "Conclui-se do texto que:",
+   "o": [
+    "Transporte público bom pode diminuir o uso de carros",
+    "Carros são proibidos nas cidades",
+    "Metrôs são sempre confortáveis"
+   ],
+   "e": "Não está escrito com essas palavras, mas a 2ª frase prova a conclusão.",
+   "texto": "O transporte público de qualidade reduz o trânsito e a poluição. Quando ônibus e metrôs são pontuais e confortáveis, mais pessoas deixam o carro em casa."
+  },
+  {
+   "id": "por-1-q2",
+   "topico": "por-1",
+   "p": "Qual a principal defesa citada?",
+   "o": [
+    "Desconfiar e confirmar por outro canal",
+    "Trocar de celular",
+    "Não usar aplicativo de banco"
+   ],
+   "e": "Está escrito na última frase: \"a principal defesa é...\".",
+   "texto": "Os golpes pelo celular cresceram nos últimos anos. Criminosos fingem ser bancos ou parentes e pedem dinheiro com urgência. A principal defesa é desconfiar de pedidos urgentes e confirmar por outro canal antes de qualquer pagamento."
+  },
+  {
+   "id": "por-1-q3",
+   "topico": "por-1",
+   "p": "Para o autor, dormir bem:",
+   "o": [
+    "Faz parte do estudo",
+    "É uma pausa nos estudos",
+    "Só importa antes da prova"
+   ],
+   "e": "A última frase resume: \"é parte do estudo, e não uma pausa dele\".",
+   "texto": "O sono não é tempo perdido. Durante a noite, o cérebro organiza as informações do dia e transforma o que foi estudado em memória de longo prazo. Quem dorme pouco tem mais dificuldade de concentração e esquece com mais facilidade. Por isso, uma boa noite de sono é parte do estudo, e não uma pausa dele."
+  },
+  {
+   "id": "por-1-q4",
+   "topico": "por-1",
+   "p": "O texto defende que:",
+   "o": [
+    "Ler ajuda, mas também é preciso escrever",
+    "Basta ler muito para escrever bem",
+    "Escrever atrapalha a leitura"
+   ],
+   "e": "\"Ainda assim, não basta ler\" mostra que a leitura sozinha não é suficiente.",
+   "texto": "A leitura frequente amplia o vocabulário e melhora a escrita. Quem lê com regularidade encontra palavras novas em contexto e aprende, sem perceber, como as frases são organizadas. Ainda assim, não basta ler: é preciso escrever, porque a escrita obriga o leitor a organizar as próprias ideias."
+  },
+  {
+   "id": "por-1-q5",
+   "topico": "por-1",
+   "p": "Qual é o alerta do texto?",
+   "o": [
+    "Sem inclusão digital, a modernização pode aumentar a desigualdade",
+    "A internet deixou os serviços mais lentos",
+    "Todos já usam bem os serviços online"
+   ],
+   "e": "O \"entretanto\" introduz o problema e a última frase traz o alerta.",
+   "texto": "Nos últimos anos, muitos serviços públicos passaram a ser oferecidos pela internet. Emitir documentos, agendar atendimentos e consultar processos ficou mais rápido para quem tem acesso à rede. Entretanto, parte da população ainda não possui internet de qualidade ou não sabe usar essas ferramentas. Sem políticas de inclusão digital, a modernização pode aumentar a desigualdade em vez de reduzi-la."
+  },
+  {
+   "id": "por-3-q3",
+   "topico": "por-3",
+   "p": "Por que as decisões importantes devem ser revisadas por pessoas?",
+   "o": [
+    "Porque os sistemas podem errar e reproduzir preconceitos",
+    "Porque a IA é lenta",
+    "Porque a IA não faz tarefas repetitivas"
+   ],
+   "e": "A causa está na frase anterior, introduzida por \"contudo\".",
+   "texto": "A inteligência artificial já faz parte do trabalho em muitas áreas, desde o atendimento ao cliente até a análise de documentos. Ela é capaz de realizar tarefas repetitivas com rapidez, o que libera as pessoas para atividades que exigem criatividade e julgamento. Contudo, os sistemas podem errar e reproduzir preconceitos presentes nos dados usados para treiná-los. Por esse motivo, especialistas defendem que as decisões importantes continuem sendo revisadas por pessoas."
+  },
+  {
+   "id": "por-1-q6",
+   "topico": "por-1",
+   "p": "Onde costuma ficar a ideia principal do parágrafo?",
+   "o": [
+    "Na primeira frase",
+    "Na última palavra",
+    "Nos exemplos"
+   ],
+   "e": "Em geral, a primeira frase apresenta a ideia e as outras explicam."
+  },
+  {
+   "id": "por-1-q7",
+   "topico": "por-1",
+   "p": "Qual é um bom jeito de achar a ideia principal?",
+   "o": [
+    "Dizer em uma frase do que o texto fala",
+    "Decorar os números",
+    "Ler só o final"
+   ],
+   "e": "Pergunte: fala de quê? E o que diz sobre isso?"
+  },
+  {
+   "id": "por-2-q1",
+   "topico": "por-2",
+   "p": "Em \"O guarda atencioso ajudou o pedestre\", a palavra \"atencioso\" é:",
+   "o": [
+    "adjetivo",
+    "verbo",
+    "substantivo"
+   ],
+   "e": "Ela diz como é o guarda: é uma característica."
+  },
+  {
+   "id": "por-2-q2",
+   "topico": "por-2",
+   "p": "Em \"O guarda atencioso ajudou o pedestre\", a palavra \"ajudou\" é:",
+   "o": [
+    "verbo",
+    "adjetivo",
+    "substantivo"
+   ],
+   "e": "Indica uma ação: ajudar."
+  },
+  {
+   "id": "por-2-q3",
+   "topico": "por-2",
+   "p": "Qual destas palavras indica ação?",
+   "o": [
+    "escrever",
+    "felicidade",
+    "azul"
+   ],
+   "e": "\"Escrever\" é verbo. \"Felicidade\" é substantivo e \"azul\" dá característica."
+  },
+  {
+   "id": "por-2-q4",
+   "topico": "por-2",
+   "p": "Qual destas palavras é um substantivo?",
+   "o": [
+    "beleza",
+    "bonito",
+    "embelezar"
+   ],
+   "e": "\"Beleza\" é nome: a beleza. \"Bonito\" é adjetivo e \"embelezar\" é verbo."
+  },
+  {
+   "id": "por-2-q5",
+   "topico": "por-2",
+   "p": "Em \"O jantar estava ótimo\", a palavra \"jantar\" é:",
+   "o": [
+    "substantivo",
+    "verbo",
+    "adjetivo"
+   ],
+   "e": "O artigo \"o\" transforma a palavra em nome: o jantar."
+  },
+  {
+   "id": "por-3-q4",
+   "topico": "por-3",
+   "p": "\"De acordo com o texto\" pede:",
+   "o": [
+    "a informação que está no texto",
+    "a sua opinião",
+    "o que você viu no jornal"
+   ],
+   "e": "Só vale o que o texto permite provar."
+  },
+  {
+   "id": "por-3-q5",
+   "topico": "por-3",
+   "p": "\"O atendimento funciona das 8h às 14h.\" O que se entende?",
+   "o": [
+    "Não há atendimento às 15h",
+    "Trabalham mal à tarde",
+    "O público prefere ir cedo"
+   ],
+   "e": "As outras opções são opinião. A frase só informa o horário."
+  },
+  {
+   "id": "por-3-q6",
+   "topico": "por-3",
+   "p": "\"Ele parou de fumar.\" O que se entende?",
+   "o": [
+    "Ele fumava antes",
+    "Ele está doente",
+    "Ele nunca fumou"
+   ],
+   "e": "Só para de fumar quem fumava. O motivo não foi dito."
+  },
+  {
+   "id": "por-4-q1",
+   "topico": "por-4",
+   "p": "Qual palavra leva acento por ser proparoxítona?",
+   "o": [
+    "lâmpada",
+    "café",
+    "também"
+   ],
+   "e": "A sílaba forte é a antepenúltima: LÂM-pa-da. Toda proparoxítona leva acento."
+  },
+  {
+   "id": "por-4-q2",
+   "topico": "por-4",
+   "p": "Qual frase está certa?",
+   "o": [
+    "Não fui porque choveu.",
+    "Porque você não atendeu?",
+    "Ele está sério porque?"
+   ],
+   "e": "\"Porque\" junto explica. Em pergunta, use \"por que\" no início e \"por quê\" no fim."
+  },
+  {
+   "id": "por-4-q3",
+   "topico": "por-4",
+   "p": "\"Quero entender o ___ da confusão.\"",
+   "o": [
+    "porquê",
+    "por que",
+    "por quê",
+    "porque"
+   ],
+   "e": "Com \"o\" antes, é nome: o porquê, o motivo."
+  },
+  {
+   "id": "por-4-q4",
+   "topico": "por-4",
+   "p": "\"Quero ir, ___ estou cansado.\"",
+   "o": [
+    "mas",
+    "mais",
+    "más"
+   ],
+   "e": "\"Mas\" indica oposição, como \"porém\". \"Mais\" indica quantidade."
+  },
+  {
+   "id": "por-5-q1",
+   "topico": "por-5",
+   "p": "Qual frase está certa?",
+   "o": [
+    "O funcionário público assinou o documento.",
+    "O funcionário público, assinou o documento.",
+    "O funcionário, público assinou o documento."
+   ],
+   "e": "Não se separa o sujeito do verbo com vírgula."
+  },
+  {
+   "id": "por-5-q2",
+   "topico": "por-5",
+   "p": "Em qual frase a vírgula separa um chamado?",
+   "o": [
+    "Maria, venha cá.",
+    "Comprei caneta, lápis e borracha.",
+    "Aracaju, 28 de dezembro."
+   ],
+   "e": "Maria é a pessoa com quem se fala."
+  },
+  {
+   "id": "por-5-q3",
+   "topico": "por-5",
+   "p": "Qual frase está certa?",
+   "o": [
+    "Brasília, capital do Brasil, é planejada.",
+    "Brasília, capital do Brasil é planejada.",
+    "Brasília capital do Brasil, é planejada."
+   ],
+   "e": "A explicação no meio da frase fica entre duas vírgulas."
+  },
+  {
+   "id": "por-5-q4",
+   "topico": "por-5",
+   "p": "Qual frase está certa?",
+   "o": [
+    "Estudei muito, mas não terminei.",
+    "Estudei muito mas, não terminei.",
+    "Estudei, muito mas não terminei."
+   ],
+   "e": "A vírgula vem antes do \"mas\"."
+  },
+  {
+   "id": "por-6-q1",
+   "topico": "por-6",
+   "p": "Qual frase está certa?",
+   "o": [
+    "Os candidatos fizeram a prova.",
+    "Os candidatos fez a prova.",
+    "O candidato fizeram a prova."
+   ],
+   "e": "Sujeito no plural pede verbo no plural."
+  },
+  {
+   "id": "por-6-q2",
+   "topico": "por-6",
+   "p": "\"___ muitos recursos contra a prova.\"",
+   "o": [
+    "Houve",
+    "Houveram",
+    "Haviam"
+   ],
+   "e": "\"Haver\" com sentido de existir fica no singular."
+  },
+  {
+   "id": "por-6-q3",
+   "topico": "por-6",
+   "p": "Qual frase está certa?",
+   "o": [
+    "Faz cinco meses que estudo.",
+    "Fazem cinco meses que estudo.",
+    "Fizeram cinco meses que estudo."
+   ],
+   "e": "\"Fazer\" indicando tempo fica no singular."
+  },
+  {
+   "id": "por-6-q4",
+   "topico": "por-6",
+   "p": "\"___ dois candidatos na sala.\"",
+   "o": [
+    "Existem",
+    "Existe",
+    "Haviam"
+   ],
+   "e": "\"Existir\" concorda normalmente: dois candidatos existem."
+  },
+  {
+   "id": "por-7-q1",
+   "topico": "por-7",
+   "p": "Qual está certa?",
+   "o": [
+    "menos pessoas",
+    "menas pessoas",
+    "menos pessoa"
+   ],
+   "e": "\"Menas\" não existe. \"Menos\" nunca muda."
+  },
+  {
+   "id": "por-7-q2",
+   "topico": "por-7",
+   "p": "\"Seguem ___ os documentos.\"",
+   "o": [
+    "anexos",
+    "anexo",
+    "anexas"
+   ],
+   "e": "\"Anexo\" concorda com o nome: documentos anexos."
+  },
+  {
+   "id": "por-7-q3",
+   "topico": "por-7",
+   "p": "\"Ela está ___ cansada.\"",
+   "o": [
+    "meio",
+    "meia",
+    "meios"
+   ],
+   "e": "Com sentido de \"um pouco\", \"meio\" não muda."
+  },
+  {
+   "id": "por-7-q4",
+   "topico": "por-7",
+   "p": "\"Ela disse: muito ___.\"",
+   "o": [
+    "obrigada",
+    "obrigado",
+    "obrigados"
+   ],
+   "e": "A palavra concorda com quem agradece: ela, obrigada."
+  },
+  {
+   "id": "por-8-q1",
+   "topico": "por-8",
+   "p": "Qual frase está certa?",
+   "o": [
+    "Fui à biblioteca.",
+    "Começou à estudar.",
+    "Entreguei à ele."
+   ],
+   "e": "Troque por masculino: fui ao museu. Apareceu \"ao\", então há crase."
+  },
+  {
+   "id": "por-8-q2",
+   "topico": "por-8",
+   "p": "Antes de qual palavra a crase é proibida?",
+   "o": [
+    "verbo",
+    "nome feminino",
+    "hora exata"
+   ],
+   "e": "Verbo não aceita o artigo \"a\": começou a estudar."
+  },
+  {
+   "id": "por-8-q3",
+   "topico": "por-8",
+   "p": "\"Refiro-me ___ candidata.\"",
+   "o": [
+    "à",
+    "a",
+    "há"
+   ],
+   "e": "Quem se refere, se refere a algo. Troque: refiro-me ao candidato."
+  },
+  {
+   "id": "por-8-q4",
+   "topico": "por-8",
+   "p": "\"A reunião começa ___ 14 horas.\"",
+   "o": [
+    "às",
+    "as",
+    "ás"
+   ],
+   "e": "Hora exata leva crase: às 14 horas."
+  },
+  {
+   "id": "por-9-q1",
+   "topico": "por-9",
+   "p": "Com sentido de ver, qual está certa na norma-padrão?",
+   "o": [
+    "Assisti ao filme.",
+    "Assisti o filme.",
+    "Assisti no filme."
+   ],
+   "e": "\"Assistir\", quando é ver, pede \"a\"."
+  },
+  {
+   "id": "por-9-q2",
+   "topico": "por-9",
+   "p": "Qual frase está certa na norma-padrão?",
+   "o": [
+    "Prefiro ler a ver TV.",
+    "Prefiro ler do que ver TV.",
+    "Prefiro mais ler do que ver TV."
+   ],
+   "e": "Quem prefere, prefere uma coisa a outra."
+  },
+  {
+   "id": "por-9-q3",
+   "topico": "por-9",
+   "p": "Qual frase está certa na norma-padrão?",
+   "o": [
+    "Obedeça ao regulamento.",
+    "Obedeça o regulamento.",
+    "Obedeça no regulamento."
+   ],
+   "e": "\"Obedecer\" pede \"a\": obedecer ao regulamento."
+  },
+  {
+   "id": "por-9-q4",
+   "topico": "por-9",
+   "p": "Qual frase está certa na norma-padrão?",
+   "o": [
+    "Cheguei ao trabalho.",
+    "Cheguei no trabalho.",
+    "Cheguei em o trabalho."
+   ],
+   "e": "Quem chega, chega a algum lugar."
+  },
+  {
+   "id": "por-10-q1",
+   "topico": "por-10",
+   "p": "\"Estudou, contudo não passou.\" A palavra \"contudo\" indica:",
+   "o": [
+    "oposição",
+    "adição",
+    "causa"
+   ],
+   "e": "Tem o mesmo sentido de \"porém\"."
+  },
+  {
+   "id": "por-10-q2",
+   "topico": "por-10",
+   "p": "Qual palavra indica conclusão?",
+   "o": [
+    "portanto",
+    "embora",
+    "porque"
+   ],
+   "e": "\"Portanto\" tem o sentido de \"por isso\"."
+  },
+  {
+   "id": "por-10-q3",
+   "topico": "por-10",
+   "p": "\"Comprei o livro. Lerei o livro amanhã.\" Qual é a melhor forma de evitar a repetição?",
+   "o": [
+    "Comprei o livro e o lerei amanhã.",
+    "Comprei o livro e lerei ele amanhã.",
+    "Comprei o livro e lhe lerei amanhã."
+   ],
+   "e": "Na norma-padrão, \"o\" substitui \"o livro\"."
+  },
+  {
+   "id": "por-10-q4",
+   "topico": "por-10",
+   "p": "\"Não saiu, já que chovia.\" A expressão \"já que\" indica:",
+   "o": [
+    "causa",
+    "oposição",
+    "conclusão"
+   ],
+   "e": "Diz o motivo de não ter saído."
+  },
+  {
+   "id": "por-4-q5",
+   "topico": "por-4",
+   "p": "Fiquei com muito ___ depois do plantão.",
+   "o": [
+    "cansaço",
+    "cançaço",
+    "cansasso"
+   ],
+   "e": "cansaço: \"can\" com N, \"ço\" com Ç."
+  },
+  {
+   "id": "por-4-q6",
+   "topico": "por-4",
+   "p": "Todos foram, ___ ele.",
+   "o": [
+    "exceto",
+    "esceto",
+    "eceto"
+   ],
+   "e": "exceto começa com EX."
+  },
+  {
+   "id": "por-4-q7",
+   "topico": "por-4",
+   "p": "Preciso fazer uma ___ do texto.",
+   "o": [
+    "análise",
+    "análize",
+    "anállise"
+   ],
+   "e": "análise com S."
+  },
+  {
+   "id": "por-4-q8",
+   "topico": "por-4",
+   "p": "Choveu muito, a ___ não parou.",
+   "o": [
+    "chuva",
+    "xuva",
+    "chuba"
+   ],
+   "e": "chuva com CH."
+  },
+  {
+   "id": "por-4-q9",
+   "topico": "por-4",
+   "p": "Não consigo ___ sem óculos.",
+   "o": [
+    "enxergar",
+    "enchergar",
+    "inxergar"
+   ],
+   "e": "Depois de EN, use X: enxergar, enxada, enxugar."
+  },
+  {
+   "id": "por-4-q10",
+   "topico": "por-4",
+   "p": "Tomei uma ___ de café.",
+   "o": [
+    "xícara",
+    "chícara",
+    "xicra"
+   ],
+   "e": "xícara com X."
+  },
+  {
+   "id": "por-4-q11",
+   "topico": "por-4",
+   "p": "O dentista olhou a ___.",
+   "o": [
+    "gengiva",
+    "jengiva",
+    "gemgiva"
+   ],
+   "e": "gengiva com G nas duas."
+  },
+  {
+   "id": "por-4-q12",
+   "topico": "por-4",
+   "p": "Isso é um ___ para o projeto.",
+   "o": [
+    "empecilho",
+    "impecilho",
+    "empecílio"
+   ],
+   "e": "Empecilho começa com EM."
+  },
+  {
+   "id": "por-4-q13",
+   "topico": "por-4",
+   "p": "Ele é um ___ do salão.",
+   "o": [
+    "cabeleireiro",
+    "cabelereiro",
+    "cabeleleiro"
+   ],
+   "e": "cabeleireiro: cabeleira + eiro."
+  },
+  {
+   "id": "por-4-q14",
+   "topico": "por-4",
+   "p": "Estou ___ com a prova.",
+   "o": [
+    "ansioso",
+    "ancioso",
+    "ansiozo"
+   ],
+   "e": "ansioso: ansiedade com S."
+  },
+  {
+   "id": "por-4-q15",
+   "topico": "por-4",
+   "p": "Ele passou ___ da porta.",
+   "o": [
+    "através",
+    "atravéz",
+    "atraves"
+   ],
+   "e": "através termina com S."
+  },
+  {
+   "id": "por-4-q16",
+   "topico": "por-4",
+   "p": "Vou ___ sobre o concurso.",
+   "o": [
+    "pesquisar",
+    "pesquizar",
+    "pesquissar"
+   ],
+   "e": "pesquisar com S (vem de pesquisa)."
+  },
+  {
+   "id": "por-4-q17",
+   "topico": "por-4",
+   "p": "Eu ___ o problema.",
+   "o": [
+    "resolvi",
+    "resolfi",
+    "rezolvi"
+   ],
+   "e": "V × F: \"resolver\" com V e S."
+  },
+  {
+   "id": "por-4-q18",
+   "topico": "por-4",
+   "p": "Ela ___ a porta.",
+   "o": [
+    "bateu",
+    "pateu",
+    "badeu"
+   ],
+   "e": "B × P e D × T: diga devagar \"ba-teu\"."
+  },
+  {
+   "id": "por-4-q19",
+   "topico": "por-4",
+   "p": "O ___ de luz chegou alto.",
+   "o": [
+    "valor",
+    "falor",
+    "valôr"
+   ],
+   "e": "V × F: valor."
+  },
+  {
+   "id": "por-4-q20",
+   "topico": "por-4",
+   "p": "É um ___ estudar todo dia.",
+   "o": [
+    "privilégio",
+    "previlégio",
+    "privilégiu"
+   ],
+   "e": "privilégio: pri-vi."
+  },
+  {
+   "id": "por-4-q21",
+   "topico": "por-4",
+   "p": "Ganhei uma ___ nova.",
+   "o": [
+    "bicicleta",
+    "bicicreta",
+    "bicecleta"
+   ],
+   "e": "bicicleta: bi-ci-cle-ta."
+  },
+  {
+   "id": "por-4-q22",
+   "topico": "por-4",
+   "p": "Isso é um ___ sério.",
+   "o": [
+    "problema",
+    "poblema",
+    "pobrema"
+   ],
+   "e": "pro-ble-ma: o R e o L aparecem."
+  },
+  {
+   "id": "por-4-q23",
+   "topico": "por-4",
+   "p": "Ele chegou e ___ a mesa.",
+   "o": [
+    "pôs",
+    "pois",
+    "poz"
+   ],
+   "e": "pôs (do verbo pôr) com S e acento."
+  },
+  {
+   "id": "por-4-q24",
+   "topico": "por-4",
+   "p": "A ___ do prédio foi rápida.",
+   "o": [
+    "ascensão",
+    "acensão",
+    "assenção"
+   ],
+   "e": "ascensão: SC e SÃO."
+  },
+  {
+   "id": "por-4-q25",
+   "topico": "por-4",
+   "p": "Fiz uma ___ para viajar.",
+   "o": [
+    "mala",
+    "nala",
+    "maula"
+   ],
+   "e": "M × N: diga devagar."
+  },
+  {
+   "id": "por-4-q26",
+   "topico": "por-4",
+   "p": "O ___ estava aberto.",
+   "o": [
+    "portão",
+    "bortão",
+    "portãu"
+   ],
+   "e": "P × B; final ÃO."
+  },
+  {
+   "id": "por-4-q27",
+   "topico": "por-4",
+   "p": "Ela tem ___ anos.",
+   "o": [
+    "dezesseis",
+    "dezeseis",
+    "desesseis"
+   ],
+   "e": "dezesseis: DEZ + E + SSEIS."
+  },
+  {
+   "id": "con-1-q1",
+   "topico": "con-1",
+   "p": "Qual destes é um fundamento da República?",
+   "o": [
+    "A cidadania",
+    "Erradicar a pobreza",
+    "Construir uma sociedade livre",
+    "Garantir o desenvolvimento nacional"
+   ],
+   "e": "As outras opções começam com verbo: são objetivos (art. 3º)."
+  },
+  {
+   "id": "con-1-q2",
+   "topico": "con-1",
+   "p": "Segundo a Constituição, todo o poder emana:",
+   "o": [
+    "do povo",
+    "do Presidente da República",
+    "do Congresso Nacional",
+    "das Forças Armadas"
+   ],
+   "e": "Art. 1º, parágrafo único: o povo exerce o poder por representantes eleitos ou diretamente."
+  },
+  {
+   "id": "con-1-q3",
+   "topico": "con-1",
+   "p": "\"Promover o bem de todos, sem preconceitos\" é:",
+   "o": [
+    "um objetivo fundamental",
+    "um fundamento",
+    "um remédio constitucional",
+    "um princípio das relações internacionais"
+   ],
+   "e": "Está no art. 3º. Repare no verbo \"promover\"."
+  },
+  {
+   "id": "con-2-q1",
+   "topico": "con-2",
+   "p": "Com ordem judicial, a polícia pode entrar numa casa sem consentimento:",
+   "o": [
+    "durante o dia",
+    "a qualquer hora",
+    "só à noite",
+    "nunca"
+   ],
+   "e": "Art. 5º, XI: a determinação judicial vale durante o dia."
+  },
+  {
+   "id": "con-2-q2",
+   "topico": "con-2",
+   "p": "Sobre a liberdade de reunião em local público, é certo dizer que:",
+   "o": [
+    "não precisa de autorização, só de aviso prévio",
+    "precisa de autorização da polícia",
+    "pode ser armada",
+    "é proibida em praças"
+   ],
+   "e": "Art. 5º, XVI: reunião pacífica e sem armas, com aviso prévio à autoridade."
+  },
+  {
+   "id": "con-2-q3",
+   "topico": "con-2",
+   "p": "A Constituição garante a manifestação do pensamento, mas proíbe:",
+   "o": [
+    "o anonimato",
+    "a crítica ao governo",
+    "a opinião religiosa",
+    "a publicação de livros"
+   ],
+   "e": "Art. 5º, IV."
+  },
+  {
+   "id": "con-3-q1",
+   "topico": "con-3",
+   "p": "Para conhecer informações sobre a própria pessoa em um banco de dados do governo, cabe:",
+   "o": [
+    "habeas data",
+    "habeas corpus",
+    "ação popular",
+    "mandado de injunção"
+   ],
+   "e": "Habeas data serve para conhecer ou corrigir informações da própria pessoa."
+  },
+  {
+   "id": "con-3-q2",
+   "topico": "con-3",
+   "p": "Quem pode propor ação popular?",
+   "o": [
+    "Qualquer cidadão",
+    "Só o Ministério Público",
+    "Só partidos políticos",
+    "Qualquer empresa"
+   ],
+   "e": "Art. 5º, LXXIII. Cidadão é quem está em gozo dos direitos políticos."
+  },
+  {
+   "id": "con-3-q3",
+   "topico": "con-3",
+   "p": "Prisão ilegal se combate com:",
+   "o": [
+    "habeas corpus",
+    "habeas data",
+    "mandado de injunção",
+    "ação popular"
+   ],
+   "e": "Protege a liberdade de locomoção."
+  },
+  {
+   "id": "con-4-q1",
+   "topico": "con-4",
+   "p": "Fazer propaganda de obra pública com o nome do prefeito fere principalmente a:",
+   "o": [
+    "impessoalidade",
+    "eficiência",
+    "publicidade",
+    "hierarquia"
+   ],
+   "e": "A propaganda oficial não pode promover a pessoa da autoridade."
+  },
+  {
+   "id": "con-4-q2",
+   "topico": "con-4",
+   "p": "O prazo de validade do concurso público é de:",
+   "o": [
+    "até 2 anos, prorrogável uma vez por igual período",
+    "2 anos, sem prorrogação",
+    "até 4 anos",
+    "3 anos, prorrogável duas vezes"
+   ],
+   "e": "Art. 37, III."
+  },
+  {
+   "id": "con-4-q3",
+   "topico": "con-4",
+   "p": "Para o administrador público, legalidade significa:",
+   "o": [
+    "fazer só o que a lei permite",
+    "fazer tudo o que a lei não proíbe",
+    "seguir o costume",
+    "agir como quiser"
+   ],
+   "e": "Para o particular é o contrário: pode tudo o que a lei não proíbe."
+  },
+  {
+   "id": "con-5-q1",
+   "topico": "con-5",
+   "p": "A estabilidade do servidor efetivo vem após:",
+   "o": [
+    "3 anos de efetivo exercício",
+    "2 anos de efetivo exercício",
+    "5 anos de contribuição",
+    "a posse"
+   ],
+   "e": "Art. 41 da Constituição."
+  },
+  {
+   "id": "con-5-q2",
+   "topico": "con-5",
+   "p": "O servidor estável pode perder o cargo por:",
+   "o": [
+    "processo administrativo com ampla defesa",
+    "ordem verbal do chefe",
+    "mudança de governo",
+    "extinção do órgão"
+   ],
+   "e": "Também por sentença judicial definitiva e por avaliação periódica de desempenho, na forma de lei complementar."
+  },
+  {
+   "id": "con-5-q3",
+   "topico": "con-5",
+   "p": "Quem ocupa só cargo em comissão:",
+   "o": [
+    "não adquire estabilidade",
+    "fica estável em 3 anos",
+    "fica estável em 2 anos",
+    "é sempre concursado"
+   ],
+   "e": "Cargo em comissão é de livre nomeação e exoneração."
+  },
+  {
+   "id": "adm-1-q1",
+   "topico": "adm-1",
+   "p": "Um ato legal, mas que deixou de ser conveniente, deve ser:",
+   "o": [
+    "revogado",
+    "anulado",
+    "convalidado",
+    "cassado"
+   ],
+   "e": "Revogação trata de conveniência e oportunidade."
+  },
+  {
+   "id": "adm-1-q2",
+   "topico": "adm-1",
+   "p": "A anulação de um ato ilegal, em regra, produz efeitos:",
+   "o": [
+    "desde a origem do ato",
+    "só para o futuro",
+    "só depois de 5 anos",
+    "nunca"
+   ],
+   "e": "É o efeito ex tunc. Na revogação, o efeito é só para a frente, ex nunc."
+  },
+  {
+   "id": "adm-1-q3",
+   "topico": "adm-1",
+   "p": "O Judiciário pode, em relação a atos do Executivo:",
+   "o": [
+    "anular os ilegais",
+    "revogar os inconvenientes",
+    "escolher o mérito",
+    "nomear ministros"
+   ],
+   "e": "O Judiciário controla a legalidade, não a conveniência."
+  },
+  {
+   "id": "adm-2-q1",
+   "topico": "adm-2",
+   "p": "Interditar um estabelecimento que vende comida estragada é exercício do poder:",
+   "o": [
+    "de polícia",
+    "disciplinar",
+    "hierárquico",
+    "regulamentar"
+   ],
+   "e": "Atinge particular sem vínculo especial, para proteger a coletividade."
+  },
+  {
+   "id": "adm-2-q2",
+   "topico": "adm-2",
+   "p": "Editar decreto para detalhar como uma lei será aplicada é poder:",
+   "o": [
+    "regulamentar",
+    "de polícia",
+    "disciplinar",
+    "hierárquico"
+   ],
+   "e": "O decreto explica a lei, mas não pode contrariá-la."
+  },
+  {
+   "id": "adm-2-q3",
+   "topico": "adm-2",
+   "p": "Agir além da competência é:",
+   "o": [
+    "excesso de poder",
+    "desvio de finalidade",
+    "omissão",
+    "delegação"
+   ],
+   "e": "No desvio de finalidade, a autoridade é competente, mas busca outro fim."
+  },
+  {
+   "id": "adm-3-q1",
+   "topico": "adm-3",
+   "p": "Qual modalidade foi criada pela Lei 14.133/2021?",
+   "o": [
+    "Diálogo competitivo",
+    "Convite",
+    "Tomada de preços",
+    "Pregão"
+   ],
+   "e": "O pregão já existia. Convite e tomada de preços foram extintos."
+  },
+  {
+   "id": "adm-3-q2",
+   "topico": "adm-3",
+   "p": "Há um único fornecedor possível. O caso é de:",
+   "o": [
+    "inexigibilidade",
+    "dispensa",
+    "pregão",
+    "leilão"
+   ],
+   "e": "Sem competição possível, a licitação é inexigível."
+  },
+  {
+   "id": "adm-3-q3",
+   "topico": "adm-3",
+   "p": "Para comprar bens e serviços comuns, usa-se:",
+   "o": [
+    "pregão",
+    "concurso",
+    "leilão",
+    "diálogo competitivo"
+   ],
+   "e": "O pregão é obrigatório para bens e serviços comuns."
+  },
+  {
+   "id": "adm-4-q1",
+   "topico": "adm-4",
+   "p": "Depois da Lei 14.230/2021, o ato de improbidade exige:",
+   "o": [
+    "dolo",
+    "culpa leve",
+    "qualquer erro",
+    "confissão"
+   ],
+   "e": "É preciso vontade consciente de alcançar o resultado ilícito."
+  },
+  {
+   "id": "adm-4-q2",
+   "topico": "adm-4",
+   "p": "Receber dinheiro para favorecer uma empresa é improbidade por:",
+   "o": [
+    "enriquecimento ilícito",
+    "mera irregularidade",
+    "falta de publicidade",
+    "excesso de prazo"
+   ],
+   "e": "O agente obtém vantagem indevida para si."
+  },
+  {
+   "id": "adm-4-q3",
+   "topico": "adm-4",
+   "p": "Qual NÃO é uma categoria de improbidade?",
+   "o": [
+    "Erro de digitação sem intenção",
+    "Enriquecimento ilícito",
+    "Lesão ao erário",
+    "Ofensa a princípios"
+   ],
+   "e": "Sem dolo não há improbidade."
+  },
+  {
+   "id": "sus-1-q1",
+   "topico": "sus-1",
+   "p": "As instituições privadas podem participar do SUS de forma:",
+   "o": [
+    "complementar",
+    "obrigatória",
+    "exclusiva",
+    "proibida"
+   ],
+   "e": "Art. 199, § 1º, com preferência para filantrópicas e sem fins lucrativos."
+  },
+  {
+   "id": "sus-1-q2",
+   "topico": "sus-1",
+   "p": "São diretrizes constitucionais do SUS:",
+   "o": [
+    "descentralização, atendimento integral e participação da comunidade",
+    "centralização e lucro",
+    "só atendimento de urgência",
+    "pagamento por uso"
+   ],
+   "e": "Art. 198 da Constituição."
+  },
+  {
+   "id": "sus-2-q1",
+   "topico": "sus-2",
+   "p": "Atender primeiro quem está em situação mais grave é exemplo de:",
+   "o": [
+    "equidade",
+    "universalidade",
+    "centralização",
+    "hierarquia funcional"
+   ],
+   "e": "A atenção é maior para quem mais precisa."
+  },
+  {
+   "id": "sus-2-q2",
+   "topico": "sus-2",
+   "p": "Unir prevenção, tratamento e reabilitação corresponde à:",
+   "o": [
+    "integralidade",
+    "regionalização",
+    "universalidade",
+    "gratuidade"
+   ],
+   "e": "Integralidade é o cuidado completo da pessoa."
+  },
+  {
+   "id": "sus-2-q3",
+   "topico": "sus-2",
+   "p": "A Lei 8.080/1990 trata principalmente de:",
+   "o": [
+    "promoção, proteção e recuperação da saúde e organização dos serviços",
+    "carreira militar",
+    "previdência social",
+    "planos de saúde privados"
+   ],
+   "e": "É a Lei Orgânica da Saúde."
+  },
+  {
+   "id": "sus-3-q1",
+   "topico": "sus-3",
+   "p": "O Conselho de Saúde tem caráter:",
+   "o": [
+    "permanente e deliberativo",
+    "provisório e consultivo",
+    "anual e festivo",
+    "privado"
+   ],
+   "e": "Ele atua na formulação de estratégias e no controle da execução, inclusive financeira."
+  },
+  {
+   "id": "sus-3-q2",
+   "topico": "sus-3",
+   "p": "Nos conselhos de saúde, a representação dos usuários é:",
+   "o": [
+    "paritária em relação ao conjunto dos outros segmentos",
+    "de 10%",
+    "de 25%",
+    "proibida"
+   ],
+   "e": "Usuários ocupam metade das vagas."
+  },
+  {
+   "id": "sus-4-q1",
+   "topico": "sus-4",
+   "p": "Pela Lei 12.550/2011, a EBSERH é:",
+   "o": [
+    "empresa pública vinculada ao Ministério da Educação",
+    "autarquia do Ministério da Saúde",
+    "sociedade de economia mista",
+    "organização social"
+   ],
+   "e": "Tem personalidade jurídica de direito privado e capital integralmente da União."
+  },
+  {
+   "id": "sus-4-q2",
+   "topico": "sus-4",
+   "p": "Os serviços de saúde prestados pela EBSERH à população são:",
+   "o": [
+    "integral e exclusivamente no âmbito do SUS",
+    "pagos pelo paciente",
+    "só para servidores",
+    "só para estudantes"
+   ],
+   "e": "Art. 3º, § 1º, da Lei 12.550/2011."
+  },
+  {
+   "id": "ti-1-q1",
+   "topico": "ti-1",
+   "p": "Qual protocolo é orientado à conexão e confirma a entrega?",
+   "o": [
+    "TCP",
+    "UDP",
+    "IP",
+    "ICMP"
+   ],
+   "e": "O TCP abre conexão, numera e confirma os segmentos."
+  },
+  {
+   "id": "ti-1-q2",
+   "topico": "ti-1",
+   "p": "O endereço MAC pertence à camada:",
+   "o": [
+    "de enlace",
+    "de rede",
+    "de transporte",
+    "de aplicação"
+   ],
+   "e": "É a camada 2, onde trabalham os switches."
+  },
+  {
+   "id": "ti-1-q3",
+   "topico": "ti-1",
+   "p": "Qual é a ordem certa, da camada 1 para a 4?",
+   "o": [
+    "Física, enlace, rede, transporte",
+    "Física, rede, enlace, transporte",
+    "Enlace, física, transporte, rede",
+    "Rede, enlace, física, transporte"
+   ],
+   "e": "A física é a base: cabos e sinais."
+  },
+  {
+   "id": "ti-2-q1",
+   "topico": "ti-2",
+   "p": "O HTTPS usa, por padrão, a porta:",
+   "o": [
+    "443",
+    "80",
+    "22",
+    "53"
+   ],
+   "e": "A 80 é do HTTP, sem criptografia."
+  },
+  {
+   "id": "ti-2-q2",
+   "topico": "ti-2",
+   "p": "Um computador recebeu o IP automaticamente. Qual serviço fez isso?",
+   "o": [
+    "DHCP",
+    "DNS",
+    "SMTP",
+    "FTP"
+   ],
+   "e": "O DHCP distribui IP, máscara, gateway e DNS."
+  },
+  {
+   "id": "ti-2-q3",
+   "topico": "ti-2",
+   "p": "Qual destes é um endereço IPv4 privado?",
+   "o": [
+    "192.168.10.5",
+    "8.8.8.8",
+    "200.10.20.30",
+    "1.1.1.1"
+   ],
+   "e": "As faixas privadas são 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16."
+  },
+  {
+   "id": "ti-3-q1",
+   "topico": "ti-3",
+   "p": "Um ataque que derruba um site atinge principalmente a:",
+   "o": [
+    "disponibilidade",
+    "confidencialidade",
+    "integridade",
+    "autenticidade"
+   ],
+   "e": "O serviço deixa de estar acessível."
+  },
+  {
+   "id": "ti-3-q2",
+   "topico": "ti-3",
+   "p": "Alguém alterou um registro sem permissão. Qual propriedade foi violada?",
+   "o": [
+    "Integridade",
+    "Disponibilidade",
+    "Confidencialidade",
+    "Irretratabilidade"
+   ],
+   "e": "Integridade é a informação correta e sem alteração indevida."
+  },
+  {
+   "id": "ti-3-q3",
+   "topico": "ti-3",
+   "p": "Um sistema sem atualização de segurança é um exemplo de:",
+   "o": [
+    "vulnerabilidade",
+    "ameaça",
+    "impacto",
+    "controle"
+   ],
+   "e": "É a fraqueza que uma ameaça pode explorar."
+  },
+  {
+   "id": "ti-4-q1",
+   "topico": "ti-4",
+   "p": "Para enviar uma mensagem que só Ana consiga ler, cifra-se com:",
+   "o": [
+    "a chave pública de Ana",
+    "a chave privada de Ana",
+    "a chave privada do remetente",
+    "um hash"
+   ],
+   "e": "Só a chave privada de Ana abre o que foi cifrado com a pública dela."
+  },
+  {
+   "id": "ti-4-q2",
+   "topico": "ti-4",
+   "p": "A assinatura digital é gerada com:",
+   "o": [
+    "a chave privada de quem assina",
+    "a chave pública de quem assina",
+    "a chave pública do destinatário",
+    "uma senha compartilhada"
+   ],
+   "e": "Todos conferem com a chave pública do autor."
+  },
+  {
+   "id": "ti-4-q3",
+   "topico": "ti-4",
+   "p": "Qual destes é um algoritmo de hash?",
+   "o": [
+    "SHA-256",
+    "AES",
+    "RSA",
+    "3DES"
+   ],
+   "e": "SHA-256 gera um resumo de tamanho fixo."
+  },
+  {
+   "id": "ti-5-q1",
+   "topico": "ti-5",
+   "p": "Para restaurar com backup diferencial, são necessários:",
+   "o": [
+    "o último completo e o último diferencial",
+    "todos os diferenciais",
+    "só o último diferencial",
+    "todos os incrementais"
+   ],
+   "e": "Cada diferencial já acumula tudo desde o completo."
+  },
+  {
+   "id": "ti-5-q2",
+   "topico": "ti-5",
+   "p": "Um e-mail falso do banco que pede a senha é:",
+   "o": [
+    "phishing",
+    "worm",
+    "backdoor",
+    "rootkit"
+   ],
+   "e": "O golpe engana a pessoa para obter dados."
+  },
+  {
+   "id": "ti-5-q3",
+   "topico": "ti-5",
+   "p": "Um firewall serve para:",
+   "o": [
+    "controlar o tráfego de rede por regras",
+    "fazer backup",
+    "cifrar o disco",
+    "aumentar a velocidade da internet"
+   ],
+   "e": "Ele permite ou bloqueia conexões."
+  },
+  {
+   "id": "ti-6-q1",
+   "topico": "ti-6",
+   "p": "A permissão 640 significa:",
+   "o": [
+    "dono lê e grava, grupo lê, outros nada",
+    "todos leem e gravam",
+    "dono faz tudo, outros leem",
+    "só o grupo lê"
+   ],
+   "e": "6 = 4 + 2 (ler e gravar), 4 = ler, 0 = nada."
+  },
+  {
+   "id": "ti-6-q2",
+   "topico": "ti-6",
+   "p": "Qual comando procura um texto dentro de arquivos?",
+   "o": [
+    "grep",
+    "ls",
+    "chmod",
+    "mkdir"
+   ],
+   "e": "Exemplo: grep erro arquivo.log."
+  },
+  {
+   "id": "ti-6-q3",
+   "topico": "ti-6",
+   "p": "Qual comando mostra os processos em execução?",
+   "o": [
+    "ps",
+    "pwd",
+    "cp",
+    "cat"
+   ],
+   "e": "O top também mostra, atualizando na tela."
+  },
+  {
+   "id": "ti-7-q1",
+   "topico": "ti-7",
+   "p": "Para filtrar o resultado de um GROUP BY, usa-se:",
+   "o": [
+    "HAVING",
+    "WHERE",
+    "ORDER BY",
+    "JOIN"
+   ],
+   "e": "WHERE filtra as linhas antes de agrupar."
+  },
+  {
+   "id": "ti-7-q2",
+   "topico": "ti-7",
+   "p": "Qual comando é DDL?",
+   "o": [
+    "CREATE TABLE",
+    "INSERT",
+    "UPDATE",
+    "SELECT"
+   ],
+   "e": "DDL define a estrutura do banco."
+  },
+  {
+   "id": "ti-7-q3",
+   "topico": "ti-7",
+   "p": "Qual junção traz todos os registros da tabela da esquerda, mesmo sem par?",
+   "o": [
+    "LEFT JOIN",
+    "INNER JOIN",
+    "RIGHT JOIN",
+    "CROSS JOIN"
+   ],
+   "e": "Quando não há par, as colunas da direita vêm nulas."
+  },
+  {
+   "id": "ti-8-q1",
+   "topico": "ti-8",
+   "p": "Alugar uma máquina virtual e instalar o próprio sistema é:",
+   "o": [
+    "IaaS",
+    "PaaS",
+    "SaaS",
+    "nuvem privada"
+   ],
+   "e": "Infraestrutura como serviço."
+  },
+  {
+   "id": "ti-8-q2",
+   "topico": "ti-8",
+   "p": "Uma nuvem que combina ambientes público e privado é:",
+   "o": [
+    "híbrida",
+    "comunitária",
+    "local",
+    "pública"
+   ],
+   "e": "Os ambientes continuam separados, mas trabalham integrados."
+  },
+  {
+   "id": "ti-8-q3",
+   "topico": "ti-8",
+   "p": "No SaaS, o cliente é responsável principalmente:",
+   "o": [
+    "pelos seus dados e acessos",
+    "pelo hardware",
+    "pelo sistema operacional",
+    "pela rede física"
+   ],
+   "e": "O provedor cuida do resto. É a responsabilidade compartilhada."
+  },
+  {
+   "id": "ti-9-q1",
+   "topico": "ti-9",
+   "p": "O objetivo do gerenciamento de incidentes é:",
+   "o": [
+    "restaurar o serviço o mais rápido possível",
+    "achar a causa raiz",
+    "aprovar mudanças",
+    "comprar equipamentos"
+   ],
+   "e": "A causa raiz é assunto do gerenciamento de problemas."
+  },
+  {
+   "id": "ti-9-q2",
+   "topico": "ti-9",
+   "p": "O acordo que define o nível de serviço combinado com o cliente é o:",
+   "o": [
+    "SLA",
+    "DNS",
+    "RAID",
+    "VPN"
+   ],
+   "e": "Sigla de acordo de nível de serviço."
+  },
+  {
+   "id": "ti-9-q3",
+   "topico": "ti-9",
+   "p": "Na ITIL 4, quantas são as dimensões do gerenciamento de serviços?",
+   "o": [
+    "4",
+    "5",
+    "7",
+    "34"
+   ],
+   "e": "Pessoas, informação e tecnologia, parceiros, fluxos de valor. As práticas é que são 34."
+  },
+  {
+   "id": "ti-10-q1",
+   "topico": "ti-10",
+   "p": "A duração máxima de uma Sprint é:",
+   "o": [
+    "um mês",
+    "uma semana",
+    "três meses",
+    "um ano"
+   ],
+   "e": "Ela tem duração fixa, de um mês ou menos."
+  },
+  {
+   "id": "ti-10-q2",
+   "topico": "ti-10",
+   "p": "A Daily Scrum dura:",
+   "o": [
+    "15 minutos",
+    "1 hora",
+    "4 horas",
+    "8 horas"
+   ],
+   "e": "É um evento diário dos Developers."
+  },
+  {
+   "id": "ti-10-q3",
+   "topico": "ti-10",
+   "p": "Qual evento serve para o time melhorar a forma de trabalhar?",
+   "o": [
+    "Sprint Retrospective",
+    "Sprint Review",
+    "Daily Scrum",
+    "Sprint Planning"
+   ],
+   "e": "A Review olha o produto. A Retrospective olha o processo."
+  },
+  {
+   "id": "ti-11-q1",
+   "topico": "ti-11",
+   "p": "Quem toma as decisões sobre o tratamento de dados é o:",
+   "o": [
+    "controlador",
+    "operador",
+    "titular",
+    "encarregado"
+   ],
+   "e": "O operador trata os dados em nome do controlador."
+  },
+  {
+   "id": "ti-11-q2",
+   "topico": "ti-11",
+   "p": "Qual destes é um dado pessoal sensível?",
+   "o": [
+    "Resultado de exame de saúde",
+    "Nome completo",
+    "Endereço",
+    "Número de telefone"
+   ],
+   "e": "Os outros são dados pessoais, mas não sensíveis."
+  },
+  {
+   "id": "ti-11-q3",
+   "topico": "ti-11",
+   "p": "O titular dos dados é:",
+   "o": [
+    "a pessoa natural a quem os dados se referem",
+    "a empresa que coleta",
+    "a ANPD",
+    "o programador"
+   ],
+   "e": "A LGPD protege pessoas naturais."
+  },
+  {
+   "id": "mtm-1-q1",
+   "topico": "mtm-1",
+   "p": "Um táxi cobra R$ 5 fixos mais R$ 3 por km. Quanto custa uma corrida de 8 km?",
+   "o": [
+    "R$ 29",
+    "R$ 24",
+    "R$ 40",
+    "R$ 64"
+   ],
+   "e": "5 + 3 × 8 = 5 + 24 = 29."
+  },
+  {
+   "id": "mtm-1-q2",
+   "topico": "mtm-1",
+   "p": "Se f(x) = 2x − 6, qual é a raiz da função?",
+   "o": [
+    "3",
+    "−6",
+    "2",
+    "−3"
+   ],
+   "e": "Raiz é onde f(x) = 0: 2x = 6, então x = 3."
+  },
+  {
+   "id": "mtm-1-q3",
+   "topico": "mtm-1",
+   "p": "Quando a é negativo, a reta:",
+   "o": [
+    "desce",
+    "sobe",
+    "fica na horizontal",
+    "vira uma parábola"
+   ],
+   "e": "A função é decrescente."
+  },
+  {
+   "id": "mtm-2-q1",
+   "topico": "mtm-2",
+   "p": "Quais são as raízes de x² − 5x + 6 = 0?",
+   "o": [
+    "2 e 3",
+    "1 e 6",
+    "−2 e −3",
+    "5 e 6"
+   ],
+   "e": "Dois números que somam 5 e multiplicam 6."
+  },
+  {
+   "id": "mtm-2-q2",
+   "topico": "mtm-2",
+   "p": "Se delta é negativo, a equação do 2º grau:",
+   "o": [
+    "não tem raiz real",
+    "tem duas raízes reais",
+    "tem uma raiz real",
+    "tem raiz zero"
+   ],
+   "e": "Não existe raiz quadrada real de número negativo."
+  },
+  {
+   "id": "mtm-2-q3",
+   "topico": "mtm-2",
+   "p": "Em f(x) = −x² + 4x, o maior valor de f(x) é:",
+   "o": [
+    "4",
+    "2",
+    "8",
+    "0"
+   ],
+   "e": "O vértice é x = −4 ÷ −2 = 2. f(2) = −4 + 8 = 4."
+  },
+  {
+   "id": "mtm-3-q1",
+   "topico": "mtm-3",
+   "p": "Qual é a área de um triângulo de base 10 e altura 6?",
+   "o": [
+    "30",
+    "60",
+    "16",
+    "32"
+   ],
+   "e": "10 × 6 ÷ 2 = 30."
+  },
+  {
+   "id": "mtm-3-q2",
+   "topico": "mtm-3",
+   "p": "Uma caixa de 2 m × 1 m × 0,5 m comporta quantos litros?",
+   "o": [
+    "1.000",
+    "100",
+    "350",
+    "10.000"
+   ],
+   "e": "O volume é 1 m³, que são 1.000 litros."
+  },
+  {
+   "id": "mtm-3-q3",
+   "topico": "mtm-3",
+   "p": "Um triângulo retângulo tem catetos 3 e 4. A hipotenusa mede:",
+   "o": [
+    "5",
+    "7",
+    "12",
+    "25"
+   ],
+   "e": "Pitágoras: 9 + 16 = 25, e a raiz de 25 é 5."
+  },
+  {
+   "id": "mtm-4-q1",
+   "topico": "mtm-4",
+   "p": "Qual é a mediana de 7, 2, 9, 4, 5?",
+   "o": [
+    "5",
+    "9",
+    "5,4",
+    "7"
+   ],
+   "e": "Em ordem: 2, 4, 5, 7, 9. O do meio é 5."
+  },
+  {
+   "id": "mtm-4-q2",
+   "topico": "mtm-4",
+   "p": "Num dado comum, qual é a chance de sair número maior que 4?",
+   "o": [
+    "1/3",
+    "1/2",
+    "2/3",
+    "1/6"
+   ],
+   "e": "Servem 5 e 6: 2 de 6, ou 1/3."
+  },
+  {
+   "id": "mtm-4-q3",
+   "topico": "mtm-4",
+   "p": "As notas foram 6, 7 e 8. Qual é a média?",
+   "o": [
+    "7",
+    "6",
+    "7,5",
+    "21"
+   ],
+   "e": "21 ÷ 3 = 7."
+  },
+  {
+   "id": "nat-1-q1",
+   "topico": "nat-1",
+   "p": "Qual organela realiza a respiração celular?",
+   "o": [
+    "Mitocôndria",
+    "Ribossomo",
+    "Lisossomo",
+    "Complexo golgiense"
+   ],
+   "e": "Ela produz ATP, a energia da célula."
+  },
+  {
+   "id": "nat-1-q2",
+   "topico": "nat-1",
+   "p": "O que a célula vegetal tem e a animal não tem?",
+   "o": [
+    "Parede de celulose e cloroplasto",
+    "Núcleo e membrana",
+    "Mitocôndria",
+    "Ribossomo"
+   ],
+   "e": "A parede dá sustentação e o cloroplasto faz fotossíntese."
+  },
+  {
+   "id": "nat-2-q1",
+   "topico": "nat-2",
+   "p": "Ao longo da cadeia alimentar, a energia disponível:",
+   "o": [
+    "diminui",
+    "aumenta",
+    "não muda",
+    "desaparece no primeiro nível"
+   ],
+   "e": "Parte se perde como calor e no gasto dos próprios seres."
+  },
+  {
+   "id": "nat-2-q2",
+   "topico": "nat-2",
+   "p": "O excesso de esgoto num lago, que faz as algas crescerem demais, causa:",
+   "o": [
+    "eutrofização",
+    "erosão",
+    "chuva ácida",
+    "inversão térmica"
+   ],
+   "e": "Depois, a decomposição consome o oxigênio e os peixes morrem."
+  },
+  {
+   "id": "nat-2-q3",
+   "topico": "nat-2",
+   "p": "Uma relação em que os dois seres ganham é:",
+   "o": [
+    "mutualismo",
+    "parasitismo",
+    "predação",
+    "competição"
+   ],
+   "e": "Um exemplo é o líquen: fungo e alga."
+  },
+  {
+   "id": "nat-3-q1",
+   "topico": "nat-3",
+   "p": "No cruzamento Aa × Aa, qual é a chance de nascer aa?",
+   "o": [
+    "25%",
+    "50%",
+    "75%",
+    "0%"
+   ],
+   "e": "As combinações são AA, Aa, Aa e aa: 1 em 4."
+  },
+  {
+   "id": "nat-3-q2",
+   "topico": "nat-3",
+   "p": "Pais sem uma doença têm um filho com ela. A característica deve ser:",
+   "o": [
+    "recessiva",
+    "dominante",
+    "contagiosa",
+    "impossível"
+   ],
+   "e": "Os dois pais carregam o gene sem manifestar."
+  },
+  {
+   "id": "nat-4-q1",
+   "topico": "nat-4",
+   "p": "Um carro percorre 180 km em 3 h. A velocidade média é:",
+   "o": [
+    "60 km/h",
+    "540 km/h",
+    "90 km/h",
+    "45 km/h"
+   ],
+   "e": "180 ÷ 3 = 60."
+  },
+  {
+   "id": "nat-4-q2",
+   "topico": "nat-4",
+   "p": "72 km/h são quantos m/s?",
+   "o": [
+    "20",
+    "259,2",
+    "7,2",
+    "36"
+   ],
+   "e": "72 ÷ 3,6 = 20."
+  },
+  {
+   "id": "nat-4-q3",
+   "topico": "nat-4",
+   "p": "Que força acelera um corpo de 5 kg a 2 m/s²?",
+   "o": [
+    "10 N",
+    "2,5 N",
+    "7 N",
+    "3 N"
+   ],
+   "e": "F = 5 × 2 = 10 N."
+  },
+  {
+   "id": "nat-5-q1",
+   "topico": "nat-5",
+   "p": "Um chuveiro de 5.000 W ligado por 30 minutos gasta:",
+   "o": [
+    "2,5 kWh",
+    "150 kWh",
+    "5 kWh",
+    "10 kWh"
+   ],
+   "e": "5 kW × 0,5 h = 2,5 kWh."
+  },
+  {
+   "id": "nat-5-q2",
+   "topico": "nat-5",
+   "p": "Pela lei de Ohm, 12 V sobre 4 Ω geram uma corrente de:",
+   "o": [
+    "3 A",
+    "48 A",
+    "8 A",
+    "0,33 A"
+   ],
+   "e": "i = 12 ÷ 4 = 3 A."
+  },
+  {
+   "id": "nat-5-q3",
+   "topico": "nat-5",
+   "p": "Numa usina hidrelétrica, a sequência de energia é:",
+   "o": [
+    "potencial, cinética, elétrica",
+    "elétrica, térmica, cinética",
+    "química, elétrica, nuclear",
+    "térmica, potencial, elétrica"
+   ],
+   "e": "A água no alto cai, gira a turbina e o gerador produz eletricidade."
+  },
+  {
+   "id": "nat-6-q1",
+   "topico": "nat-6",
+   "p": "A ligação do sal de cozinha (NaCl) é:",
+   "o": [
+    "iônica",
+    "covalente",
+    "metálica",
+    "de hidrogênio"
+   ],
+   "e": "O sódio doa um elétron ao cloro."
+  },
+  {
+   "id": "nat-6-q2",
+   "topico": "nat-6",
+   "p": "Um átomo com 11 prótons e 10 elétrons é:",
+   "o": [
+    "um cátion",
+    "um ânion",
+    "neutro",
+    "um isótopo neutro"
+   ],
+   "e": "Perdeu um elétron, então ficou positivo."
+  },
+  {
+   "id": "nat-7-q1",
+   "topico": "nat-7",
+   "p": "Para corrigir um solo ácido, o agricultor pode usar:",
+   "o": [
+    "calcário",
+    "vinagre",
+    "ácido sulfúrico",
+    "sal de cozinha"
+   ],
+   "e": "O calcário tem caráter básico e neutraliza a acidez."
+  },
+  {
+   "id": "nat-7-q2",
+   "topico": "nat-7",
+   "p": "Uma solução de pH 3, comparada a uma de pH 5, é:",
+   "o": [
+    "100 vezes mais ácida",
+    "2 vezes mais ácida",
+    "100 vezes mais básica",
+    "igual"
+   ],
+   "e": "São 2 pontos de diferença: 10 × 10."
+  },
+  {
+   "id": "hum-1-q1",
+   "topico": "hum-1",
+   "p": "A Lei Áurea, de 1888:",
+   "o": [
+    "aboliu a escravidão, sem garantir terra nem renda aos libertos",
+    "deu terra aos libertos",
+    "criou a República",
+    "proibiu só o tráfico"
+   ],
+   "e": "A falta de reparação ajuda a explicar desigualdades de hoje."
+  },
+  {
+   "id": "hum-1-q2",
+   "topico": "hum-1",
+   "p": "A economia açucareira no Brasil colonial se baseou em:",
+   "o": [
+    "monocultura para exportação",
+    "pequenas propriedades familiares",
+    "indústria",
+    "trabalho assalariado"
+   ],
+   "e": "Era o modelo de plantation."
+  },
+  {
+   "id": "hum-2-q1",
+   "topico": "hum-2",
+   "p": "A CLT, que reuniu as leis trabalhistas, foi criada no governo:",
+   "o": [
+    "Getúlio Vargas",
+    "Juscelino Kubitschek",
+    "Castelo Branco",
+    "Dom Pedro II"
+   ],
+   "e": "Em 1943, durante o Estado Novo."
+  },
+  {
+   "id": "hum-2-q2",
+   "topico": "hum-2",
+   "p": "O AI-5, de 1968, ficou marcado por:",
+   "o": [
+    "aumentar a repressão e fechar o Congresso",
+    "dar anistia",
+    "convocar eleições diretas",
+    "criar a Constituição atual"
+   ],
+   "e": "Suspendeu garantias, como o habeas corpus em crimes políticos."
+  },
+  {
+   "id": "hum-2-q3",
+   "topico": "hum-2",
+   "p": "A Constituição de 1988 é chamada de cidadã porque:",
+   "o": [
+    "ampliou direitos sociais e políticos",
+    "foi escrita por militares",
+    "acabou com as eleições",
+    "criou o voto só para homens"
+   ],
+   "e": "Ela criou, por exemplo, o SUS e ampliou direitos trabalhistas."
+  },
+  {
+   "id": "hum-3-q1",
+   "topico": "hum-3",
+   "p": "O centro da cidade fica mais quente que os arredores por causa:",
+   "o": [
+    "do asfalto, dos prédios e da falta de verde",
+    "da altitude",
+    "da chuva",
+    "do vento do mar"
+   ],
+   "e": "É a ilha de calor."
+  },
+  {
+   "id": "hum-3-q2",
+   "topico": "hum-3",
+   "p": "Um bairro popular recebe obras e fica caro, e os moradores antigos saem. Isso é:",
+   "o": [
+    "gentrificação",
+    "conurbação",
+    "êxodo rural",
+    "desertificação"
+   ],
+   "e": "A valorização empurra os mais pobres para longe."
+  },
+  {
+   "id": "hum-4-q1",
+   "topico": "hum-4",
+   "p": "Para Durkheim, um costume que pressiona a pessoa, vindo de fora dela, é:",
+   "o": [
+    "um fato social",
+    "uma ação social",
+    "mais-valia",
+    "um tipo ideal"
+   ],
+   "e": "O fato social é exterior, geral e coercitivo."
+  },
+  {
+   "id": "hum-4-q2",
+   "topico": "hum-4",
+   "p": "Na alegoria da caverna, de Platão, as sombras representam:",
+   "o": [
+    "as aparências que tomamos por verdade",
+    "a ciência",
+    "a democracia",
+    "os deuses"
+   ],
+   "e": "Sair da caverna é buscar o conhecimento."
+  },
+  {
+   "id": "lin-1-q1",
+   "topico": "lin-1",
+   "p": "\"Compre já e ganhe um brinde!\" Qual função predomina?",
+   "o": [
+    "Conativa",
+    "Referencial",
+    "Emotiva",
+    "Fática"
+   ],
+   "e": "O verbo no imperativo tenta convencer o leitor."
+  },
+  {
+   "id": "lin-1-q2",
+   "topico": "lin-1",
+   "p": "Um verbete de dicionário usa principalmente a função:",
+   "o": [
+    "metalinguística",
+    "poética",
+    "emotiva",
+    "conativa"
+   ],
+   "e": "É a língua explicando a própria língua."
+  },
+  {
+   "id": "lin-1-q3",
+   "topico": "lin-1",
+   "p": "Uma notícia objetiva usa principalmente a função:",
+   "o": [
+    "referencial",
+    "emotiva",
+    "poética",
+    "fática"
+   ],
+   "e": "O foco é a informação."
+  },
+  {
+   "id": "lin-2-q1",
+   "topico": "lin-2",
+   "p": "\"Já te disse isso um milhão de vezes.\" A figura é:",
+   "o": [
+    "hipérbole",
+    "eufemismo",
+    "metonímia",
+    "ironia"
+   ],
+   "e": "É um exagero para dar ênfase."
+  },
+  {
+   "id": "lin-2-q2",
+   "topico": "lin-2",
+   "p": "\"Minha vida é uma novela.\" A figura é:",
+   "o": [
+    "metáfora",
+    "comparação",
+    "hipérbole",
+    "antítese"
+   ],
+   "e": "Compara sem usar \"como\"."
+  },
+  {
+   "id": "lin-2-q3",
+   "topico": "lin-2",
+   "p": "\"Li Machado de Assis nas férias.\" A figura é:",
+   "o": [
+    "metonímia",
+    "metáfora",
+    "ironia",
+    "eufemismo"
+   ],
+   "e": "O autor foi usado no lugar da obra."
+  },
+  {
+   "id": "lin-3-q1",
+   "topico": "lin-3",
+   "p": "\"Mandioca\", \"aipim\" e \"macaxeira\" são exemplo de variação:",
+   "o": [
+    "regional",
+    "histórica",
+    "de erro gramatical",
+    "profissional"
+   ],
+   "e": "O nome muda conforme o lugar."
+  },
+  {
+   "id": "lin-3-q2",
+   "topico": "lin-3",
+   "p": "Falar de um jeito com amigos e de outro numa entrevista mostra:",
+   "o": [
+    "adequação à situação",
+    "erro",
+    "falta de estudo",
+    "preconceito"
+   ],
+   "e": "O falante ajusta o registro ao contexto."
+  },
+  {
+   "id": "lin-4-q1",
+   "topico": "lin-4",
+   "p": "A tese é:",
+   "o": [
+    "o ponto de vista defendido",
+    "o título",
+    "um exemplo",
+    "a proposta de intervenção"
+   ],
+   "e": "Ela aparece logo na introdução."
+  },
+  {
+   "id": "lin-4-q2",
+   "topico": "lin-4",
+   "p": "Na proposta de intervenção do ENEM, o \"agente\" é:",
+   "o": [
+    "quem vai realizar a ação",
+    "o meio usado",
+    "a finalidade",
+    "o tema"
+   ],
+   "e": "Por exemplo, o Ministério da Educação."
+  },
+  {
+   "id": "fac-1-q1",
+   "topico": "fac-1",
+   "p": "Qual é um bom problema de pesquisa?",
+   "o": [
+    "Como o treinamento reduz cliques em phishing numa empresa?",
+    "Segurança da informação",
+    "A internet é importante",
+    "Tudo sobre redes"
+   ],
+   "e": "É uma pergunta delimitada. As outras são temas amplos ou opiniões."
+  },
+  {
+   "id": "fac-1-q2",
+   "topico": "fac-1",
+   "p": "O objetivo geral costuma começar com:",
+   "o": [
+    "verbo no infinitivo, como analisar",
+    "uma citação",
+    "um número",
+    "o nome do autor"
+   ],
+   "e": "Exemplos: analisar, comparar, propor."
+  },
+  {
+   "id": "fac-2-q1",
+   "topico": "fac-2",
+   "p": "Uma pesquisa feita só com livros e artigos já publicados é:",
+   "o": [
+    "bibliográfica",
+    "experimental",
+    "de campo",
+    "estudo de caso"
+   ],
+   "e": "Ela parte de material já publicado."
+  },
+  {
+   "id": "fac-2-q2",
+   "topico": "fac-2",
+   "p": "Aplicar um questionário a 500 pessoas e calcular porcentagens é uma abordagem:",
+   "o": [
+    "quantitativa",
+    "qualitativa",
+    "histórica",
+    "bibliográfica"
+   ],
+   "e": "O resultado é tratado em números."
+  },
+  {
+   "id": "fac-3-q1",
+   "topico": "fac-3",
+   "p": "Uma citação direta de 5 linhas deve ficar:",
+   "o": [
+    "em bloco separado, com recuo e sem aspas",
+    "no meio do texto, com aspas",
+    "na nota de rodapé",
+    "na capa"
+   ],
+   "e": "A regra vale para mais de 3 linhas."
+  },
+  {
+   "id": "fac-3-q2",
+   "topico": "fac-3",
+   "p": "Copiar um trecho sem indicar o autor é:",
+   "o": [
+    "plágio",
+    "paráfrase",
+    "citação indireta",
+    "resumo"
+   ],
+   "e": "Mesmo mudando algumas palavras, é preciso dar o crédito."
+  },
+  {
+   "id": "fac-4-q1",
+   "topico": "fac-4",
+   "p": "Na referência de um site, é preciso informar:",
+   "o": [
+    "o endereço e a data de acesso",
+    "só o título",
+    "a cor do site",
+    "o navegador usado"
+   ],
+   "e": "Use \"Disponível em:\" e \"Acesso em:\"."
+  },
+  {
+   "id": "fac-4-q2",
+   "topico": "fac-4",
+   "p": "A lista de referências reúne:",
+   "o": [
+    "as fontes citadas no trabalho",
+    "todos os livros que existem sobre o tema",
+    "só sites",
+    "só livros"
+   ],
+   "e": "O que não foi citado não entra nas referências."
+  },
+  {
+   "id": "fac-5-q1",
+   "topico": "fac-5",
+   "p": "O slide ideal tem:",
+   "o": [
+    "poucas palavras e uma ideia",
+    "o texto inteiro do trabalho",
+    "dez gráficos",
+    "letras pequenas"
+   ],
+   "e": "O slide apoia a fala, não a substitui."
+  },
+  {
+   "id": "fac-5-q2",
+   "topico": "fac-5",
+   "p": "Se a banca faz uma pergunta que você não sabe, o melhor é:",
+   "o": [
+    "reconhecer e dizer como investigaria",
+    "inventar um dado",
+    "mudar de assunto",
+    "ficar em silêncio"
+   ],
+   "e": "Honestidade e método contam a favor."
+  },
+  {
+   "id": "enf-1-q1",
+   "topico": "enf-1",
+   "p": "Um adulto em repouso com 118 batimentos por minuto está com:",
+   "o": [
+    "taquicardia",
+    "bradicardia",
+    "taquipneia",
+    "hipotermia"
+   ],
+   "e": "Acima de 100 batimentos em repouso é taquicardia. Taquipneia é da respiração."
+  },
+  {
+   "id": "enf-1-q2",
+   "topico": "enf-1",
+   "p": "Manguito largo demais para o braço do paciente tende a dar pressão:",
+   "o": [
+    "falsamente baixa",
+    "falsamente alta",
+    "sempre correta",
+    "impossível de medir"
+   ],
+   "e": "Manguito largo demais baixa o valor, e estreito demais aumenta."
+  },
+  {
+   "id": "enf-2-q1",
+   "topico": "enf-2",
+   "p": "Você só ajeitou a grade da cama, sem tocar no paciente. O que fazer ao sair?",
+   "o": [
+    "Higienizar as mãos",
+    "Nada, pois não houve contato",
+    "Trocar só o avental",
+    "Calçar luvas novas"
+   ],
+   "e": "Tocar superfícies próximas ao paciente é o quinto momento."
+  },
+  {
+   "id": "enf-2-q2",
+   "topico": "enf-2",
+   "p": "Mãos com sujeira visível pedem:",
+   "o": [
+    "água e sabão",
+    "só álcool em gel",
+    "só luvas",
+    "papel seco"
+   ],
+   "e": "O álcool perde efeito com sujeira e matéria orgânica."
+  },
+  {
+   "id": "enf-3-q1",
+   "topico": "enf-3",
+   "p": "Quantas gotas por minuto para 500 mL em 8 horas, em macrogotas?",
+   "o": [
+    "Cerca de 21",
+    "Cerca de 63",
+    "Cerca de 8",
+    "Cerca de 42"
+   ],
+   "e": "500 ÷ (8 × 3) = 20,8. Arredonda para 21."
+  },
+  {
+   "id": "enf-3-q2",
+   "topico": "enf-3",
+   "p": "Como confirmar quem é o paciente antes de medicar?",
+   "o": [
+    "Dois identificadores, como nome completo e data de nascimento",
+    "O número do leito",
+    "A posição no quarto",
+    "O sobrenome apenas"
+   ],
+   "e": "O leito muda. Use a pulseira e peça que a pessoa diga o nome."
+  },
+  {
+   "id": "enf-4-q1",
+   "topico": "enf-4",
+   "p": "\"Dor aguda relacionada à incisão cirúrgica\" é um exemplo de:",
+   "o": [
+    "diagnóstico de enfermagem",
+    "diagnóstico médico",
+    "resultado esperado",
+    "sinal vital"
+   ],
+   "e": "Ele descreve a resposta da pessoa ao problema, e não a doença."
+  },
+  {
+   "id": "enf-4-q2",
+   "topico": "enf-4",
+   "p": "Comparar o resultado obtido com o que se esperava é a etapa de:",
+   "o": [
+    "evolução",
+    "diagnóstico",
+    "implementação",
+    "avaliação inicial"
+   ],
+   "e": "A partir dela, o plano continua ou muda."
+  },
+  {
+   "id": "enf-5-q1",
+   "topico": "enf-5",
+   "p": "Pele íntegra no sacro, com vermelhidão que não clareia ao apertar:",
+   "o": [
+    "estágio 1",
+    "estágio 2",
+    "estágio 3",
+    "estágio 4"
+   ],
+   "e": "A pele ainda está inteira. É hora de tirar a pressão do local."
+  },
+  {
+   "id": "enf-5-q2",
+   "topico": "enf-5",
+   "p": "Na escala de Braden, quem tem maior risco?",
+   "o": [
+    "Quem soma 9 pontos",
+    "Quem soma 15 pontos",
+    "Quem soma 19 pontos",
+    "Quem soma 23 pontos"
+   ],
+   "e": "A escala vai de 6 a 23, e nota baixa é risco alto."
+  },
+  {
+   "id": "art-1-q1",
+   "topico": "art-1",
+   "p": "Azul e laranja lado a lado causam:",
+   "o": [
+    "contraste forte",
+    "efeito apagado",
+    "sensação de cinza",
+    "falta de luz"
+   ],
+   "e": "São complementares: uma realça a outra."
+  },
+  {
+   "id": "art-1-q2",
+   "topico": "art-1",
+   "p": "O ponto de fuga serve para criar:",
+   "o": [
+    "sensação de profundidade",
+    "uma cor nova",
+    "textura áspera",
+    "movimento real"
+   ],
+   "e": "As linhas paralelas parecem se encontrar nele."
+  },
+  {
+   "id": "art-2-q1",
+   "topico": "art-2",
+   "p": "Qual ideia resume o Renascimento?",
+   "o": [
+    "Humanismo",
+    "Abstração",
+    "Irracionalidade",
+    "Consumo em massa"
+   ],
+   "e": "O ser humano e a razão ganham lugar de destaque."
+  },
+  {
+   "id": "art-2-q2",
+   "topico": "art-2",
+   "p": "\"A Escola de Atenas\" é obra de:",
+   "o": [
+    "Rafael",
+    "Caravaggio",
+    "Monet",
+    "Goya"
+   ],
+   "e": "Ela reúne filósofos antigos em um espaço com perspectiva perfeita."
+  },
+  {
+   "id": "art-3-q1",
+   "topico": "art-3",
+   "p": "Cena religiosa, diagonal forte e fundo escuro com luz lateral sugerem:",
+   "o": [
+    "Barroco",
+    "Impressionismo",
+    "Cubismo",
+    "Pop art"
+   ],
+   "e": "Drama e contraste de luz são sinais barrocos."
+  },
+  {
+   "id": "art-3-q2",
+   "topico": "art-3",
+   "p": "Os 12 Profetas de Congonhas são de:",
+   "o": [
+    "Aleijadinho",
+    "Mestre Ataíde",
+    "Debret",
+    "Portinari"
+   ],
+   "e": "São esculturas em pedra-sabão, em Minas Gerais."
+  },
+  {
+   "id": "art-4-q1",
+   "topico": "art-4",
+   "p": "Por que Monet pintou a mesma catedral muitas vezes?",
+   "o": [
+    "Para mostrar a luz mudando ao longo do dia",
+    "Porque errava o desenho",
+    "Para vender cópias iguais",
+    "Para estudar a planta do prédio"
+   ],
+   "e": "O assunto era a luz, e não o prédio."
+  },
+  {
+   "id": "art-4-q2",
+   "topico": "art-4",
+   "p": "Quem ficou conhecido pelas cenas de bailarinas?",
+   "o": [
+    "Degas",
+    "Monet",
+    "Rembrandt",
+    "Picasso"
+   ],
+   "e": "Degas gostava de ângulos inesperados, parecidos com os da fotografia."
+  },
+  {
+   "id": "art-5-q1",
+   "topico": "art-5",
+   "p": "\"Abaporu\", de 1928, é obra de:",
+   "o": [
+    "Tarsila do Amaral",
+    "Anita Malfatti",
+    "Di Cavalcanti",
+    "Lygia Clark"
+   ],
+   "e": "A exposição de Anita em 1917 abriu caminho, mas o Abaporu é de Tarsila."
+  },
+  {
+   "id": "art-5-q2",
+   "topico": "art-5",
+   "p": "\"Os Retirantes\", de 1944, trata da seca e é de:",
+   "o": [
+    "Portinari",
+    "Volpi",
+    "Aleijadinho",
+    "Pedro Américo"
+   ],
+   "e": "Portinari levou os temas sociais para a pintura."
+  },
+  {
+   "id": "prg-1-q1",
+   "topico": "prg-1",
+   "p": "Em Python, quanto vale \"2\" + \"3\"?",
+   "o": [
+    "\"23\"",
+    "5",
+    "\"5\"",
+    "Erro"
+   ],
+   "e": "Com textos, o sinal de mais junta."
+  },
+  {
+   "id": "prg-1-q2",
+   "topico": "prg-1",
+   "p": "Qual nome de variável é mais claro?",
+   "o": [
+    "preco_total",
+    "x1",
+    "aaa",
+    "dado"
+   ],
+   "e": "O nome deve dizer o que guarda."
+  },
+  {
+   "id": "prg-2-q1",
+   "topico": "prg-2",
+   "p": "Com idade = 18, a condição idade > 18 é:",
+   "o": [
+    "falsa",
+    "verdadeira",
+    "um erro",
+    "um texto"
+   ],
+   "e": "18 não é maior que 18. Para incluir, use >=."
+  },
+  {
+   "id": "prg-2-q2",
+   "topico": "prg-2",
+   "p": "\"Entra quem tem ingresso e documento.\" Ana só tem ingresso. O resultado é:",
+   "o": [
+    "falso",
+    "verdadeiro",
+    "erro",
+    "depende da ordem"
+   ],
+   "e": "O \"e\" exige as duas coisas."
+  },
+  {
+   "id": "prg-3-q1",
+   "topico": "prg-3",
+   "p": "Quantas vezes \"for i in range(1, 5)\" repete?",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "1"
+   ],
+   "e": "Vai de 1 a 4. O último número fica de fora."
+  },
+  {
+   "id": "prg-3-q2",
+   "topico": "prg-3",
+   "p": "Pedir a senha até acertar combina mais com:",
+   "o": [
+    "while",
+    "for com 10 voltas",
+    "uma variável só",
+    "um comentário"
+   ],
+   "e": "Não se sabe quantas tentativas haverá."
+  },
+  {
+   "id": "prg-4-q1",
+   "topico": "prg-4",
+   "p": "Por que criar uma função para um cálculo usado 5 vezes?",
+   "o": [
+    "Para corrigir em um só lugar",
+    "Para gastar mais memória",
+    "Para esconder erros",
+    "Para evitar nomes"
+   ],
+   "e": "Repetição espalhada é fonte de erro."
+  },
+  {
+   "id": "prg-4-q2",
+   "topico": "prg-4",
+   "p": "Uma variável criada dentro da função costuma existir:",
+   "o": [
+    "só dentro da função",
+    "no programa todo",
+    "no computador todo",
+    "em outro arquivo"
+   ],
+   "e": "É o escopo local."
+  },
+  {
+   "id": "prg-5-q1",
+   "topico": "prg-5",
+   "p": "O commit foi feito, mas não aparece no GitHub. O que falta?",
+   "o": [
+    "git push",
+    "git add",
+    "git init",
+    "git status"
+   ],
+   "e": "O commit fica no seu computador até você enviar."
+  },
+  {
+   "id": "prg-5-q2",
+   "topico": "prg-5",
+   "p": "Duas pessoas mudaram a mesma linha. Ao juntar, pode haver:",
+   "o": [
+    "conflito, que alguém precisa resolver",
+    "perda do projeto inteiro",
+    "uma senha nova",
+    "nada, o Git sorteia"
+   ],
+   "e": "O Git marca o trecho e pede uma decisão."
+  },
+  {
+   "id": "con-1-q4",
+   "topico": "con-1",
+   "p": "Concessão de asilo político é, na Constituição:",
+   "o": [
+    "princípio das relações internacionais",
+    "fundamento da República",
+    "objetivo fundamental",
+    "garantia só de brasileiros natos"
+   ],
+   "e": "Está na lista do art. 4º."
+  },
+  {
+   "id": "con-1-q5",
+   "topico": "con-1",
+   "p": "Os Poderes da União são:",
+   "o": [
+    "independentes e harmônicos entre si",
+    "subordinados ao Executivo",
+    "independentes e sem controle",
+    "harmônicos e hierárquicos"
+   ],
+   "e": "É o texto do art. 2º."
+  },
+  {
+   "id": "con-1-q6",
+   "topico": "con-1",
+   "p": "Quantos são os fundamentos do art. 1º?",
+   "o": [
+    "Cinco",
+    "Quatro",
+    "Três",
+    "Dez"
+   ],
+   "e": "Quatro são os objetivos, no art. 3º."
+  },
+  {
+   "id": "con-2-q4",
+   "topico": "con-2",
+   "p": "A interceptação de conversa telefônica depende de:",
+   "o": [
+    "ordem judicial, para fins penais",
+    "ordem do delegado de polícia",
+    "autorização do Ministério Público",
+    "pedido da operadora de telefonia"
+   ],
+   "e": "Art. 5º, XII: ordem judicial, para investigação criminal ou instrução processual penal."
+  },
+  {
+   "id": "con-2-q5",
+   "topico": "con-2",
+   "p": "A criação de associações, na forma da lei:",
+   "o": [
+    "independe de autorização",
+    "depende de autorização do Estado",
+    "exige aprovação do Congresso",
+    "é proibida a estrangeiros"
+   ],
+   "e": "Art. 5º, XVIII, que também proíbe a interferência estatal no funcionamento."
+  },
+  {
+   "id": "con-2-q6",
+   "topico": "con-2",
+   "p": "Uma associação só pode ser dissolvida à força por:",
+   "o": [
+    "decisão judicial definitiva",
+    "decreto do prefeito",
+    "ato do delegado",
+    "decisão administrativa"
+   ],
+   "e": "Para suspender basta decisão judicial. Para dissolver, exige-se o trânsito em julgado."
+  },
+  {
+   "id": "con-3-q4",
+   "topico": "con-3",
+   "p": "O prazo para pedir mandado de segurança é de:",
+   "o": [
+    "120 dias",
+    "30 dias",
+    "90 dias",
+    "5 anos"
+   ],
+   "e": "Conta da ciência do ato, segundo a Lei 12.016/2009."
+  },
+  {
+   "id": "con-3-q5",
+   "topico": "con-3",
+   "p": "Uma empresa quer anular um contrato que lesa o município. Ação popular:",
+   "o": [
+    "não pode ser proposta por ela",
+    "pode, se ela pagar as custas",
+    "pode, se tiver sede no município",
+    "pode, com aval do prefeito"
+   ],
+   "e": "Só o cidadão, pessoa com direitos políticos, tem essa ação."
+  },
+  {
+   "id": "con-3-q6",
+   "topico": "con-3",
+   "p": "São gratuitas, pela Constituição, as ações de:",
+   "o": [
+    "habeas corpus e habeas data",
+    "mandado de segurança e injunção",
+    "ação popular e ação civil",
+    "mandado de segurança e habeas corpus"
+   ],
+   "e": "Art. 5º, LXXVII."
+  },
+  {
+   "id": "con-4-q4",
+   "topico": "con-4",
+   "p": "Desde 2025, um professor pode acumular, com horários compatíveis:",
+   "o": [
+    "outro cargo de qualquer natureza",
+    "só outro cargo técnico",
+    "mais dois cargos quaisquer",
+    "nenhum outro cargo público"
+   ],
+   "e": "Emenda 138/2025. Provas e apostilas antigas ainda dizem \"técnico ou científico\"."
+  },
+  {
+   "id": "con-4-q5",
+   "topico": "con-4",
+   "p": "Funções de confiança são exercidas:",
+   "o": [
+    "só por servidores de cargo efetivo",
+    "por qualquer cidadão",
+    "só por comissionados",
+    "por estagiários e efetivos"
+   ],
+   "e": "Art. 37, V."
+  },
+  {
+   "id": "con-4-q6",
+   "topico": "con-4",
+   "p": "A ação do Estado para cobrar do agente que causou o dano chama-se ação:",
+   "o": [
+    "de regresso",
+    "popular",
+    "de improbidade",
+    "rescisória"
+   ],
+   "e": "Cabe quando houve dolo ou culpa do agente."
+  },
+  {
+   "id": "con-5-q4",
+   "topico": "con-5",
+   "p": "O retorno do servidor demitido ilegalmente chama-se:",
+   "o": [
+    "reintegração",
+    "reversão",
+    "recondução",
+    "readaptação"
+   ],
+   "e": "A decisão judicial anula a demissão e ele volta ao cargo."
+  },
+  {
+   "id": "con-5-q5",
+   "topico": "con-5",
+   "p": "Extinto o cargo, o servidor estável fica:",
+   "o": [
+    "em disponibilidade, com pagamento proporcional",
+    "demitido, com indenização",
+    "aposentado de forma automática",
+    "em licença sem pagamento"
+   ],
+   "e": "Art. 41, § 3º."
+  },
+  {
+   "id": "con-5-q6",
+   "topico": "con-5",
+   "p": "O empregado concursado de uma empresa pública:",
+   "o": [
+    "segue a CLT e não tem a estabilidade do art. 41",
+    "tem estabilidade após 3 anos",
+    "é regido pela Lei 8.112",
+    "ocupa cargo em comissão"
+   ],
+   "e": "A estabilidade do art. 41 é de cargo efetivo."
+  },
+  {
+   "id": "adm-1-q4",
+   "topico": "adm-1",
+   "p": "O atributo que faz o ato valer até prova em contrário é:",
+   "o": [
+    "presunção de legitimidade",
+    "autoexecutoriedade",
+    "imperatividade",
+    "tipicidade"
+   ],
+   "e": "Cabe a quem reclama provar o erro."
+  },
+  {
+   "id": "adm-1-q5",
+   "topico": "adm-1",
+   "p": "No ato discricionário, há liberdade quanto a:",
+   "o": [
+    "motivo e objeto",
+    "competência e forma",
+    "finalidade e forma",
+    "competência e finalidade"
+   ],
+   "e": "Competência, finalidade e forma são sempre vinculadas, na visão clássica."
+  },
+  {
+   "id": "adm-1-q6",
+   "topico": "adm-1",
+   "p": "O dono do bar perdeu a licença por descumprir as condições. Houve:",
+   "o": [
+    "cassação",
+    "revogação",
+    "anulação",
+    "convalidação"
+   ],
+   "e": "A culpa é do beneficiário. O ato nasceu válido."
+  },
+  {
+   "id": "adm-2-q4",
+   "topico": "adm-2",
+   "p": "Multar motorista que avançou o sinal é poder:",
+   "o": [
+    "de polícia",
+    "disciplinar",
+    "hierárquico",
+    "regulamentar"
+   ],
+   "e": "O motorista não tem vínculo especial com o Estado."
+  },
+  {
+   "id": "adm-2-q5",
+   "topico": "adm-2",
+   "p": "Aplicar multa prevista em contrato administrativo é poder:",
+   "o": [
+    "disciplinar",
+    "de polícia",
+    "regulamentar",
+    "hierárquico"
+   ],
+   "e": "A empresa tem vínculo especial, o contrato."
+  },
+  {
+   "id": "adm-2-q6",
+   "topico": "adm-2",
+   "p": "O agente competente que remove um servidor por vingança comete:",
+   "o": [
+    "desvio de finalidade",
+    "excesso de poder",
+    "usurpação de função",
+    "ato legítimo"
+   ],
+   "e": "Ele pode remover, mas usou o ato para outro fim."
+  },
+  {
+   "id": "adm-3-q4",
+   "topico": "adm-3",
+   "p": "Na Lei 14.133, a regra é que a habilitação venha:",
+   "o": [
+    "depois do julgamento",
+    "antes da publicação do edital",
+    "antes das propostas",
+    "depois da homologação"
+   ],
+   "e": "Só se confere a documentação de quem venceu, salvo decisão motivada em contrário."
+  },
+  {
+   "id": "adm-3-q5",
+   "topico": "adm-3",
+   "p": "Para vender veículos usados do órgão, usa-se:",
+   "o": [
+    "leilão",
+    "pregão",
+    "concurso",
+    "diálogo competitivo"
+   ],
+   "e": "O leilão serve para alienar bens, com maior lance."
+  },
+  {
+   "id": "adm-3-q6",
+   "topico": "adm-3",
+   "p": "Contratar artista consagrado pela crítica ou pelo público é caso de:",
+   "o": [
+    "inexigibilidade",
+    "dispensa por valor",
+    "pregão eletrônico",
+    "concorrência"
+   ],
+   "e": "A competição é inviável."
+  },
+  {
+   "id": "adm-4-q4",
+   "topico": "adm-4",
+   "p": "O prazo de prescrição da ação de improbidade é de:",
+   "o": [
+    "8 anos",
+    "5 anos",
+    "3 anos",
+    "10 anos"
+   ],
+   "e": "Art. 23, com a redação de 2021."
+  },
+  {
+   "id": "adm-4-q5",
+   "topico": "adm-4",
+   "p": "A ofensa a princípios, no art. 11, hoje tem:",
+   "o": [
+    "lista fechada de condutas",
+    "lista só de exemplos",
+    "punição por culpa leve",
+    "aplicação só a prefeitos"
+   ],
+   "e": "A Lei 14.230/2021 tornou o rol taxativo."
+  },
+  {
+   "id": "adm-4-q6",
+   "topico": "adm-4",
+   "p": "Um particular que participa com dolo do ato de improbidade:",
+   "o": [
+    "também pode responder",
+    "nunca responde",
+    "responde só na esfera trabalhista",
+    "só devolve o salário"
+   ],
+   "e": "Art. 3º da Lei 8.429."
+  },
+  {
+   "id": "sus-1-q3",
+   "topico": "sus-1",
+   "p": "No atendimento integral, a prioridade é das atividades:",
+   "o": [
+    "preventivas",
+    "assistenciais",
+    "cirúrgicas",
+    "administrativas"
+   ],
+   "e": "Sem prejuízo dos serviços assistenciais, art. 198, II."
+  },
+  {
+   "id": "sus-1-q4",
+   "topico": "sus-1",
+   "p": "A assistência à saúde é, para a iniciativa privada:",
+   "o": [
+    "livre",
+    "proibida",
+    "permitida só a filantrópicas",
+    "dependente de lei municipal"
+   ],
+   "e": "Art. 199, caput."
+  },
+  {
+   "id": "sus-1-q5",
+   "topico": "sus-1",
+   "p": "O acesso às ações e serviços de saúde deve ser:",
+   "o": [
+    "universal e igualitário",
+    "restrito a contribuintes",
+    "proporcional à renda",
+    "limitado a urgências"
+   ],
+   "e": "Art. 196."
+  },
+  {
+   "id": "sus-2-q4",
+   "topico": "sus-2",
+   "p": "Executar os serviços públicos de saúde compete principalmente à direção:",
+   "o": [
+    "municipal",
+    "estadual",
+    "nacional",
+    "regional privada"
+   ],
+   "e": "Art. 18 da Lei 8.080."
+  },
+  {
+   "id": "sus-2-q5",
+   "topico": "sus-2",
+   "p": "Controlar riscos em alimentos e medicamentos é vigilância:",
+   "o": [
+    "sanitária",
+    "epidemiológica",
+    "patrimonial",
+    "orçamentária"
+   ],
+   "e": "Ela age sobre produtos, serviços e ambientes."
+  },
+  {
+   "id": "sus-2-q6",
+   "topico": "sus-2",
+   "p": "A direção do SUS é:",
+   "o": [
+    "única em cada esfera de governo",
+    "dividida entre três ministérios",
+    "exclusiva da União",
+    "exercida pelos conselhos"
+   ],
+   "e": "Art. 9º da Lei 8.080."
+  },
+  {
+   "id": "sus-3-q3",
+   "topico": "sus-3",
+   "p": "As decisões do Conselho são homologadas:",
+   "o": [
+    "pelo chefe do Poder Executivo da esfera",
+    "pelo Poder Judiciário",
+    "pela Conferência de Saúde",
+    "pelo Tribunal de Contas"
+   ],
+   "e": "Art. 1º, § 2º, da Lei 8.142."
+  },
+  {
+   "id": "sus-3-q4",
+   "topico": "sus-3",
+   "p": "Um conselho de 32 membros deve ter quantos usuários?",
+   "o": [
+    "16",
+    "8",
+    "10",
+    "24"
+   ],
+   "e": "Metade do total."
+  },
+  {
+   "id": "sus-3-q5",
+   "topico": "sus-3",
+   "p": "Para receber recursos do Fundo Nacional, o município deve ter:",
+   "o": [
+    "Fundo e Conselho de Saúde",
+    "hospital próprio",
+    "plano privado conveniado",
+    "faculdade de medicina"
+   ],
+   "e": "Entre outros itens do art. 4º."
+  },
+  {
+   "id": "sus-4-q3",
+   "topico": "sus-4",
+   "p": "O capital social da EBSERH pertence:",
+   "o": [
+    "integralmente à União",
+    "metade a estados",
+    "a acionistas privados",
+    "às universidades federais"
+   ],
+   "e": "Art. 2º da Lei 12.550."
+  },
+  {
+   "id": "sus-4-q4",
+   "topico": "sus-4",
+   "p": "O regime do pessoal permanente da EBSERH é:",
+   "o": [
+    "CLT, com concurso",
+    "estatutário, com concurso",
+    "temporário, sem concurso",
+    "CLT, sem concurso"
+   ],
+   "e": "Art. 10 da Lei 12.550."
+  },
+  {
+   "id": "sus-4-q5",
+   "topico": "sus-4",
+   "p": "A relação entre a universidade e a EBSERH é formalizada por:",
+   "o": [
+    "contrato",
+    "decreto municipal",
+    "medida provisória",
+    "edital de leilão"
+   ],
+   "e": "O contrato traz obrigações, metas e prazos."
+  },
+  {
+   "id": "ti-1-q4",
+   "topico": "ti-1",
+   "p": "A unidade de dados da camada de rede é o:",
+   "o": [
+    "pacote",
+    "quadro",
+    "segmento",
+    "bit"
+   ],
+   "e": "Quadro é do enlace e segmento é do transporte."
+  },
+  {
+   "id": "ti-1-q5",
+   "topico": "ti-1",
+   "p": "Criptografar e converter formatos, no OSI, é papel da camada de:",
+   "o": [
+    "apresentação",
+    "sessão",
+    "transporte",
+    "enlace"
+   ],
+   "e": "É a camada 6."
+  },
+  {
+   "id": "ti-1-q6",
+   "topico": "ti-1",
+   "p": "Um hub trabalha em qual camada?",
+   "o": [
+    "1, física",
+    "2, enlace",
+    "3, rede",
+    "4, transporte"
+   ],
+   "e": "Ele só repete o sinal para todas as portas."
+  },
+  {
+   "id": "ti-1-q7",
+   "topico": "ti-1",
+   "p": "Qual protocolo descobre o MAC a partir do IP na rede local?",
+   "o": [
+    "ARP",
+    "DNS",
+    "ICMP",
+    "DHCP"
+   ],
+   "e": "O ARP pergunta a todos quem tem aquele IP."
+  },
+  {
+   "id": "ti-2-q4",
+   "topico": "ti-2",
+   "p": "Quantos aparelhos cabem em uma rede /24?",
+   "o": [
+    "254",
+    "256",
+    "255",
+    "128"
+   ],
+   "e": "2 elevado a 8 é 256, menos 2."
+  },
+  {
+   "id": "ti-2-q5",
+   "topico": "ti-2",
+   "p": "Para ler e-mails em vários aparelhos, deixando tudo no servidor, usa-se:",
+   "o": [
+    "IMAP",
+    "POP3",
+    "SMTP",
+    "FTP"
+   ],
+   "e": "O POP3 costuma baixar para um aparelho."
+  },
+  {
+   "id": "ti-2-q6",
+   "topico": "ti-2",
+   "p": "Qual registro do DNS indica o servidor de e-mail do domínio?",
+   "o": [
+    "MX",
+    "A",
+    "CNAME",
+    "PTR"
+   ],
+   "e": "O A aponta um nome para IPv4."
+  },
+  {
+   "id": "ti-2-q7",
+   "topico": "ti-2",
+   "p": "A porta padrão do SSH é:",
+   "o": [
+    "22",
+    "23",
+    "25",
+    "21"
+   ],
+   "e": "23 é do Telnet, que não protege os dados."
+  },
+  {
+   "id": "ti-3-q4",
+   "topico": "ti-3",
+   "p": "Contratar um seguro contra ataques é um jeito de:",
+   "o": [
+    "transferir ou compartilhar o risco",
+    "eliminar a vulnerabilidade",
+    "evitar o risco",
+    "ignorar o impacto"
+   ],
+   "e": "Parte do prejuízo passa para outra parte."
+  },
+  {
+   "id": "ti-3-q5",
+   "topico": "ti-3",
+   "p": "Qual norma traz os requisitos para certificar um sistema de gestão?",
+   "o": [
+    "ISO 27001",
+    "ISO 27002",
+    "ISO 27005",
+    "ISO 31000"
+   ],
+   "e": "A 27002 orienta e a 27005 trata de riscos."
+  },
+  {
+   "id": "ti-3-q6",
+   "topico": "ti-3",
+   "p": "Dar a cada pessoa só o acesso necessário ao trabalho é o princípio do:",
+   "o": [
+    "menor privilégio",
+    "duplo fator",
+    "acesso remoto",
+    "não repúdio"
+   ],
+   "e": "Reduz o estrago se a conta for invadida."
+  },
+  {
+   "id": "ti-3-q7",
+   "topico": "ti-3",
+   "p": "Senha mais código do celular é autenticação:",
+   "o": [
+    "multifator",
+    "simples",
+    "biométrica",
+    "anônima"
+   ],
+   "e": "São dois fatores: o que sei e o que tenho."
+  },
+  {
+   "id": "ti-4-q4",
+   "topico": "ti-4",
+   "p": "A assinatura digital, sozinha, NÃO garante:",
+   "o": [
+    "sigilo do conteúdo",
+    "integridade",
+    "autoria",
+    "irretratabilidade"
+   ],
+   "e": "Qualquer um pode ler o documento assinado."
+  },
+  {
+   "id": "ti-4-q5",
+   "topico": "ti-4",
+   "p": "Quem confere uma assinatura digital usa:",
+   "o": [
+    "a chave pública do autor",
+    "a chave privada do autor",
+    "a chave privada de quem lê",
+    "uma senha combinada"
+   ],
+   "e": "A pública está no certificado do autor."
+  },
+  {
+   "id": "ti-4-q6",
+   "topico": "ti-4",
+   "p": "A principal vantagem da criptografia simétrica é:",
+   "o": [
+    "a velocidade",
+    "a troca fácil de chaves",
+    "ter duas chaves",
+    "dispensar segredo"
+   ],
+   "e": "Por isso ela cifra grandes volumes."
+  },
+  {
+   "id": "ti-4-q7",
+   "topico": "ti-4",
+   "p": "Quem emite e responde pelo certificado digital é a:",
+   "o": [
+    "autoridade certificadora",
+    "autoridade de proteção de dados",
+    "empresa de hospedagem",
+    "operadora de internet"
+   ],
+   "e": "No Brasil, a ICP-Brasil organiza essa cadeia."
+  },
+  {
+   "id": "ti-5-q4",
+   "topico": "ti-5",
+   "p": "Qual equipamento detecta e bloqueia o ataque em tempo real?",
+   "o": [
+    "IPS",
+    "IDS",
+    "Hub",
+    "Proxy DNS"
+   ],
+   "e": "O IDS só avisa."
+  },
+  {
+   "id": "ti-5-q5",
+   "topico": "ti-5",
+   "p": "Um programa que parece um jogo, mas abre acesso ao invasor, é:",
+   "o": [
+    "cavalo de troia",
+    "worm",
+    "adware",
+    "hoax"
+   ],
+   "e": "Ele engana para ser instalado pela própria pessoa."
+  },
+  {
+   "id": "ti-5-q6",
+   "topico": "ti-5",
+   "p": "Completo no domingo e diferencial todo dia. Falha na quinta cedo. Restaura-se:",
+   "o": [
+    "domingo e quarta",
+    "domingo, segunda, terça e quarta",
+    "só quarta",
+    "só domingo"
+   ],
+   "e": "O diferencial de quarta já tem tudo desde domingo."
+  },
+  {
+   "id": "ti-5-q7",
+   "topico": "ti-5",
+   "p": "Um ataque com milhares de máquinas para derrubar um serviço é:",
+   "o": [
+    "DDoS",
+    "phishing",
+    "força bruta",
+    "SQL injection"
+   ],
+   "e": "Negação de serviço distribuída."
+  },
+  {
+   "id": "ti-6-q4",
+   "topico": "ti-6",
+   "p": "O texto rw-r--r-- em números é:",
+   "o": [
+    "644",
+    "755",
+    "640",
+    "664"
+   ],
+   "e": "4 + 2 = 6 para o dono, 4 e 4 para os demais."
+  },
+  {
+   "id": "ti-6-q5",
+   "topico": "ti-6",
+   "p": "Para mudar o dono de um arquivo, usa-se:",
+   "o": [
+    "chown",
+    "chmod",
+    "chgrp",
+    "passwd"
+   ],
+   "e": "O chmod muda permissões e o chgrp muda o grupo."
+  },
+  {
+   "id": "ti-6-q6",
+   "topico": "ti-6",
+   "p": "Os registros do sistema ficam, em geral, em:",
+   "o": [
+    "/var/log",
+    "/etc/log",
+    "/home/log",
+    "/bin/log"
+   ],
+   "e": "Lá estão os registros de sistema e serviços."
+  },
+  {
+   "id": "ti-6-q7",
+   "topico": "ti-6",
+   "p": "Para acrescentar texto no fim de um arquivo sem apagar o que há, usa-se:",
+   "o": [
+    ">>",
+    ">",
+    "<",
+    "&"
+   ],
+   "e": "Um sinal só substitui o conteúdo."
+  },
+  {
+   "id": "ti-7-q4",
+   "topico": "ti-7",
+   "p": "A tabela tem chave composta e um campo depende só de parte dela. Fere a:",
+   "o": [
+    "2FN",
+    "1FN",
+    "3FN",
+    "integridade referencial"
+   ],
+   "e": "A segunda forma exige depender da chave inteira."
+  },
+  {
+   "id": "ti-7-q5",
+   "topico": "ti-7",
+   "p": "Para listar todos os clientes, até os sem pedido, com seus pedidos, use:",
+   "o": [
+    "LEFT JOIN a partir de clientes",
+    "INNER JOIN",
+    "CROSS JOIN",
+    "UNION"
+   ],
+   "e": "Quem não tem pedido aparece com nulo."
+  },
+  {
+   "id": "ti-7-q6",
+   "topico": "ti-7",
+   "p": "A propriedade \"ou faz tudo, ou não faz nada\" é a:",
+   "o": [
+    "atomicidade",
+    "consistência",
+    "durabilidade",
+    "isolamento"
+   ],
+   "e": "É a letra A de ACID."
+  },
+  {
+   "id": "ti-7-q7",
+   "topico": "ti-7",
+   "p": "Qual comando desfaz uma transação ainda não confirmada?",
+   "o": [
+    "ROLLBACK",
+    "COMMIT",
+    "GRANT",
+    "DROP"
+   ],
+   "e": "O COMMIT confirma."
+  },
+  {
+   "id": "ti-8-q4",
+   "topico": "ti-8",
+   "p": "Colocar mais servidores iguais para dividir a carga é escalabilidade:",
+   "o": [
+    "horizontal",
+    "vertical",
+    "diagonal",
+    "estática"
+   ],
+   "e": "Na vertical, a mesma máquina fica mais forte."
+  },
+  {
+   "id": "ti-8-q5",
+   "topico": "ti-8",
+   "p": "Em IaaS, quem atualiza o sistema operacional da máquina virtual é:",
+   "o": [
+    "o cliente",
+    "o provedor",
+    "o fabricante do hardware",
+    "ninguém"
+   ],
+   "e": "O provedor cuida do hardware e da virtualização."
+  },
+  {
+   "id": "ti-8-q6",
+   "topico": "ti-8",
+   "p": "Nuvem usada por órgãos com interesses em comum é:",
+   "o": [
+    "comunitária",
+    "pública",
+    "híbrida",
+    "privada individual"
+   ],
+   "e": "Várias organizações compartilham as mesmas exigências."
+  },
+  {
+   "id": "ti-8-q7",
+   "topico": "ti-8",
+   "p": "Pagar conforme o uso medido corresponde a:",
+   "o": [
+    "serviço medido",
+    "elasticidade",
+    "acesso amplo",
+    "autosserviço"
+   ],
+   "e": "Uma das cinco características do NIST."
+  },
+  {
+   "id": "ti-9-q4",
+   "topico": "ti-9",
+   "p": "Um usuário pede acesso a uma pasta. Isso é:",
+   "o": [
+    "requisição de serviço",
+    "incidente",
+    "problema",
+    "mudança emergencial"
+   ],
+   "e": "Nada quebrou. É um pedido previsto."
+  },
+  {
+   "id": "ti-9-q5",
+   "topico": "ti-9",
+   "p": "Uma solução temporária que reduz o impacto é:",
+   "o": [
+    "solução de contorno",
+    "erro conhecido",
+    "causa raiz",
+    "linha de base"
+   ],
+   "e": "Em inglês, workaround."
+  },
+  {
+   "id": "ti-9-q6",
+   "topico": "ti-9",
+   "p": "Quantos são os princípios orientadores da ITIL 4?",
+   "o": [
+    "7",
+    "4",
+    "5",
+    "34"
+   ],
+   "e": "Quatro são as dimensões e 34 as práticas."
+  },
+  {
+   "id": "ti-9-q7",
+   "topico": "ti-9",
+   "p": "Mudança de baixo risco, já aprovada antes, é:",
+   "o": [
+    "padrão",
+    "normal",
+    "emergencial",
+    "proibida"
+   ],
+   "e": "Não precisa de nova aprovação a cada vez."
+  },
+  {
+   "id": "ti-10-q4",
+   "topico": "ti-10",
+   "p": "Quem pode cancelar uma Sprint?",
+   "o": [
+    "Product Owner",
+    "Scrum Master",
+    "Developers",
+    "Gerente de projeto"
+   ],
+   "e": "Acontece quando a meta fica obsoleta."
+  },
+  {
+   "id": "ti-10-q5",
+   "topico": "ti-10",
+   "p": "O compromisso ligado ao Incremento é a:",
+   "o": [
+    "Definição de Pronto",
+    "Meta do Produto",
+    "Meta da Sprint",
+    "velocidade do time"
+   ],
+   "e": "Ela diz quando algo está realmente terminado."
+  },
+  {
+   "id": "ti-10-q6",
+   "topico": "ti-10",
+   "p": "No Kanban, limitar o trabalho em andamento serve para:",
+   "o": [
+    "melhorar o fluxo",
+    "aumentar reuniões",
+    "trocar o time",
+    "fixar Sprints"
+   ],
+   "e": "Menos coisas abertas, mais coisas prontas."
+  },
+  {
+   "id": "ti-10-q7",
+   "topico": "ti-10",
+   "p": "A Planning de uma Sprint de um mês dura no máximo:",
+   "o": [
+    "8 horas",
+    "4 horas",
+    "3 horas",
+    "15 minutos"
+   ],
+   "e": "Quatro é a Review e três a Retrospective."
+  },
+  {
+   "id": "ti-11-q4",
+   "topico": "ti-11",
+   "p": "O consentimento, na LGPD, é:",
+   "o": [
+    "uma entre várias bases legais",
+    "a única base legal",
+    "exigido só do governo",
+    "válido para sempre"
+   ],
+   "e": "Pode ser retirado a qualquer momento."
+  },
+  {
+   "id": "ti-11-q5",
+   "topico": "ti-11",
+   "p": "O teto da multa por infração é de:",
+   "o": [
+    "R$ 50 milhões",
+    "R$ 5 milhões",
+    "R$ 500 milhões",
+    "R$ 1 bilhão"
+   ],
+   "e": "Até 2% do faturamento no Brasil, limitada a esse valor."
+  },
+  {
+   "id": "ti-11-q6",
+   "topico": "ti-11",
+   "p": "Coletar só os dados necessários atende ao princípio da:",
+   "o": [
+    "necessidade",
+    "transparência",
+    "qualidade",
+    "segurança"
+   ],
+   "e": "Também chamado de minimização."
+  },
+  {
+   "id": "ti-11-q7",
+   "topico": "ti-11",
+   "p": "O canal entre a empresa, os titulares e a ANPD é o:",
+   "o": [
+    "encarregado",
+    "operador",
+    "controlador",
+    "titular"
+   ],
+   "e": "Conhecido pela sigla DPO."
+  },
+  {
+   "id": "mtm-1-q4",
+   "topico": "mtm-1",
+   "p": "Uma reta passa por (0, 4) e (2, 10). A função é:",
+   "o": [
+    "f(x) = 3x + 4",
+    "f(x) = 4x + 3",
+    "f(x) = 2x + 4",
+    "f(x) = 6x + 4"
+   ],
+   "e": "b = 4 e a = (10 − 4) ÷ 2 = 3."
+  },
+  {
+   "id": "mtm-1-q5",
+   "topico": "mtm-1",
+   "p": "Plano A: R$ 20 fixos mais R$ 2 por hora. Plano B: R$ 4 por hora. Com quantas horas custam o mesmo?",
+   "o": [
+    "10",
+    "5",
+    "8",
+    "20"
+   ],
+   "e": "20 + 2x = 4x, então 2x = 20."
+  },
+  {
+   "id": "mtm-1-q6",
+   "topico": "mtm-1",
+   "p": "Uma vela de 20 cm perde 2 cm por hora. Sua altura após x horas é:",
+   "o": [
+    "20 − 2x",
+    "2x − 20",
+    "20 + 2x",
+    "18x"
+   ],
+   "e": "Começa em 20 e diminui 2 a cada hora."
+  },
+  {
+   "id": "mtm-2-q4",
+   "topico": "mtm-2",
+   "p": "As raízes de uma parábola são 2 e 8. O x do vértice é:",
+   "o": [
+    "5",
+    "10",
+    "6",
+    "3"
+   ],
+   "e": "Fica no meio: (2 + 8) ÷ 2."
+  },
+  {
+   "id": "mtm-2-q5",
+   "topico": "mtm-2",
+   "p": "O delta de x² − 6x + 9 = 0 vale:",
+   "o": [
+    "0",
+    "36",
+    "72",
+    "−36"
+   ],
+   "e": "36 − 36 = 0, então há uma raiz só, x = 3."
+  },
+  {
+   "id": "mtm-2-q6",
+   "topico": "mtm-2",
+   "p": "Em f(x) = 2x² − 8, as raízes são:",
+   "o": [
+    "2 e −2",
+    "4 e −4",
+    "8 e −8",
+    "0 e 4"
+   ],
+   "e": "2x² = 8, x² = 4."
+  },
+  {
+   "id": "mtm-3-q4",
+   "topico": "mtm-3",
+   "p": "O lado de um quadrado triplicou. A área ficou:",
+   "o": [
+    "9 vezes maior",
+    "3 vezes maior",
+    "6 vezes maior",
+    "12 vezes maior"
+   ],
+   "e": "3 × 3 = 9."
+  },
+  {
+   "id": "mtm-3-q5",
+   "topico": "mtm-3",
+   "p": "Um cone e um cilindro têm mesma base e altura. O volume do cone é:",
+   "o": [
+    "um terço do cilindro",
+    "metade do cilindro",
+    "igual ao cilindro",
+    "o triplo do cilindro"
+   ],
+   "e": "Por isso a fórmula divide por 3."
+  },
+  {
+   "id": "mtm-3-q6",
+   "topico": "mtm-3",
+   "p": "Quantos pisos de 50 cm × 50 cm cobrem uma sala de 4 m × 3 m?",
+   "o": [
+    "48",
+    "24",
+    "12",
+    "60"
+   ],
+   "e": "A sala tem 12 m². Cada piso, 0,25 m². 12 ÷ 0,25 = 48."
+  },
+  {
+   "id": "mtm-4-q4",
+   "topico": "mtm-4",
+   "p": "A mediana de 3, 9, 5, 7 é:",
+   "o": [
+    "6",
+    "5",
+    "7",
+    "9"
+   ],
+   "e": "Em ordem: 3, 5, 7, 9. (5 + 7) ÷ 2."
+  },
+  {
+   "id": "mtm-4-q5",
+   "topico": "mtm-4",
+   "p": "Jogando duas moedas, a chance de sair cara nas duas é:",
+   "o": [
+    "1/4",
+    "1/2",
+    "1/3",
+    "3/4"
+   ],
+   "e": "1/2 × 1/2."
+  },
+  {
+   "id": "mtm-4-q6",
+   "topico": "mtm-4",
+   "p": "Cinco pessoas ganham 2, 2, 2, 2 e 22 mil. A medida que melhor representa a maioria é:",
+   "o": [
+    "a mediana",
+    "a média",
+    "a soma",
+    "o maior valor"
+   ],
+   "e": "A média seria 6 mil, que ninguém ganha."
+  },
+  {
+   "id": "nat-1-q3",
+   "topico": "nat-1",
+   "p": "Antibiótico não cura gripe porque ela é causada por:",
+   "o": [
+    "vírus",
+    "bactéria",
+    "fungo",
+    "protozoário"
+   ],
+   "e": "Antibióticos agem em estruturas das bactérias."
+  },
+  {
+   "id": "nat-1-q4",
+   "topico": "nat-1",
+   "p": "Uma célula com muito gasto de energia tem muitas:",
+   "o": [
+    "mitocôndrias",
+    "vesículas",
+    "paredes celulares",
+    "cápsulas"
+   ],
+   "e": "É o caso das células do músculo."
+  },
+  {
+   "id": "nat-1-q5",
+   "topico": "nat-1",
+   "p": "Transporte contra a diferença de concentração, com gasto de energia, é:",
+   "o": [
+    "ativo",
+    "osmose",
+    "difusão simples",
+    "difusão facilitada"
+   ],
+   "e": "Exemplo: bomba de sódio e potássio."
+  },
+  {
+   "id": "nat-2-q4",
+   "topico": "nat-2",
+   "p": "A retirada dos predadores de uma área tende a causar, primeiro:",
+   "o": [
+    "aumento das presas",
+    "sumiço das plantas aquáticas",
+    "aumento dos predadores",
+    "fim dos decompositores"
+   ],
+   "e": "Sem quem as coma, as presas se multiplicam e consomem mais plantas."
+  },
+  {
+   "id": "nat-2-q5",
+   "topico": "nat-2",
+   "p": "Orquídea que vive sobre a árvore sem prejudicá-la é exemplo de:",
+   "o": [
+    "comensalismo ou inquilinismo",
+    "parasitismo",
+    "predação",
+    "competição"
+   ],
+   "e": "Ela só usa a árvore como apoio."
+  },
+  {
+   "id": "nat-2-q6",
+   "topico": "nat-2",
+   "p": "A leguminosa ajuda o solo porque suas raízes abrigam bactérias que fixam:",
+   "o": [
+    "nitrogênio",
+    "carbono",
+    "fósforo",
+    "oxigênio"
+   ],
+   "e": "Por isso se usa a rotação de culturas."
+  },
+  {
+   "id": "nat-3-q3",
+   "topico": "nat-3",
+   "p": "Um casal Aa × aa tem qual chance de filho aa?",
+   "o": [
+    "50%",
+    "25%",
+    "75%",
+    "100%"
+   ],
+   "e": "Aa manda A ou a, e aa só manda a."
+  },
+  {
+   "id": "nat-3-q4",
+   "topico": "nat-3",
+   "p": "Doador universal de hemácias é o tipo:",
+   "o": [
+    "O negativo",
+    "AB positivo",
+    "A positivo",
+    "B negativo"
+   ],
+   "e": "Não tem os antígenos A, B e Rh."
+  },
+  {
+   "id": "nat-3-q5",
+   "topico": "nat-3",
+   "p": "A cor da pele bronzeada pelo sol é mudança no:",
+   "o": [
+    "fenótipo",
+    "genótipo",
+    "número de cromossomos",
+    "alelo recessivo"
+   ],
+   "e": "O ambiente mudou a aparência, não os genes herdados."
+  },
+  {
+   "id": "nat-4-q4",
+   "topico": "nat-4",
+   "p": "O peso de uma pessoa de 70 kg, com g = 10 m/s², é:",
+   "o": [
+    "700 N",
+    "70 N",
+    "7 N",
+    "7.000 N"
+   ],
+   "e": "P = 70 × 10."
+  },
+  {
+   "id": "nat-4-q5",
+   "topico": "nat-4",
+   "p": "O cinto de segurança protege porque se opõe à:",
+   "o": [
+    "inércia do corpo",
+    "gravidade da Terra",
+    "reação do banco",
+    "força do motor"
+   ],
+   "e": "O corpo tende a continuar em movimento."
+  },
+  {
+   "id": "nat-4-q6",
+   "topico": "nat-4",
+   "p": "Uma viagem de 240 km teve 3 h dirigindo e 1 h parado. A velocidade média foi:",
+   "o": [
+    "60 km/h",
+    "80 km/h",
+    "240 km/h",
+    "48 km/h"
+   ],
+   "e": "O tempo total é 4 h."
+  },
+  {
+   "id": "nat-5-q4",
+   "topico": "nat-5",
+   "p": "Um aparelho em 220 V puxa 5 A. A potência é:",
+   "o": [
+    "1.100 W",
+    "44 W",
+    "225 W",
+    "215 W"
+   ],
+   "e": "P = 220 × 5."
+  },
+  {
+   "id": "nat-5-q5",
+   "topico": "nat-5",
+   "p": "As lâmpadas de casa são ligadas em paralelo para:",
+   "o": [
+    "funcionarem de forma independente",
+    "gastarem zero energia",
+    "dividirem a tensão",
+    "somarem a resistência"
+   ],
+   "e": "Todas recebem a mesma tensão."
+  },
+  {
+   "id": "nat-5-q6",
+   "topico": "nat-5",
+   "p": "Uma fonte de energia renovável é:",
+   "o": [
+    "eólica",
+    "carvão mineral",
+    "gás natural",
+    "petróleo"
+   ],
+   "e": "O vento se renova sem parar."
+  },
+  {
+   "id": "nat-6-q3",
+   "topico": "nat-6",
+   "p": "Carbono-12 e carbono-14 são:",
+   "o": [
+    "isótopos",
+    "íons",
+    "elementos diferentes",
+    "moléculas"
+   ],
+   "e": "Os dois têm 6 prótons."
+  },
+  {
+   "id": "nat-6-q4",
+   "topico": "nat-6",
+   "p": "Um átomo tem 17 prótons e 18 nêutrons. Seu número de massa é:",
+   "o": [
+    "35",
+    "17",
+    "18",
+    "1"
+   ],
+   "e": "17 + 18."
+  },
+  {
+   "id": "nat-6-q5",
+   "topico": "nat-6",
+   "p": "O cobre conduz eletricidade porque tem:",
+   "o": [
+    "elétrons livres",
+    "prótons soltos",
+    "íons parados",
+    "ligação covalente"
+   ],
+   "e": "É a marca da ligação metálica."
+  },
+  {
+   "id": "nat-7-q3",
+   "topico": "nat-7",
+   "p": "A azia, excesso de ácido no estômago, melhora com:",
+   "o": [
+    "uma base fraca",
+    "um ácido fraco",
+    "água com sal",
+    "vinagre"
+   ],
+   "e": "A base neutraliza parte do ácido."
+  },
+  {
+   "id": "nat-7-q4",
+   "topico": "nat-7",
+   "p": "No tratamento da água, o cloro serve para:",
+   "o": [
+    "matar microrganismos",
+    "juntar a sujeira",
+    "retirar areia",
+    "corrigir a cor"
+   ],
+   "e": "É a desinfecção."
+  },
+  {
+   "id": "nat-7-q5",
+   "topico": "nat-7",
+   "p": "A chuva ácida se relaciona principalmente com gases de:",
+   "o": [
+    "enxofre e nitrogênio",
+    "hélio e neônio",
+    "oxigênio e hidrogênio",
+    "argônio e ozônio"
+   ],
+   "e": "SO₂ e óxidos de nitrogênio vêm da queima de combustíveis."
+  },
+  {
+   "id": "hum-1-q3",
+   "topico": "hum-1",
+   "p": "A Lei de Terras, de 1850, teve como efeito:",
+   "o": [
+    "dificultar o acesso de pobres à terra",
+    "distribuir terra a libertos",
+    "acabar com o latifúndio",
+    "criar a reforma agrária"
+   ],
+   "e": "A posse passou a depender de compra."
+  },
+  {
+   "id": "hum-1-q4",
+   "topico": "hum-1",
+   "p": "O Quilombo dos Palmares representa:",
+   "o": [
+    "resistência à escravização",
+    "aliança com os senhores",
+    "colonização holandesa",
+    "uma missão jesuíta"
+   ],
+   "e": "Reuniu milhares de pessoas no século XVII."
+  },
+  {
+   "id": "hum-1-q5",
+   "topico": "hum-1",
+   "p": "O pacto colonial obrigava a colônia a:",
+   "o": [
+    "comerciar só com a metrópole",
+    "criar indústrias",
+    "eleger governadores",
+    "abolir impostos"
+   ],
+   "e": "Portugal garantia lucro e exclusividade."
+  },
+  {
+   "id": "hum-2-q4",
+   "topico": "hum-2",
+   "p": "O movimento Diretas Já pedia:",
+   "o": [
+    "eleição direta para presidente",
+    "o fim da CLT",
+    "a volta da monarquia",
+    "a mudança da capital"
+   ],
+   "e": "A emenda não foi aprovada, mas a pressão continuou."
+  },
+  {
+   "id": "hum-2-q5",
+   "topico": "hum-2",
+   "p": "O Plano de Metas, \"50 anos em 5\", foi de:",
+   "o": [
+    "Juscelino Kubitschek",
+    "Getúlio Vargas",
+    "Jânio Quadros",
+    "João Goulart"
+   ],
+   "e": "Energia, transporte, indústria e Brasília."
+  },
+  {
+   "id": "hum-2-q6",
+   "topico": "hum-2",
+   "p": "O \"milagre econômico\" da ditadura combinou crescimento com:",
+   "o": [
+    "concentração de renda",
+    "liberdade de imprensa",
+    "queda da dívida externa",
+    "reforma agrária ampla"
+   ],
+   "e": "O bolo cresceu, mas não foi dividido."
+  },
+  {
+   "id": "hum-3-q3",
+   "topico": "hum-3",
+   "p": "O bioma que só existe no Brasil é:",
+   "o": [
+    "a Caatinga",
+    "o Pampa",
+    "a Amazônia",
+    "o Pantanal"
+   ],
+   "e": "Os demais avançam por países vizinhos."
+  },
+  {
+   "id": "hum-3-q4",
+   "topico": "hum-3",
+   "p": "O envelhecimento da população aumenta a demanda por:",
+   "o": [
+    "cuidados de saúde de longo prazo",
+    "novas maternidades",
+    "vagas em creche",
+    "escolas infantis"
+   ],
+   "e": "Há mais idosos e menos nascimentos."
+  },
+  {
+   "id": "hum-3-q5",
+   "topico": "hum-3",
+   "p": "Uma medida que ajuda a reduzir enchentes é:",
+   "o": [
+    "criar áreas verdes e piso permeável",
+    "canalizar todos os rios",
+    "asfaltar as praças",
+    "ocupar as margens"
+   ],
+   "e": "A água precisa infiltrar no solo."
+  },
+  {
+   "id": "hum-4-q3",
+   "topico": "hum-4",
+   "p": "Para Hobbes, os homens criam o Estado para:",
+   "o": [
+    "sair do medo e da guerra",
+    "distribuir a riqueza",
+    "eleger o melhor filósofo",
+    "voltar à natureza"
+   ],
+   "e": "No estado de natureza, a vida seria insegura."
+  },
+  {
+   "id": "hum-4-q4",
+   "topico": "hum-4",
+   "p": "Julgar uma ação pelo bem-estar que ela gera é típico do:",
+   "o": [
+    "utilitarismo",
+    "kantismo",
+    "estoicismo",
+    "platonismo"
+   ],
+   "e": "O critério é a consequência."
+  },
+  {
+   "id": "hum-4-q5",
+   "topico": "hum-4",
+   "p": "Para Weber, a obediência baseada em leis e cargos é a dominação:",
+   "o": [
+    "racional-legal",
+    "carismática",
+    "tradicional",
+    "divina"
+   ],
+   "e": "É a base da burocracia moderna."
+  },
+  {
+   "id": "lin-1-q4",
+   "topico": "lin-1",
+   "p": "\"Estou triste, sinto sua falta.\" Predomina a função:",
+   "o": [
+    "emotiva",
+    "conativa",
+    "fática",
+    "referencial"
+   ],
+   "e": "O foco está em quem fala."
+  },
+  {
+   "id": "lin-1-q5",
+   "topico": "lin-1",
+   "p": "Uma campanha diz \"Vacine-se\". A função é:",
+   "o": [
+    "conativa",
+    "metalinguística",
+    "poética",
+    "fática"
+   ],
+   "e": "O imperativo tenta agir sobre o leitor."
+  },
+  {
+   "id": "lin-1-q6",
+   "topico": "lin-1",
+   "p": "Um filme sobre a produção de um filme usa a função:",
+   "o": [
+    "metalinguística",
+    "fática",
+    "conativa",
+    "emotiva"
+   ],
+   "e": "O cinema fala do cinema."
+  },
+  {
+   "id": "lin-2-q4",
+   "topico": "lin-2",
+   "p": "\"O vento sussurrava na janela.\" Há:",
+   "o": [
+    "personificação",
+    "metonímia",
+    "antítese",
+    "eufemismo"
+   ],
+   "e": "Sussurrar é ação humana."
+  },
+  {
+   "id": "lin-2-q5",
+   "topico": "lin-2",
+   "p": "\"Um cheiro doce e macio.\" Há:",
+   "o": [
+    "sinestesia",
+    "hipérbole",
+    "paradoxo",
+    "ironia"
+   ],
+   "e": "Mistura olfato, paladar e tato."
+  },
+  {
+   "id": "lin-2-q6",
+   "topico": "lin-2",
+   "p": "\"Tomei dois copos.\" A figura é:",
+   "o": [
+    "metonímia",
+    "metáfora",
+    "hipérbole",
+    "antítese"
+   ],
+   "e": "O recipiente está no lugar do conteúdo."
+  },
+  {
+   "id": "lin-3-q3",
+   "topico": "lin-3",
+   "p": "Em um e-mail para a direção da empresa, espera-se:",
+   "o": [
+    "registro formal",
+    "gírias do grupo",
+    "abreviações de mensagem",
+    "linguagem infantil"
+   ],
+   "e": "A situação pede formalidade."
+  },
+  {
+   "id": "lin-3-q4",
+   "topico": "lin-3",
+   "p": "\"Vossa mercê\" virou \"você\". É variação:",
+   "o": [
+    "histórica",
+    "regional",
+    "situacional",
+    "profissional"
+   ],
+   "e": "A mudança aconteceu ao longo do tempo."
+  },
+  {
+   "id": "lin-3-q5",
+   "topico": "lin-3",
+   "p": "Termos como \"habeas corpus\" e \"liminar\" são exemplo de:",
+   "o": [
+    "jargão profissional",
+    "gíria jovem",
+    "regionalismo",
+    "arcaísmo popular"
+   ],
+   "e": "É a linguagem de um grupo de trabalho."
+  },
+  {
+   "id": "lin-4-q3",
+   "topico": "lin-4",
+   "p": "Na redação do ENEM, NÃO é item da proposta de intervenção:",
+   "o": [
+    "a opinião do leitor",
+    "o agente",
+    "a finalidade",
+    "o meio de execução"
+   ],
+   "e": "Os cinco são agente, ação, meio, finalidade e detalhamento."
+  },
+  {
+   "id": "lin-4-q4",
+   "topico": "lin-4",
+   "p": "\"Entretanto\" serve para:",
+   "o": [
+    "opor ideias",
+    "somar ideias",
+    "concluir",
+    "dar exemplo"
+   ],
+   "e": "Equivale a porém e contudo."
+  },
+  {
+   "id": "lin-4-q5",
+   "topico": "lin-4",
+   "p": "O melhor lugar para apresentar a tese é:",
+   "o": [
+    "a introdução",
+    "o título",
+    "o último parágrafo",
+    "o rodapé"
+   ],
+   "e": "O leitor precisa saber cedo o que será defendido."
+  },
+  {
+   "id": "fac-1-q3",
+   "topico": "fac-1",
+   "p": "Delimitar o tema significa:",
+   "o": [
+    "reduzir a quem, onde e quando",
+    "aumentar o número de páginas",
+    "trocar de orientador",
+    "escolher a capa"
+   ],
+   "e": "O recorte deixa o trabalho possível."
+  },
+  {
+   "id": "fac-1-q4",
+   "topico": "fac-1",
+   "p": "Os objetivos específicos são:",
+   "o": [
+    "etapas para chegar ao objetivo geral",
+    "resultados já prontos",
+    "opiniões do autor",
+    "a lista de autores"
+   ],
+   "e": "Cada um costuma virar uma seção."
+  },
+  {
+   "id": "fac-1-q5",
+   "topico": "fac-1",
+   "p": "A parte que explica por que o trabalho importa é a:",
+   "o": [
+    "justificativa",
+    "metodologia",
+    "referência",
+    "hipótese"
+   ],
+   "e": "Mostra o valor prático e acadêmico."
+  },
+  {
+   "id": "fac-2-q3",
+   "topico": "fac-2",
+   "p": "Analisar leis e relatórios sem tratamento de outros autores é pesquisa:",
+   "o": [
+    "documental",
+    "bibliográfica",
+    "experimental",
+    "de opinião"
+   ],
+   "e": "A bibliográfica usa livros e artigos já analisados."
+  },
+  {
+   "id": "fac-2-q4",
+   "topico": "fac-2",
+   "p": "Pesquisa que busca a causa de um fato é:",
+   "o": [
+    "explicativa",
+    "exploratória",
+    "descritiva",
+    "documental"
+   ],
+   "e": "Ela responde ao porquê."
+  },
+  {
+   "id": "fac-2-q5",
+   "topico": "fac-2",
+   "p": "Entrevistar pessoas para o TCC pode exigir:",
+   "o": [
+    "aprovação em Comitê de Ética",
+    "registro em cartório",
+    "patente",
+    "autorização da ABNT"
+   ],
+   "e": "Consulte o orientador antes de começar."
+  },
+  {
+   "id": "fac-3-q3",
+   "topico": "fac-3",
+   "p": "Pela norma de 2023, a forma entre parênteses é:",
+   "o": [
+    "(Silva, 2024)",
+    "(SILVA, 2024)",
+    "(silva 2024)",
+    "[Silva: 2024]"
+   ],
+   "e": "A NBR 10520 deixou de usar tudo em maiúsculas."
+  },
+  {
+   "id": "fac-3-q4",
+   "topico": "fac-3",
+   "p": "O termo \"apud\" indica:",
+   "o": [
+    "citação de citação",
+    "tradução livre",
+    "grifo do autor",
+    "obra sem data"
+   ],
+   "e": "Significa \"citado por\"."
+  },
+  {
+   "id": "fac-3-q5",
+   "topico": "fac-3",
+   "p": "Uma citação indireta deve trazer:",
+   "o": [
+    "autor e ano",
+    "aspas e página",
+    "só o título",
+    "recuo de 4 cm"
+   ],
+   "e": "Não leva aspas, pois as palavras são suas."
+  },
+  {
+   "id": "fac-4-q3",
+   "topico": "fac-4",
+   "p": "Na referência de artigo, o destaque vai para:",
+   "o": [
+    "o nome da revista",
+    "o título do artigo",
+    "o autor",
+    "o ano"
+   ],
+   "e": "No livro, o destaque é no título."
+  },
+  {
+   "id": "fac-4-q4",
+   "topico": "fac-4",
+   "p": "As referências ficam alinhadas:",
+   "o": [
+    "à esquerda",
+    "no centro",
+    "à direita",
+    "justificadas com recuo"
+   ],
+   "e": "Com espaço simples entre as linhas."
+  },
+  {
+   "id": "fac-4-q5",
+   "topico": "fac-4",
+   "p": "Uma IA sugeriu uma referência. O certo é:",
+   "o": [
+    "conferir se a obra existe e abrir a fonte",
+    "copiar direto",
+    "trocar o ano",
+    "citar a IA como autora do livro"
+   ],
+   "e": "IAs podem inventar títulos."
+  },
+  {
+   "id": "fac-5-q3",
+   "topico": "fac-5",
+   "p": "O melhor título de slide é:",
+   "o": [
+    "Treino reduziu cliques pela metade",
+    "Resultados",
+    "Gráfico 1",
+    "Continuação"
+   ],
+   "e": "Ele já entrega a conclusão."
+  },
+  {
+   "id": "fac-5-q4",
+   "topico": "fac-5",
+   "p": "Para 15 minutos, um bom número de slides é cerca de:",
+   "o": [
+    "10",
+    "40",
+    "60",
+    "2"
+   ],
+   "e": "Pouco mais de um minuto em cada."
+  },
+  {
+   "id": "fac-5-q5",
+   "topico": "fac-5",
+   "p": "Diante de uma pergunta longa da banca, o melhor é:",
+   "o": [
+    "repetir com suas palavras e responder curto",
+    "interromper",
+    "ler o slide",
+    "pedir para pular"
+   ],
+   "e": "Você ganha tempo e mostra que entendeu."
+  },
+  {
+   "id": "enf-1-q3",
+   "topico": "enf-1",
+   "p": "Por que contar a respiração sem avisar a pessoa?",
+   "o": [
+    "Porque ela pode mudar o ritmo sem querer",
+    "Porque é proibido avisar",
+    "Porque o relógio não funciona",
+    "Porque a pressão sobe no mesmo instante"
+   ],
+   "e": "A respiração pode ser controlada pela vontade."
+  },
+  {
+   "id": "enf-2-q3",
+   "topico": "enf-2",
+   "p": "Qual dos momentos protege principalmente o paciente?",
+   "o": [
+    "Antes de procedimento limpo",
+    "Após tocar o paciente",
+    "Após risco com fluidos",
+    "Após tocar superfícies próximas"
+   ],
+   "e": "Os momentos \"antes\" protegem o paciente. Os \"depois\" protegem você e o ambiente."
+  },
+  {
+   "id": "enf-3-q3",
+   "topico": "enf-3",
+   "p": "Em microgotas, 240 mL em 8 horas são:",
+   "o": [
+    "30 microgotas por minuto",
+    "10 microgotas por minuto",
+    "80 microgotas por minuto",
+    "60 microgotas por minuto"
+   ],
+   "e": "240 ÷ 8 = 30. Em macrogotas seriam 10."
+  },
+  {
+   "id": "enf-4-q3",
+   "topico": "enf-4",
+   "p": "Qual sequência está certa?",
+   "o": [
+    "Avaliação, diagnóstico, planejamento, implementação, evolução",
+    "Diagnóstico, avaliação, evolução, planejamento, implementação",
+    "Planejamento, avaliação, diagnóstico, evolução, implementação",
+    "Implementação, diagnóstico, avaliação, planejamento, evolução"
+   ],
+   "e": "Primeiro conhecer, depois nomear, planejar, fazer e conferir."
+  },
+  {
+   "id": "enf-5-q3",
+   "topico": "enf-5",
+   "p": "Ferida com gordura visível, sem músculo nem osso aparente:",
+   "o": [
+    "estágio 3",
+    "estágio 1",
+    "estágio 2",
+    "estágio 4"
+   ],
+   "e": "No estágio 4 aparecem músculo, tendão ou osso."
+  },
+  {
+   "id": "art-1-q3",
+   "topico": "art-1",
+   "p": "\"As linhas diagonais dão movimento\" é uma frase de:",
+   "o": [
+    "análise",
+    "descrição",
+    "opinião",
+    "biografia"
+   ],
+   "e": "Ela explica o efeito de uma escolha do artista."
+  },
+  {
+   "id": "art-2-q3",
+   "topico": "art-2",
+   "p": "O que era o mecenato?",
+   "o": [
+    "Pessoas ricas pagando artistas",
+    "Uma técnica de pintura",
+    "Uma lei contra imagens",
+    "Um tipo de escultura"
+   ],
+   "e": "Os Médici, de Florença, são o exemplo mais citado."
+  },
+  {
+   "id": "art-3-q3",
+   "topico": "art-3",
+   "p": "O auge do Barroco mineiro está ligado:",
+   "o": [
+    "ao ciclo do ouro",
+    "ao ciclo do café",
+    "à industrialização",
+    "à chegada da fotografia"
+   ],
+   "e": "O ouro pagou igrejas e artistas no século XVIII."
+  },
+  {
+   "id": "art-4-q3",
+   "topico": "art-4",
+   "p": "Qual fator ajudou a pintura ao ar livre?",
+   "o": [
+    "A tinta vendida em tubos",
+    "O fim da fotografia",
+    "A proibição de ateliês",
+    "A invenção do cinema"
+   ],
+   "e": "O material ficou fácil de carregar."
+  },
+  {
+   "id": "art-5-q3",
+   "topico": "art-5",
+   "p": "Onde aconteceu a Semana de 22?",
+   "o": [
+    "No Theatro Municipal de São Paulo",
+    "No Theatro Municipal do Rio",
+    "No MASP",
+    "Em Ouro Preto"
+   ],
+   "e": "O MASP só seria fundado em 1947."
+  },
+  {
+   "id": "prg-1-q3",
+   "topico": "prg-1",
+   "p": "Depois de x = 5 e x = x + 1, quanto vale x?",
+   "o": [
+    "6",
+    "5",
+    "1",
+    "Erro"
+   ],
+   "e": "Primeiro calcula o lado direito, 5 + 1. Depois guarda."
+  },
+  {
+   "id": "prg-2-q3",
+   "topico": "prg-2",
+   "p": "Num if seguido de vários elif, quantos blocos são executados?",
+   "o": [
+    "No máximo um",
+    "Todos os verdadeiros",
+    "Sempre dois",
+    "Nenhum"
+   ],
+   "e": "Achou um verdadeiro, pula os outros."
+  },
+  {
+   "id": "prg-3-q3",
+   "topico": "prg-3",
+   "p": "O que falta em \"i = 0; while i < 3: print(i)\"?",
+   "o": [
+    "Aumentar o i dentro do laço",
+    "Um segundo print",
+    "Trocar 3 por 0",
+    "Apagar o i"
+   ],
+   "e": "Sem mudar o i, o laço nunca acaba."
+  },
+  {
+   "id": "prg-4-q3",
+   "topico": "prg-4",
+   "p": "Em def soma(a, b), a chamada soma(2, 3) faz:",
+   "o": [
+    "a valer 2 e b valer 3",
+    "a valer 3 e b valer 2",
+    "a e b valerem 5",
+    "um laço de 2 a 3"
+   ],
+   "e": "Os valores entram na ordem em que foram escritos."
+  },
+  {
+   "id": "prg-5-q3",
+   "topico": "prg-5",
+   "p": "Qual comando mostra o que mudou e o que está preparado?",
+   "o": [
+    "git status",
+    "git push",
+    "git clone",
+    "git init"
+   ],
+   "e": "Use sempre antes do commit."
+  }
+ ]
+}

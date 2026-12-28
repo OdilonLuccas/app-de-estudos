@@ -1,0 +1,108 @@
+# enf | Fundamentos de enfermagem | Enfermagem
+## Sinais vitais
+> Temperatura, pulso, respiração, pressão e saturação mostram depressa como o corpo está.
+* Adulto em repouso, valores comuns: pulso <b>60 a 100</b> por minuto, respiração <b>12 a 20</b>, saturação <b>95% ou mais</b>. Siga sempre o protocolo do serviço.
+C Como se chama a frequência cardíaca abaixo de 60 em adulto? :: Bradicardia. Acima de 100, taquicardia.
+C O que é taquipneia? :: Respiração mais rápida que o normal.
+Q Um adulto em repouso com 118 batimentos por minuto está com: | taquicardia | bradicardia | taquipneia | hipotermia :: Acima de 100 batimentos em repouso é taquicardia. Taquipneia é da respiração.
+Q Manguito largo demais para o braço do paciente tende a dar pressão: | falsamente baixa | falsamente alta | sempre correta | impossível de medir :: Manguito largo demais baixa o valor, e estreito demais aumenta.
+## Higiene das mãos
+> É a medida mais simples para evitar infecção ligada ao cuidado.
+* Os 5 momentos da OMS: <b>antes</b> de tocar o paciente, <b>antes</b> de procedimento limpo, <b>após</b> risco com fluidos, <b>após</b> tocar o paciente, <b>após</b> tocar o que está perto dele.
+C Quando usar água e sabão em vez de álcool? :: Quando as mãos estão visivelmente sujas ou com sangue e outros fluidos.
+C Luva dispensa a higiene das mãos? :: Não. Higienize antes de calçar e depois de tirar.
+Q Você só ajeitou a grade da cama, sem tocar no paciente. O que fazer ao sair? | Higienizar as mãos | Nada, pois não houve contato | Trocar só o avental | Calçar luvas novas :: Tocar superfícies próximas ao paciente é o quinto momento.
+Q Mãos com sujeira visível pedem: | água e sabão | só álcool em gel | só luvas | papel seco :: O álcool perde efeito com sujeira e matéria orgânica.
+## Medicação segura
+> A maioria dos erros se evita conferindo antes, durante e depois.
+* Confira sempre: <b>paciente, medicamento, dose, via, hora</b> e <b>registro</b> certos. Muitos serviços usam listas com 9 itens ou mais.
+C Quantas gotas tem 1 mL no equipo comum (macrogotas)? :: 20 gotas. No microgotas são 60.
+C Qual é a conta de gotas por minuto, com o tempo em horas? :: Volume em mL dividido por (3 × horas).
+Q Quantas gotas por minuto para 500 mL em 8 horas, em macrogotas? | Cerca de 21 | Cerca de 63 | Cerca de 8 | Cerca de 42 :: 500 ÷ (8 × 3) = 20,8. Arredonda para 21.
+Q Como confirmar quem é o paciente antes de medicar? | Dois identificadores, como nome completo e data de nascimento | O número do leito | A posição no quarto | O sobrenome apenas :: O leito muda. Use a pulseira e peça que a pessoa diga o nome.
+## Processo de enfermagem
+> É o método que organiza o cuidado, da coleta de dados até ver se funcionou.
+* As 5 etapas: <b>avaliação, diagnóstico, planejamento, implementação e evolução</b>.
+C Quais etapas são privativas do enfermeiro? :: O diagnóstico e a prescrição de enfermagem.
+C O que significa SOAP na anotação? :: Subjetivo, objetivo, avaliação e plano.
+Q "Dor aguda relacionada à incisão cirúrgica" é um exemplo de: | diagnóstico de enfermagem | diagnóstico médico | resultado esperado | sinal vital :: Ele descreve a resposta da pessoa ao problema, e não a doença.
+Q Comparar o resultado obtido com o que se esperava é a etapa de: | evolução | diagnóstico | implementação | avaliação inicial :: A partir dela, o plano continua ou muda.
+## Lesão por pressão
+> Pressão prolongada sobre um osso fecha a circulação e fere a pele.
+* Estágio 1: pele íntegra com <b>vermelhidão que não some</b> ao apertar. Estágio 2: perda parcial. Estágio 3: <b>gordura</b> visível. Estágio 4: <b>músculo ou osso</b>.
+C Para que serve a escala de Braden? :: Avaliar o risco de lesão por pressão. Quanto menor a nota, maior o risco.
+C Quais regiões mais sofrem em quem fica deitado de costas? :: Sacro, calcanhares, cotovelos e parte de trás da cabeça.
+Q Pele íntegra no sacro, com vermelhidão que não clareia ao apertar: | estágio 1 | estágio 2 | estágio 3 | estágio 4 :: A pele ainda está inteira. É hora de tirar a pressão do local.
+Q Na escala de Braden, quem tem maior risco? | Quem soma 9 pontos | Quem soma 15 pontos | Quem soma 19 pontos | Quem soma 23 pontos :: A escala vai de 6 a 23, e nota baixa é risco alto.
+# art | História da arte | Artes
+## Ler uma imagem
+> Antes de decorar datas, aprenda a olhar: linha, forma, cor, luz, espaço e composição.
+* Três perguntas: <b>o que vejo?</b> <b>como foi feito?</b> <b>o que isso quer dizer?</b> Nessa ordem.
+C Quais são as cores primárias na pintura tradicional? :: Vermelho, amarelo e azul.
+C O que são cores complementares? :: As que ficam opostas no círculo cromático, como azul e laranja.
+Q Azul e laranja lado a lado causam: | contraste forte | efeito apagado | sensação de cinza | falta de luz :: São complementares: uma realça a outra.
+Q O ponto de fuga serve para criar: | sensação de profundidade | uma cor nova | textura áspera | movimento real :: As linhas paralelas parecem se encontrar nele.
+## Renascimento
+> Entre os séculos XIV e XVI, artistas retomam a Antiguidade e colocam o ser humano no centro.
+* Marcas: <b>perspectiva</b>, <b>proporção</b>, estudo do corpo e equilíbrio. Nomes: Leonardo, Michelangelo e Rafael.
+C O que é sfumato? :: Passagem suave entre luz e sombra, sem contorno duro. Leonardo usou na Mona Lisa.
+C Quem pintou o teto da Capela Sistina? :: Michelangelo.
+Q Qual ideia resume o Renascimento? | Humanismo | Abstração | Irracionalidade | Consumo em massa :: O ser humano e a razão ganham lugar de destaque.
+Q "A Escola de Atenas" é obra de: | Rafael | Caravaggio | Monet | Goya :: Ela reúne filósofos antigos em um espaço com perspectiva perfeita.
+## Barroco
+> No século XVII, a arte busca emoção: drama, movimento e luz intensa.
+* Renascimento é <b>equilíbrio</b>. Barroco é <b>contraste</b>. O claro-escuro forte é a grande marca.
+C Quem é o maior nome da escultura barroca mineira? :: Aleijadinho, Antônio Francisco Lisboa.
+C Qual pintor italiano é lembrado pelo claro-escuro dramático? :: Caravaggio.
+Q Cena religiosa, diagonal forte e fundo escuro com luz lateral sugerem: | Barroco | Impressionismo | Cubismo | Pop art :: Drama e contraste de luz são sinais barrocos.
+Q Os 12 Profetas de Congonhas são de: | Aleijadinho | Mestre Ataíde | Debret | Portinari :: São esculturas em pedra-sabão, em Minas Gerais.
+## Impressionismo
+> No fim do século XIX, pintores saem do ateliê para registrar a luz do momento.
+* Pinceladas <b>soltas e visíveis</b>, cena do dia a dia e pintura <b>ao ar livre</b>. O tema real é a luz.
+C De onde vem o nome Impressionismo? :: Do quadro "Impressão, nascer do sol", de Monet.
+C Van Gogh era impressionista? :: Ele costuma ser classificado como pós-impressionista.
+Q Por que Monet pintou a mesma catedral muitas vezes? | Para mostrar a luz mudando ao longo do dia | Porque errava o desenho | Para vender cópias iguais | Para estudar a planta do prédio :: O assunto era a luz, e não o prédio.
+Q Quem ficou conhecido pelas cenas de bailarinas? | Degas | Monet | Rembrandt | Picasso :: Degas gostava de ângulos inesperados, parecidos com os da fotografia.
+## Modernismo no Brasil
+> A Semana de Arte Moderna de 1922, em São Paulo, defendeu uma arte livre das regras e com cara brasileira.
+* <b>Antropofagia</b>: "devorar" a influência de fora e criar algo próprio. "Abaporu", de Tarsila, inspirou o manifesto.
+C Tarsila do Amaral participou da Semana de 1922? :: Não. Ela estava na Europa e se juntou ao grupo depois.
+C Quem escreveu o Manifesto Antropófago? :: Oswald de Andrade, em 1928.
+Q "Abaporu", de 1928, é obra de: | Tarsila do Amaral | Anita Malfatti | Di Cavalcanti | Lygia Clark :: A exposição de Anita em 1917 abriu caminho, mas o Abaporu é de Tarsila.
+Q "Os Retirantes", de 1944, trata da seca e é de: | Portinari | Volpi | Aleijadinho | Pedro Américo :: Portinari levou os temas sociais para a pintura.
+# prg | Lógica de programação | Programação
+## Variáveis e tipos
+> Variável é um nome que aponta para um valor guardado na memória.
+* Tipos básicos: <b>texto, inteiro, decimal e verdadeiro/falso</b>. O que você digita chega como texto.
+C Em Python, o que input() devolve? :: Sempre um texto. Use int() ou float() para fazer contas.
+C Qual a diferença entre = e ==? :: Um = guarda um valor. Dois == comparam.
+Q Em Python, quanto vale "2" + "3"? | "23" | 5 | "5" | Erro :: Com textos, o sinal de mais junta.
+Q Qual nome de variável é mais claro? | preco_total | x1 | aaa | dado :: O nome deve dizer o que guarda.
+## Condições
+> O programa escolhe um caminho conforme a resposta de uma pergunta.
+* <b>e</b> exige tudo verdadeiro. <b>ou</b> aceita um só. Teste sempre o valor do limite.
+C Em Python, o que elif faz? :: Testa outra condição, só se as anteriores falharam.
+C Quanto vale: não (verdadeiro e falso)? :: Verdadeiro.
+Q Com idade = 18, a condição idade > 18 é: | falsa | verdadeira | um erro | um texto :: 18 não é maior que 18. Para incluir, use >=.
+Q "Entra quem tem ingresso e documento." Ana só tem ingresso. O resultado é: | falso | verdadeiro | erro | depende da ordem :: O "e" exige as duas coisas.
+## Repetição
+> Um laço repete um bloco sem copiar o código.
+* <b>for</b> quando você sabe por onde passar. <b>while</b> enquanto algo for verdade. Garanta que ele termina.
+C Em Python, quais números range(3) produz? :: 0, 1 e 2.
+C O que é um laço infinito? :: O que nunca termina, porque a condição nunca fica falsa.
+Q Quantas vezes "for i in range(1, 5)" repete? | 4 | 5 | 6 | 1 :: Vai de 1 a 4. O último número fica de fora.
+Q Pedir a senha até acertar combina mais com: | while | for com 10 voltas | uma variável só | um comentário :: Não se sabe quantas tentativas haverá.
+## Funções
+> Função é um bloco com nome que recebe dados, faz uma tarefa e pode devolver um resultado.
+* <b>return</b> devolve o valor para quem chamou. <b>print</b> só mostra na tela.
+C O que é um parâmetro? :: Um nome que recebe o valor passado na chamada da função.
+C Em Python, o que uma função sem return devolve? :: None.
+Q Por que criar uma função para um cálculo usado 5 vezes? | Para corrigir em um só lugar | Para gastar mais memória | Para esconder erros | Para evitar nomes :: Repetição espalhada é fonte de erro.
+Q Uma variável criada dentro da função costuma existir: | só dentro da função | no programa todo | no computador todo | em outro arquivo :: É o escopo local.
+## Git e versões
+> Git guarda o histórico do projeto e permite voltar ou trabalhar em paralelo.
+* Caminho básico: <b>git add</b>, <b>git commit</b>, <b>git push</b>. Escolher, gravar e enviar.
+C Git e GitHub são a mesma coisa? :: Não. Git é a ferramenta. GitHub é um site que hospeda projetos Git.
+C Para que serve uma branch? :: Trabalhar em uma linha separada, sem mexer na principal.
+Q O commit foi feito, mas não aparece no GitHub. O que falta? | git push | git add | git init | git status :: O commit fica no seu computador até você enviar.
+Q Duas pessoas mudaram a mesma linha. Ao juntar, pode haver: | conflito, que alguém precisa resolver | perda do projeto inteiro | uma senha nova | nada, o Git sorteia :: O Git marca o trecho e pede uma decisão.

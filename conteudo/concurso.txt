@@ -1,0 +1,188 @@
+# con | Direito Constitucional | Concurso
+## Princípios fundamentais
+> Os primeiros artigos da Constituição dizem em que o Brasil se apoia (fundamentos), aonde quer chegar (objetivos) e como age com outros países.
+* <b>So-Ci-Di-Va-Plu</b>: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político. Já os <b>objetivos</b> começam com verbo: construir, garantir, erradicar, promover.
+C Quais são os 5 fundamentos da República? :: Soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político.
+C Como diferenciar fundamento de objetivo? :: Os objetivos começam com verbo: construir, garantir, erradicar, promover.
+Q Qual destes é um fundamento da República? | A cidadania | Erradicar a pobreza | Construir uma sociedade livre | Garantir o desenvolvimento nacional :: As outras opções começam com verbo: são objetivos (art. 3º).
+Q Segundo a Constituição, todo o poder emana: | do povo | do Presidente da República | do Congresso Nacional | das Forças Armadas :: Art. 1º, parágrafo único: o povo exerce o poder por representantes eleitos ou diretamente.
+Q "Promover o bem de todos, sem preconceitos" é: | um objetivo fundamental | um fundamento | um remédio constitucional | um princípio das relações internacionais :: Está no art. 3º. Repare no verbo "promover".
+## Direitos e garantias individuais
+> O artigo 5º protege a pessoa contra abusos: igualdade, liberdade de expressão, domicílio, propriedade e direito de defesa.
+* A casa só pode ser invadida em <b>flagrante, desastre ou socorro</b> (a qualquer hora) ou por <b>ordem judicial, só de dia</b>.
+C Quando se pode entrar numa casa sem consentimento? :: Em flagrante, desastre ou para prestar socorro, a qualquer hora. Com ordem judicial, só durante o dia.
+C A manifestação do pensamento é livre. O que é proibido? :: O anonimato.
+Q Com ordem judicial, a polícia pode entrar numa casa sem consentimento: | durante o dia | a qualquer hora | só à noite | nunca :: Art. 5º, XI: a determinação judicial vale durante o dia.
+Q Sobre a liberdade de reunião em local público, é certo dizer que: | não precisa de autorização, só de aviso prévio | precisa de autorização da polícia | pode ser armada | é proibida em praças :: Art. 5º, XVI: reunião pacífica e sem armas, com aviso prévio à autoridade.
+Q A Constituição garante a manifestação do pensamento, mas proíbe: | o anonimato | a crítica ao governo | a opinião religiosa | a publicação de livros :: Art. 5º, IV.
+## Remédios constitucionais
+> São ações que protegem direitos quando alguém abusa do poder ou deixa de agir.
+* <b>Locomoção</b> = habeas corpus. <b>Informação sobre mim</b> = habeas data. <b>Falta de norma</b> = mandado de injunção. <b>Direito líquido e certo</b> = mandado de segurança. <b>Patrimônio público</b> = ação popular.
+C Qual remédio protege a liberdade de ir e vir? :: Habeas corpus.
+C Falta uma lei para eu exercer um direito constitucional. Qual remédio uso? :: Mandado de injunção.
+Q Para conhecer informações sobre a própria pessoa em um banco de dados do governo, cabe: | habeas data | habeas corpus | ação popular | mandado de injunção :: Habeas data serve para conhecer ou corrigir informações da própria pessoa.
+Q Quem pode propor ação popular? | Qualquer cidadão | Só o Ministério Público | Só partidos políticos | Qualquer empresa :: Art. 5º, LXXIII. Cidadão é quem está em gozo dos direitos políticos.
+Q Prisão ilegal se combate com: | habeas corpus | habeas data | mandado de injunção | ação popular :: Protege a liberdade de locomoção.
+## Administração Pública (art. 37)
+> A administração segue cinco princípios. A entrada em cargo efetivo é por concurso público.
+* <b>LIMPE</b>: legalidade, impessoalidade, moralidade, publicidade, eficiência.
+C O que significa LIMPE? :: Legalidade, impessoalidade, moralidade, publicidade e eficiência.
+C Qual é a validade de um concurso público? :: Até 2 anos, prorrogável uma vez, por igual período.
+Q Fazer propaganda de obra pública com o nome do prefeito fere principalmente a: | impessoalidade | eficiência | publicidade | hierarquia :: A propaganda oficial não pode promover a pessoa da autoridade.
+Q O prazo de validade do concurso público é de: | até 2 anos, prorrogável uma vez por igual período | 2 anos, sem prorrogação | até 4 anos | 3 anos, prorrogável duas vezes :: Art. 37, III.
+Q Para o administrador público, legalidade significa: | fazer só o que a lei permite | fazer tudo o que a lei não proíbe | seguir o costume | agir como quiser :: Para o particular é o contrário: pode tudo o que a lei não proíbe.
+## Servidores e estabilidade (art. 41)
+> O servidor efetivo, aprovado em concurso, fica estável depois de 3 anos e de avaliação especial.
+* <b>3 anos</b> para a estabilidade. <b>2 anos</b> é a validade do concurso. Não troque.
+C Depois de quanto tempo vem a estabilidade? :: 3 anos de efetivo exercício, com avaliação especial de desempenho.
+Q A estabilidade do servidor efetivo vem após: | 3 anos de efetivo exercício | 2 anos de efetivo exercício | 5 anos de contribuição | a posse :: Art. 41 da Constituição.
+Q O servidor estável pode perder o cargo por: | processo administrativo com ampla defesa | ordem verbal do chefe | mudança de governo | extinção do órgão :: Também por sentença judicial definitiva e por avaliação periódica de desempenho, na forma de lei complementar.
+Q Quem ocupa só cargo em comissão: | não adquire estabilidade | fica estável em 3 anos | fica estável em 2 anos | é sempre concursado :: Cargo em comissão é de livre nomeação e exoneração.
+
+# adm | Direito Administrativo | Concurso
+## Atos administrativos
+> É a decisão da Administração que produz efeitos. Tem cinco elementos e pode ser anulada ou revogada.
+* <b>Co-Fi-Fo-M-Ob</b>: competência, finalidade, forma, motivo, objeto. <b>Anula</b> o ilegal. <b>Revoga</b> o que não convém mais.
+C Quais são os 5 elementos do ato administrativo? :: Competência, finalidade, forma, motivo e objeto.
+C Anular ou revogar: qual é para ato ilegal? :: Anular. Revogar é para ato legal que não é mais conveniente.
+Q Um ato legal, mas que deixou de ser conveniente, deve ser: | revogado | anulado | convalidado | cassado :: Revogação trata de conveniência e oportunidade.
+Q A anulação de um ato ilegal, em regra, produz efeitos: | desde a origem do ato | só para o futuro | só depois de 5 anos | nunca :: É o efeito ex tunc. Na revogação, o efeito é só para a frente, ex nunc.
+Q O Judiciário pode, em relação a atos do Executivo: | anular os ilegais | revogar os inconvenientes | escolher o mérito | nomear ministros :: O Judiciário controla a legalidade, não a conveniência.
+## Poderes da Administração
+> São as ferramentas que a Administração usa para trabalhar.
+* <b>Hierárquico</b>: dá ordens dentro do órgão. <b>Disciplinar</b>: pune quem tem vínculo. <b>Polícia</b>: limita o particular. <b>Regulamentar</b>: detalha a lei.
+C Multar um restaurante sujo é qual poder? :: Poder de polícia: limita a atividade do particular pelo bem de todos.
+C Advertir um servidor é qual poder? :: Poder disciplinar.
+Q Interditar um estabelecimento que vende comida estragada é exercício do poder: | de polícia | disciplinar | hierárquico | regulamentar :: Atinge particular sem vínculo especial, para proteger a coletividade.
+Q Editar decreto para detalhar como uma lei será aplicada é poder: | regulamentar | de polícia | disciplinar | hierárquico :: O decreto explica a lei, mas não pode contrariá-la.
+Q Agir além da competência é: | excesso de poder | desvio de finalidade | omissão | delegação :: No desvio de finalidade, a autoridade é competente, mas busca outro fim.
+## Licitações (Lei 14.133/2021)
+> Licitação é a seleção da melhor proposta para contratar com o governo, com igualdade entre os participantes.
+* 5 modalidades: <b>pregão, concorrência, concurso, leilão e diálogo competitivo</b>. Convite e tomada de preços não existem mais nessa lei.
+C Quais são as 5 modalidades da Lei 14.133? :: Pregão, concorrência, concurso, leilão e diálogo competitivo.
+C Qual é a diferença entre dispensa e inexigibilidade? :: Na dispensa, daria para competir, mas a lei libera. Na inexigibilidade, a competição é inviável.
+Q Qual modalidade foi criada pela Lei 14.133/2021? | Diálogo competitivo | Convite | Tomada de preços | Pregão :: O pregão já existia. Convite e tomada de preços foram extintos.
+Q Há um único fornecedor possível. O caso é de: | inexigibilidade | dispensa | pregão | leilão :: Sem competição possível, a licitação é inexigível.
+Q Para comprar bens e serviços comuns, usa-se: | pregão | concurso | leilão | diálogo competitivo :: O pregão é obrigatório para bens e serviços comuns.
+## Improbidade administrativa (Lei 8.429/1992)
+> Pune o agente que age com desonestidade. Desde 2021, só existe improbidade com intenção, ou seja, com dolo.
+* Três tipos: <b>enriquece</b> (ganha para si), <b>prejudica o erário</b> (causa perda) e <b>fere princípios</b>.
+C Existe improbidade por descuido (culpa)? :: Não. Desde a Lei 14.230/2021, é preciso dolo.
+Q Depois da Lei 14.230/2021, o ato de improbidade exige: | dolo | culpa leve | qualquer erro | confissão :: É preciso vontade consciente de alcançar o resultado ilícito.
+Q Receber dinheiro para favorecer uma empresa é improbidade por: | enriquecimento ilícito | mera irregularidade | falta de publicidade | excesso de prazo :: O agente obtém vantagem indevida para si.
+Q Qual NÃO é uma categoria de improbidade? | Erro de digitação sem intenção | Enriquecimento ilícito | Lesão ao erário | Ofensa a princípios :: Sem dolo não há improbidade.
+
+# sus | SUS e legislação da saúde | Concurso
+## A saúde na Constituição
+> Saúde é direito de todos e dever do Estado (art. 196). O SUS é uma rede pública regionalizada e hierarquizada.
+* A iniciativa privada pode participar do SUS de forma <b>complementar</b>. Entidades <b>filantrópicas e sem fins lucrativos</b> têm preferência.
+C O que diz o art. 196 da Constituição? :: A saúde é direito de todos e dever do Estado.
+Q As instituições privadas podem participar do SUS de forma: | complementar | obrigatória | exclusiva | proibida :: Art. 199, § 1º, com preferência para filantrópicas e sem fins lucrativos.
+Q São diretrizes constitucionais do SUS: | descentralização, atendimento integral e participação da comunidade | centralização e lucro | só atendimento de urgência | pagamento por uso :: Art. 198 da Constituição.
+## Princípios do SUS (Lei 8.080/1990)
+> A Lei 8.080 organiza o SUS: quem faz o quê e com quais princípios.
+* <b>Universalidade</b>: para todos. <b>Integralidade</b>: cuidado completo. <b>Equidade</b>: mais para quem precisa mais.
+C Qual é a diferença entre igualdade e equidade no SUS? :: Equidade é dar mais a quem precisa mais.
+C O que é integralidade? :: Cuidado completo: prevenir, tratar e reabilitar.
+Q Atender primeiro quem está em situação mais grave é exemplo de: | equidade | universalidade | centralização | hierarquia funcional :: A atenção é maior para quem mais precisa.
+Q Unir prevenção, tratamento e reabilitação corresponde à: | integralidade | regionalização | universalidade | gratuidade :: Integralidade é o cuidado completo da pessoa.
+Q A Lei 8.080/1990 trata principalmente de: | promoção, proteção e recuperação da saúde e organização dos serviços | carreira militar | previdência social | planos de saúde privados :: É a Lei Orgânica da Saúde.
+## Participação social (Lei 8.142/1990)
+> A população participa do SUS por meio de conferências e conselhos.
+* <b>Conferência</b>: a cada 4 anos, propõe. <b>Conselho</b>: permanente, delibera. Usuários são metade.
+C De quanto em quanto tempo acontece a Conferência de Saúde? :: A cada 4 anos.
+Q O Conselho de Saúde tem caráter: | permanente e deliberativo | provisório e consultivo | anual e festivo | privado :: Ele atua na formulação de estratégias e no controle da execução, inclusive financeira.
+Q Nos conselhos de saúde, a representação dos usuários é: | paritária em relação ao conjunto dos outros segmentos | de 10% | de 25% | proibida :: Usuários ocupam metade das vagas.
+## EBSERH (Lei 12.550/2011)
+> A lei autorizou a criação da empresa que administra hospitais universitários federais.
+* Empresa <b>pública</b>, capital <b>todo da União</b>, ligada ao <b>MEC</b>, pessoal pela <b>CLT</b>, por concurso.
+C Os empregados da EBSERH seguem qual regime? :: CLT, com entrada por concurso público.
+Q Pela Lei 12.550/2011, a EBSERH é: | empresa pública vinculada ao Ministério da Educação | autarquia do Ministério da Saúde | sociedade de economia mista | organização social :: Tem personalidade jurídica de direito privado e capital integralmente da União.
+Q Os serviços de saúde prestados pela EBSERH à população são: | integral e exclusivamente no âmbito do SUS | pagos pelo paciente | só para servidores | só para estudantes :: Art. 3º, § 1º, da Lei 12.550/2011.
+
+# ti | Tecnologia da Informação | Concurso
+## Redes: modelo OSI e TCP/IP
+> Redes são explicadas em camadas. Cada camada faz uma parte do trabalho e entrega para a próxima.
+* OSI, de baixo para cima: <b>física, enlace, rede, transporte, sessão, apresentação, aplicação</b>. IP é da rede (3). TCP e UDP são do transporte (4).
+C Em qual camada OSI trabalha o roteador? :: Camada 3, rede.
+C TCP ou UDP: qual garante a entrega? :: TCP. O UDP é mais rápido, mas não confirma.
+Q Qual protocolo é orientado à conexão e confirma a entrega? | TCP | UDP | IP | ICMP :: O TCP abre conexão, numera e confirma os segmentos.
+Q O endereço MAC pertence à camada: | de enlace | de rede | de transporte | de aplicação :: É a camada 2, onde trabalham os switches.
+Q Qual é a ordem certa, da camada 1 para a 4? | Física, enlace, rede, transporte | Física, rede, enlace, transporte | Enlace, física, transporte, rede | Rede, enlace, física, transporte :: A física é a base: cabos e sinais.
+## Redes: serviços e portas
+> Cada serviço de rede costuma usar uma porta conhecida.
+* <b>22</b> SSH, <b>25</b> SMTP, <b>53</b> DNS, <b>80</b> HTTP, <b>443</b> HTTPS, <b>3389</b> área de trabalho remota.
+C Para que serve o DNS? :: Transforma nomes, como site.com, em endereços IP. Porta 53.
+C Para que serve o DHCP? :: Entrega endereço IP e outras configurações de forma automática.
+Q O HTTPS usa, por padrão, a porta: | 443 | 80 | 22 | 53 :: A 80 é do HTTP, sem criptografia.
+Q Um computador recebeu o IP automaticamente. Qual serviço fez isso? | DHCP | DNS | SMTP | FTP :: O DHCP distribui IP, máscara, gateway e DNS.
+Q Qual destes é um endereço IPv4 privado? | 192.168.10.5 | 8.8.8.8 | 200.10.20.30 | 1.1.1.1 :: As faixas privadas são 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16.
+## Segurança da informação: conceitos
+> Segurança protege a informação contra vazamento, alteração e indisponibilidade.
+* <b>CID</b>: confidencialidade (só quem pode vê), integridade (não foi alterada), disponibilidade (está no ar).
+C O que é CID? :: Confidencialidade, integridade e disponibilidade.
+C Vulnerabilidade ou ameaça: qual é a fraqueza? :: Vulnerabilidade. A ameaça é quem ou o que pode explorá-la.
+Q Um ataque que derruba um site atinge principalmente a: | disponibilidade | confidencialidade | integridade | autenticidade :: O serviço deixa de estar acessível.
+Q Alguém alterou um registro sem permissão. Qual propriedade foi violada? | Integridade | Disponibilidade | Confidencialidade | Irretratabilidade :: Integridade é a informação correta e sem alteração indevida.
+Q Um sistema sem atualização de segurança é um exemplo de: | vulnerabilidade | ameaça | impacto | controle :: É a fraqueza que uma ameaça pode explorar.
+## Criptografia e assinatura digital
+> Criptografia embaralha a informação. Na simétrica há uma chave só. Na assimétrica há um par: pública e privada.
+* Para <b>sigilo</b>: cifra com a <b>pública do destinatário</b>. Para <b>assinar</b>: usa a <b>privada do autor</b>.
+C AES é simétrico ou assimétrico? E RSA? :: AES é simétrico. RSA é assimétrico.
+C O hash permite voltar ao texto original? :: Não. É uma função de mão única, usada para conferir integridade.
+Q Para enviar uma mensagem que só Ana consiga ler, cifra-se com: | a chave pública de Ana | a chave privada de Ana | a chave privada do remetente | um hash :: Só a chave privada de Ana abre o que foi cifrado com a pública dela.
+Q A assinatura digital é gerada com: | a chave privada de quem assina | a chave pública de quem assina | a chave pública do destinatário | uma senha compartilhada :: Todos conferem com a chave pública do autor.
+Q Qual destes é um algoritmo de hash? | SHA-256 | AES | RSA | 3DES :: SHA-256 gera um resumo de tamanho fixo.
+## Ameaças, backup e proteção
+> Conhecer os golpes e ter cópias é a base da defesa.
+* <b>Incremental</b>: copia o que mudou desde o último backup de qualquer tipo. <b>Diferencial</b>: o que mudou desde o último <b>completo</b>.
+C Vírus ou worm: qual se espalha sozinho pela rede? :: Worm. O vírus precisa de um arquivo e de alguém que o execute.
+C O que é ransomware? :: Programa que cifra os arquivos e pede resgate.
+Q Para restaurar com backup diferencial, são necessários: | o último completo e o último diferencial | todos os diferenciais | só o último diferencial | todos os incrementais :: Cada diferencial já acumula tudo desde o completo.
+Q Um e-mail falso do banco que pede a senha é: | phishing | worm | backdoor | rootkit :: O golpe engana a pessoa para obter dados.
+Q Um firewall serve para: | controlar o tráfego de rede por regras | fazer backup | cifrar o disco | aumentar a velocidade da internet :: Ele permite ou bloqueia conexões.
+## Linux
+> No Linux tudo fica a partir da raiz, representada por uma barra. Cada arquivo tem permissões para dono, grupo e outros.
+* Permissões: <b>r = 4, w = 2, x = 1</b>. Assim, 7 é tudo, 5 é ler e executar, 4 é só ler.
+C O que significa chmod 755? :: Dono faz tudo (7). Grupo e outros leem e executam (5).
+C Onde ficam os arquivos de configuração do sistema? :: Em /etc.
+Q A permissão 640 significa: | dono lê e grava, grupo lê, outros nada | todos leem e gravam | dono faz tudo, outros leem | só o grupo lê :: 6 = 4 + 2 (ler e gravar), 4 = ler, 0 = nada.
+Q Qual comando procura um texto dentro de arquivos? | grep | ls | chmod | mkdir :: Exemplo: grep erro arquivo.log.
+Q Qual comando mostra os processos em execução? | ps | pwd | cp | cat :: O top também mostra, atualizando na tela.
+## Banco de dados e SQL
+> Dados ficam em tabelas ligadas por chaves. SQL é a linguagem para consultar e alterar.
+* <b>DDL</b> muda a estrutura: CREATE, ALTER, DROP. <b>DML</b> mexe nos dados: INSERT, UPDATE, DELETE. <b>WHERE</b> filtra linhas; <b>HAVING</b> filtra grupos.
+C O que é chave estrangeira? :: Um campo que aponta para uma chave candidata, em geral a primária, de outra tabela.
+C O que significa ACID? :: Atomicidade, consistência, isolamento e durabilidade.
+Q Para filtrar o resultado de um GROUP BY, usa-se: | HAVING | WHERE | ORDER BY | JOIN :: WHERE filtra as linhas antes de agrupar.
+Q Qual comando é DDL? | CREATE TABLE | INSERT | UPDATE | SELECT :: DDL define a estrutura do banco.
+Q Qual junção traz todos os registros da tabela da esquerda, mesmo sem par? | LEFT JOIN | INNER JOIN | RIGHT JOIN | CROSS JOIN :: Quando não há par, as colunas da direita vêm nulas.
+## Computação em nuvem
+> Nuvem é usar computador, armazenamento e programas pela rede, pagando ou medindo pelo uso.
+* <b>IaaS</b>: recebo a máquina virtual. <b>PaaS</b>: recebo a plataforma para publicar meu código. <b>SaaS</b>: recebo o programa pronto.
+C Webmail é IaaS, PaaS ou SaaS? :: SaaS: o programa pronto, pelo navegador.
+C O que é elasticidade? :: Aumentar e diminuir recursos rapidamente, conforme a demanda.
+Q Alugar uma máquina virtual e instalar o próprio sistema é: | IaaS | PaaS | SaaS | nuvem privada :: Infraestrutura como serviço.
+Q Uma nuvem que combina ambientes público e privado é: | híbrida | comunitária | local | pública :: Os ambientes continuam separados, mas trabalham integrados.
+Q No SaaS, o cliente é responsável principalmente: | pelos seus dados e acessos | pelo hardware | pelo sistema operacional | pela rede física :: O provedor cuida do resto. É a responsabilidade compartilhada.
+## Serviços de TI (ITIL)
+> A ITIL reúne boas práticas para entregar valor por meio de serviços de TI.
+* <b>Incidente</b>: parou ou piorou, restaure logo. <b>Problema</b>: a causa por trás dos incidentes. <b>Mudança</b>: altera o ambiente com risco controlado.
+C Qual é a diferença entre incidente e problema? :: Incidente é a interrupção ou piora. Problema é a causa, conhecida ou possível.
+Q O objetivo do gerenciamento de incidentes é: | restaurar o serviço o mais rápido possível | achar a causa raiz | aprovar mudanças | comprar equipamentos :: A causa raiz é assunto do gerenciamento de problemas.
+Q O acordo que define o nível de serviço combinado com o cliente é o: | SLA | DNS | RAID | VPN :: Sigla de acordo de nível de serviço.
+Q Na ITIL 4, quantas são as dimensões do gerenciamento de serviços? | 4 | 5 | 7 | 34 :: Pessoas, informação e tecnologia, parceiros, fluxos de valor. As práticas é que são 34.
+## Scrum e desenvolvimento
+> Scrum entrega o produto em ciclos curtos, com revisão constante.
+* Responsabilidades: <b>Product Owner</b> (valor), <b>Scrum Master</b> (processo), <b>Developers</b> (fazem). Sprint: <b>até 1 mês</b>. Daily: <b>15 minutos</b>.
+C Quem ordena o Product Backlog? :: O Product Owner.
+Q A duração máxima de uma Sprint é: | um mês | uma semana | três meses | um ano :: Ela tem duração fixa, de um mês ou menos.
+Q A Daily Scrum dura: | 15 minutos | 1 hora | 4 horas | 8 horas :: É um evento diário dos Developers.
+Q Qual evento serve para o time melhorar a forma de trabalhar? | Sprint Retrospective | Sprint Review | Daily Scrum | Sprint Planning :: A Review olha o produto. A Retrospective olha o processo.
+## LGPD (Lei 13.709/2018)
+> A LGPD define como empresas e governo podem tratar dados pessoais.
+* <b>Controlador</b> decide. <b>Operador</b> executa em nome dele. <b>Encarregado</b> é o canal com o titular e com a ANPD.
+C O que é dado pessoal sensível? :: Origem racial ou étnica, religião, opinião política, filiação sindical, saúde, vida sexual, genética ou biometria.
+Q Quem toma as decisões sobre o tratamento de dados é o: | controlador | operador | titular | encarregado :: O operador trata os dados em nome do controlador.
+Q Qual destes é um dado pessoal sensível? | Resultado de exame de saúde | Nome completo | Endereço | Número de telefone :: Os outros são dados pessoais, mas não sensíveis.
+Q O titular dos dados é: | a pessoa natural a quem os dados se referem | a empresa que coleta | a ANPD | o programador :: A LGPD protege pessoas naturais.

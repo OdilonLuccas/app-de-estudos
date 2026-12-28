@@ -1,0 +1,125 @@
+// # chave | Nome | outras palavras para achar | busca de notícias | lab (opcional). "@ id" = matéria com aulas prontas. "Matéria: assunto; assunto"
+# enfermagem | Enfermagem | enfermeira enfermeiro tecnico coren cofen hospital | enfermagem Cofen
+@ enf
+Saúde do adulto: Hipertensão e diabetes; Cuidados no pré e pós-operatório; Feridas e curativos; Sondas, cateteres e drenos; Dor e conforto
+Urgência e emergência: Suporte básico de vida; Classificação de risco; Choque; Trauma; Infarto e AVC
+Saúde da mulher e da criança: Pré-natal; Parto e puerpério; Aleitamento materno; Crescimento e desenvolvimento; Calendário de vacinação
+Ética e legislação: Lei do exercício profissional (7.498/1986); Código de ética; Segurança do paciente; Anotação de enfermagem
+@ sus
+# medicina | Medicina | medico medica residencia saude | residência médica saúde
+Ciências básicas: Anatomia; Fisiologia; Bioquímica; Patologia; Farmacologia
+Clínica médica: Cardiologia; Pneumologia; Endocrinologia; Infectologia; Nefrologia
+Outras grandes áreas: Cirurgia geral; Pediatria; Ginecologia e obstetrícia; Medicina preventiva
+@ sus
+# farmacia | Farmácia | farmaceutico remedio | farmácia CFF
+Farmacologia: Absorção e distribuição; Metabolismo e eliminação; Receptores; Interações medicamentosas; Reações adversas
+Prática farmacêutica: Assistência farmacêutica; Dispensação; Cálculos farmacêuticos; Controle de qualidade; Medicamentos controlados
+# nutricao | Nutrição | nutricionista alimentacao dieta | nutrição alimentação saudável
+Bases da nutrição: Carboidratos, proteínas e gorduras; Vitaminas e minerais; Digestão e absorção; Guia alimentar brasileiro
+Nutrição na prática: Avaliação nutricional; Fases da vida; Dieta em diabetes e hipertensão; Higiene dos alimentos; Nutrição esportiva
+# fisioterapia | Fisioterapia e educação física | fisioterapeuta personal treino esporte | fisioterapia educação física
+Corpo em movimento: Ossos e articulações; Músculos; Biomecânica; Fisiologia do exercício
+Prática: Avaliação física; Prescrição de exercício; Reabilitação ortopédica; Reabilitação respiratória; Prevenção de lesões
+# psicologia | Psicologia | psicologo terapia mente | psicologia saúde mental
+Bases: História da psicologia; Desenvolvimento humano; Aprendizagem; Personalidade; Psicologia social
+Abordagens e prática: Psicanálise; Behaviorismo; Terapia cognitivo-comportamental; Humanismo; Avaliação psicológica; Ética profissional
+# veterinaria | Veterinária | veterinario animais pet | medicina veterinária
+Bases: Anatomia animal; Fisiologia; Parasitologia; Microbiologia
+Clínica: Cães e gatos; Animais de produção; Vacinação; Zoonoses; Inspeção de alimentos
+# artes | Artes visuais e história da arte | arte pintura desenho museu artista | exposição arte museu
+@ art
+Arte moderna e contemporânea: Cubismo; Surrealismo; Arte abstrata; Pop art; Performance e instalação
+Arte brasileira: Arte indígena; Arte afro-brasileira; Missão Artística Francesa; Arte concreta e neoconcreta; Arte urbana
+Desenho e pintura: Luz e sombra; Perspectiva; Teoria das cores; Figura humana; Aquarela; Tinta acrílica
+# musica | Música | violao piano canto teclado musico | música educação musical
+Teoria musical: Notas e pauta; Ritmo e compasso; Escalas; Intervalos; Acordes; Campo harmônico
+Prática: Postura e aquecimento; Leitura à primeira vista; Percepção; Repertório; Improviso
+# design | Design | designer grafico interface ux ui | design UX
+Fundamentos: Composição; Tipografia; Cores; Hierarquia visual; Grid
+Produto digital: Pesquisa com usuários; Fluxos e protótipos; Acessibilidade; Teste de usabilidade; Portfólio
+# fotografia | Fotografia e vídeo | foto camera video edicao | fotografia
+Câmera: Abertura; Velocidade; ISO; Foco; Lentes
+Linguagem e edição: Composição; Luz natural; Retrato; Edição de imagem; Montagem de vídeo; Roteiro
+# programacao | Programação | programador desenvolvedor codigo software python java web | programação desenvolvimento de software | lab
+@ prg
+Desenvolvimento web: HTML; CSS; JavaScript; APIs; Um framework à sua escolha
+Dados e estruturas: Listas e dicionários; Pilhas e filas; Busca e ordenação; SQL; Modelagem de banco
+Qualidade: Testes automáticos; Código limpo; Orientação a objetos; Depuração; Publicar um projeto
+# dados | Dados e inteligência artificial | ciencia de dados ia machine learning analista bi excel | inteligência artificial dados
+@ prg
+Análise de dados: Planilhas; SQL; Limpeza de dados; Gráficos; Painéis
+Estatística: Média, mediana e desvio; Probabilidade; Amostragem; Correlação; Teste de hipótese
+Aprendizado de máquina: Treino e teste; Regressão; Classificação; Agrupamento; Avaliação de modelos; Ética e viés
+# redes | TI: suporte, redes e segurança | informatica infraestrutura linux windows ti seguranca cloud nuvem | tecnologia segurança da informação | lab
+@ ti
+Suporte: Hardware; Windows; Impressoras; Active Directory; Atendimento ao usuário
+Redes na prática: Endereço IP e sub-redes; Switches e VLAN; Roteamento; Wi-Fi; Diagnóstico de falhas
+# fisica | Física | fisico mecanica optica quantica | física ciência pesquisa
+Mecânica: Cinemática; Leis de Newton; Energia e trabalho; Quantidade de movimento; Gravitação; Rotação
+Calor, ondas e luz: Temperatura e calor; Leis da termodinâmica; Ondas; Som; Óptica
+Eletricidade e magnetismo: Carga e campo elétrico; Circuitos; Campo magnético; Indução; Ondas eletromagnéticas
+Física moderna: Relatividade; Física quântica; Átomo e núcleo; Partículas
+# matematica | Matemática | matematico calculo algebra | matemática
+@ mat
+@ mtm
+Cálculo: Limites; Derivadas; Aplicações da derivada; Integrais; Séries
+Álgebra e geometria: Vetores; Matrizes; Sistemas lineares; Geometria analítica; Trigonometria
+# quimica | Química | quimico laboratorio | química ciência
+Química geral: Átomo e tabela periódica; Ligações; Estequiometria; Soluções; Ácidos e bases
+Físico-química e orgânica: Termoquímica; Equilíbrio; Eletroquímica; Funções orgânicas; Reações orgânicas; Segurança no laboratório
+# biologia | Biologia | biologo natureza | biologia ciência meio ambiente
+Vida em pequena escala: Células; DNA e proteínas; Genética; Microrganismos; Biotecnologia
+Seres e ambiente: Evolução; Botânica; Zoologia; Corpo humano; Ecologia
+# humanas | História, geografia e filosofia | historia historiador geografia sociologia filosofia | história do Brasil
+@ hum
+História: Antiguidade; Idade Média; Idade Moderna; Revoluções; Século XX; História de África
+Filosofia: Gregos; Ética; Política; Conhecimento; Filosofia contemporânea
+# direito | Direito | advogado oab juridico lei | direito OAB
+@ con
+@ adm
+Direito Civil: Pessoas; Negócio jurídico; Obrigações; Contratos; Família; Sucessões
+Direito Penal: Princípios; Teoria do crime; Penas; Crimes contra a pessoa; Crimes contra o patrimônio
+Processo e trabalho: Processo civil; Processo penal; Direito do trabalho; Ética da OAB
+# administracao | Administração e negócios | administrador gestao rh empresa empreender | administração empreendedorismo
+Gestão: Planejamento; Organização; Liderança; Gestão de pessoas; Processos; Projetos
+Negócios: Plano de negócio; Marketing; Vendas; Fluxo de caixa; Atendimento
+# contabilidade | Contabilidade e finanças | contador financas economia imposto | contabilidade CFC
+Contabilidade: Ativo, passivo e patrimônio; Débito e crédito; Balanço; Resultado do exercício; Custos; Tributos
+Finanças: Juros simples e compostos; Orçamento pessoal; Reserva de emergência; Renda fixa; Renda variável; Análise de balanço
+# marketing | Marketing e comunicação | publicidade jornalismo redes sociais | marketing digital
+Marketing: Público e persona; Posicionamento; Funil de vendas; Métricas; Marca
+Conteúdo: Escrita persuasiva; Redes sociais; Anúncios; Busca (SEO); E-mail; Calendário editorial
+# pedagogia | Pedagogia e educação | professor professora escola ensino infantil | educação professores
+Fundamentos: Piaget; Vygotsky; Paulo Freire; Desenvolvimento infantil; História da educação
+Prática e lei: LDB; BNCC; Planejamento de aula; Avaliação; Educação inclusiva; Alfabetização
+# portugues | Português e redação | letras gramatica literatura escrita | língua portuguesa literatura
+@ por
+@ lin
+Literatura brasileira: Romantismo; Realismo; Modernismo; Literatura contemporânea; Machado de Assis
+# ingles | Inglês | idioma lingua ingles english | intercâmbio inglês
+Base: Apresentar-se; Verbo to be; Presente simples; Passado simples; Futuro; Perguntas
+Vocabulário: Rotina; Trabalho; Viagem; Comida; Saúde; Expressões do dia a dia
+Praticar: Ouvir; Falar; Ler textos curtos; Escrever mensagens
+# espanhol | Espanhol | idioma lingua espanol | espanhol idioma
+Base: Alfabeto e sons; Ser e estar; Presente; Passado; Artigos; Falsos amigos
+Praticar: Vocabulário do dia a dia; Ouvir; Falar; Ler; Escrever
+# libras | Libras | lingua de sinais surdo interprete | Libras acessibilidade
+Base: Alfabeto manual; Números; Cumprimentos; Família; Expressão facial; Parâmetros dos sinais
+Aprofundar: Estrutura da frase; Classificadores; Cultura surda; Lei 10.436/2002; Conversação
+# engenharia | Engenharia e arquitetura | engenheiro civil mecanica eletrica arquiteto obra | engenharia arquitetura
+Base: Cálculo; Física aplicada; Desenho técnico; Resistência dos materiais; Materiais
+Projeto e obra: Estruturas; Instalações elétricas; Instalações hidráulicas; Orçamento; Normas de segurança; Conforto ambiental
+# gastronomia | Gastronomia | cozinha chef confeitaria culinaria | gastronomia
+Cozinha: Cortes; Métodos de cocção; Molhos; Fundos e caldos; Carnes; Massas
+Confeitaria e gestão: Pães; Bolos e cremes; Higiene; Ficha técnica; Custo do prato; Cardápio
+# concurso | Concurso público, matérias comuns | edital prova cargo | concurso público edital
+@ por
+@ mat
+@ con
+@ adm
+Informática e raciocínio lógico: Sistemas operacionais; Planilhas; Segurança na internet; Proposições; Sequências; Probabilidade
+# enem | ENEM e vestibular | ensino medio vestibular escola | ENEM inscrições
+@ mtm
+@ nat
+@ hum
+@ lin

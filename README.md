@@ -1,0 +1,100 @@
+<p align="center"><img src="docs/midia/capa.png" alt="App de estudos: abra, veja uma tarefa e comece" width="100%"></p>
+
+<p align="center">
+<a href="https://odilonluccas.github.io/app-de-estudos/"><b>Ver a apresentação</b></a> ·
+<a href="https://github.com/OdilonLuccas/app-de-estudos/releases/latest"><b>Baixar</b></a> ·
+<a href="#como-instalar"><b>Instalar</b></a> ·
+<a href="docs/DESENVOLVIMENTO.md"><b>Para quem programa</b></a>
+</p>
+
+**App de estudos** decide com você o que estudar hoje. Ele olha a sua rotina, o tempo que sobra e o que você já sabe, e mostra **uma tarefa por vez**.
+
+Foi feito para quem trabalha, faz plantão, chega cansado ou se perde em listas enormes. Se um dia não deu, o plano se refaz sozinho e nada vira dívida.
+
+- **Funciona sem internet.** Só as notícias e a busca de materiais usam a rede.
+- **Sem conta, sem anúncio e sem mensalidade.** Os dados ficam no seu computador.
+- **Serve para qualquer área.** Concurso, ENEM, faculdade, enfermagem, arte, programação, violão ou o que você escrever.
+
+![Tela Hoje, com uma tarefa em destaque](docs/midia/hoje.webp)
+
+## Comece em seis perguntas
+
+Conte sua rotina, seu tempo e o que quer estudar. A busca acha áreas, matérias e assuntos: escreva "derivadas" e ela mostra onde está.
+
+![Primeiro acesso, das seis perguntas até o plano pronto](docs/midia/primeiro-acesso.gif)
+
+A rotina pode ter **dias certos**, **plantão em escala** (12x36, 24x48, 24x72) ou **mudar toda semana**.
+
+## Aulas que conduzem você
+
+Cada aula relembra o que você viu antes, explica em passos curtos, resolve um exemplo e faz perguntas. O que você erra volta na mesma aula e nos dias seguintes.
+
+![Aula guiada, do aquecimento às questões](docs/midia/aula-guiada.gif)
+
+São **83 aulas guiadas**, com 467 questões e 147 cartões de revisão.
+
+## Encontre vídeos, áudios e textos
+
+O app procura pelo seu assunto e coloca na frente o que cabe no seu tempo. Podcasts tocam ali mesmo. Dizer "Não serve" melhora as próximas sugestões.
+
+![Busca de podcasts, textos e artigos sobre sinais vitais](docs/midia/achar-material.gif)
+
+As fontes são Wikipédia, Wikilivros, o catálogo de podcasts da Apple e o OpenAlex. Para vídeos, ele abre a pesquisa pronta no YouTube e guarda os links que você colar.
+
+## Mude de foco sem perder nada
+
+São **32 áreas prontas**, e a pessoa pode criar a dela. O foco antigo fica guardado, com o progresso, e volta com um toque.
+
+![Troca de programação para artes e volta](docs/midia/trocar-foco.gif)
+
+## Um laboratório de redes para errar à vontade
+
+Siga um pacote pela rede, corte sub-redes e resolva chamados de suporte em um terminal simulado. Nada afeta o seu computador.
+
+![Viagem do pacote e chamado resolvido no terminal](docs/midia/laboratorio.gif)
+
+## Veja o que você sabe de verdade
+
+O domínio vem das suas respostas, e não do que foi marcado como lido.
+
+| Mapa do que você já sabe | Progresso de 16 semanas |
+|---|---|
+| ![Domínio por assunto](docs/midia/mapa.webp) | ![Progresso](docs/midia/progresso.webp) |
+| **Objetivos, com prazo e matérias** | **Tema escuro** |
+| ![Objetivo com prazo](docs/midia/objetivo.webp) | ![Tela Hoje no tema escuro](docs/midia/hoje-escuro.webp) |
+
+## E também
+
+- **Biblioteca:** abre seus PDFs e áudios lado a lado, lembra onde parou e pesquisa dentro dos PDFs.
+- **Edital:** cole o conteúdo programático, e ele separa matérias e assuntos.
+- **Simulados** com tempo e caderno de erros.
+- **Faculdade:** notas, faltas e quanto falta para passar.
+- **Provas por disciplina:** separe o que já sabe do que precisa rever.
+- **Vários perfis** no mesmo computador, com senha opcional.
+- **Cópia de segurança** todos os dias.
+
+## Como instalar
+
+**Linux** (precisa de [Node.js](https://nodejs.org) 20 ou mais novo e de Chrome, Chromium ou Edge):
+
+```bash
+git clone https://github.com/OdilonLuccas/app-de-estudos.git
+cd app-de-estudos
+./instalar.sh
+```
+
+**Windows:** baixe o instalador em [Releases](https://github.com/OdilonLuccas/app-de-estudos/releases/latest). Ele traz tudo o que precisa. Como não tem assinatura paga, o Windows pode mostrar um aviso antes de abrir.
+
+| Sistema | Situação |
+|---|---|
+| Linux | Testado e em uso (Debian 13) |
+| Windows | Instalador pronto, **ainda sem teste em um Windows de verdade** |
+| Android | Versão antiga no código, ainda não publicada |
+
+## Antes de confiar no conteúdo
+
+As aulas e questões são para estudo e **não foram revisadas por professores**. Leis mudam: confira a versão atual. Na área da saúde, siga sempre o protocolo do serviço. Achou um erro? [Conte aqui](https://github.com/OdilonLuccas/app-de-estudos/issues).
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Criado por [Odilon Luccas](https://odilonluccas.github.io). O leitor usa [pdf.js](https://mozilla.github.io/pdf.js/) (Apache 2.0), e a letra é a [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next) (OFL), criada para facilitar a leitura.

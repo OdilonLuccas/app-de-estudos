@@ -1,0 +1,31 @@
+# fac | Trabalhos e TCC | Faculdade e pós
+## Escolher tema e problema
+> O tema diz o assunto. O problema é a pergunta que o trabalho vai responder.
+* Um bom problema é uma <b>pergunta</b> que dá para responder com o tempo e os dados que você tem.
+C Qual é a diferença entre tema e problema? :: Tema é o assunto. Problema é a pergunta de pesquisa.
+Q Qual é um bom problema de pesquisa? | Como o treinamento reduz cliques em phishing numa empresa? | Segurança da informação | A internet é importante | Tudo sobre redes :: É uma pergunta delimitada. As outras são temas amplos ou opiniões.
+Q O objetivo geral costuma começar com: | verbo no infinitivo, como analisar | uma citação | um número | o nome do autor :: Exemplos: analisar, comparar, propor.
+## Tipos de pesquisa
+> O método explica como a resposta será encontrada.
+* <b>Bibliográfica</b>: usa livros e artigos. <b>Estudo de caso</b>: olha um caso a fundo. <b>Quantitativa</b>: números. <b>Qualitativa</b>: significados.
+C Pesquisa com entrevistas abertas costuma ser quali ou quantitativa? :: Qualitativa.
+Q Uma pesquisa feita só com livros e artigos já publicados é: | bibliográfica | experimental | de campo | estudo de caso :: Ela parte de material já publicado.
+Q Aplicar um questionário a 500 pessoas e calcular porcentagens é uma abordagem: | quantitativa | qualitativa | histórica | bibliográfica :: O resultado é tratado em números.
+## Citações (ABNT NBR 10520)
+> Toda ideia de outro autor precisa de crédito. A citação pode ser direta, com as palavras dele, ou indireta, com as suas.
+* Direta com <b>mais de 3 linhas</b>: recuo de <b>4 cm</b>, letra menor e sem aspas. <b>Até 3 linhas</b>: no texto, com aspas.
+C O que é citação indireta? :: Dizer a ideia do autor com suas palavras, dando o crédito.
+Q Uma citação direta de 5 linhas deve ficar: | em bloco separado, com recuo e sem aspas | no meio do texto, com aspas | na nota de rodapé | na capa :: A regra vale para mais de 3 linhas.
+Q Copiar um trecho sem indicar o autor é: | plágio | paráfrase | citação indireta | resumo :: Mesmo mudando algumas palavras, é preciso dar o crédito.
+## Referências (ABNT NBR 6023)
+> A lista de referências mostra todas as fontes citadas no trabalho.
+* Livro: <b>SOBRENOME, Nome. Título. Edição. Cidade: Editora, ano.</b> Fonte da internet leva também "Disponível em" e "Acesso em".
+C Em que ordem ficam as referências no sistema autor-data? :: Em ordem alfabética.
+Q Na referência de um site, é preciso informar: | o endereço e a data de acesso | só o título | a cor do site | o navegador usado :: Use "Disponível em:" e "Acesso em:".
+Q A lista de referências reúne: | as fontes citadas no trabalho | todos os livros que existem sobre o tema | só sites | só livros :: O que não foi citado não entra nas referências.
+## Apresentar o trabalho
+> A apresentação mostra o caminho: pergunta, método, resultado e conclusão.
+* Regra simples: <b>uma ideia por slide</b> e pouco texto. Ensaie com relógio.
+C Qual é a ordem de uma boa apresentação de TCC? :: Problema, objetivo, método, resultados e conclusão.
+Q O slide ideal tem: | poucas palavras e uma ideia | o texto inteiro do trabalho | dez gráficos | letras pequenas :: O slide apoia a fala, não a substitui.
+Q Se a banca faz uma pergunta que você não sabe, o melhor é: | reconhecer e dizer como investigaria | inventar um dado | mudar de assunto | ficar em silêncio :: Honestidade e método contam a favor.

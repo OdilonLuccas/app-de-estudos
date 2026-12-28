@@ -1,0 +1,287 @@
+## con-1
+@ Constituição Federal | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | 28/12/2026
+= Os fundamentos (art. 1º) :: São a base da República: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. São <b>cinco substantivos</b>.
+= Os objetivos (art. 3º) :: São as metas do país: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e reduzir as desigualdades; promover o bem de todos. São <b>quatro verbos</b>.
+= As relações com outros países (art. 4º) :: O Brasil segue princípios como independência nacional, defesa da paz, não intervenção, prevalência dos direitos humanos e concessão de asilo político.
+= Os Poderes (art. 2º) :: Legislativo, Executivo e Judiciário são <b>independentes e harmônicos</b>. Cada um tem sua função principal e controla os outros.
+E A prova diz: "Reduzir as desigualdades sociais e regionais é fundamento da República". Certo ou errado? :: Procure o verbo: "reduzir" | Verbo indica objetivo, do art. 3º | Fundamento seria um nome, como cidadania | Resposta: errado
+! A banca troca as listas de lugar. "Defesa da paz" não é fundamento nem objetivo: é princípio das relações internacionais.
+~ princípios fundamentais constituição
+Q Concessão de asilo político é, na Constituição: | princípio das relações internacionais | fundamento da República | objetivo fundamental | garantia só de brasileiros natos :: Está na lista do art. 4º.
+Q Os Poderes da União são: | independentes e harmônicos entre si | subordinados ao Executivo | independentes e sem controle | harmônicos e hierárquicos :: É o texto do art. 2º.
+Q Quantos são os fundamentos do art. 1º? | Cinco | Quatro | Três | Dez :: Quatro são os objetivos, no art. 3º.
+## con-2
+@ Constituição Federal | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | 28/12/2026
+= Quem é protegido :: O art. 5º fala em brasileiros e estrangeiros residentes, mas o STF estende a proteção também a quem está de passagem.
+= Igualdade :: Todos são iguais perante a lei. Igualdade real é tratar de forma diferente quem está em situação diferente, na medida da diferença.
+= Liberdades :: Pensamento, crença, profissão, reunião e associação são livres. Quase sempre há um limite junto, como a proibição do anonimato.
+= Limites a quem investiga :: Casa, correspondência e comunicações são invioláveis. A interceptação telefônica exige <b>ordem judicial</b> e só vale para investigação criminal ou processo penal.
+E A polícia tem ordem do juiz e chega à casa às 23h, sem flagrante. Pode entrar? :: Há flagrante, desastre ou socorro? Não | Então depende de ordem judicial | Ordem judicial só vale durante o dia | Resposta: precisa esperar o dia, salvo se o morador consentir
+! Delegado não autoriza entrada em casa nem interceptação. Só o juiz.
+~ direitos garantias fundamentais
+Q A interceptação de conversa telefônica depende de: | ordem judicial, para fins penais | ordem do delegado de polícia | autorização do Ministério Público | pedido da operadora de telefonia :: Art. 5º, XII: ordem judicial, para investigação criminal ou instrução processual penal.
+Q A criação de associações, na forma da lei: | independe de autorização | depende de autorização do Estado | exige aprovação do Congresso | é proibida a estrangeiros :: Art. 5º, XVIII, que também proíbe a interferência estatal no funcionamento.
+Q Uma associação só pode ser dissolvida à força por: | decisão judicial definitiva | decreto do prefeito | ato do delegado | decisão administrativa :: Para suspender basta decisão judicial. Para dissolver, exige-se o trânsito em julgado.
+## con-3
+@ Constituição Federal | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | 28/12/2026
+= Habeas corpus :: Protege o direito de <b>ir e vir</b>. É gratuito, qualquer pessoa pode pedir, e não precisa de advogado.
+= Mandado de segurança :: Protege <b>direito líquido e certo</b>, provado na hora com documento, quando não cabe habeas corpus nem habeas data. O prazo é de 120 dias.
+= Habeas data e mandado de injunção :: Habeas data: conhecer ou corrigir <b>dados sobre você</b>. Injunção: <b>falta uma norma</b> e isso impede um direito constitucional.
+= Ação popular :: Qualquer <b>cidadão</b> pode usar para anular ato que prejudique o patrimônio público, a moralidade, o meio ambiente ou o patrimônio histórico.
+E João passou em 1º lugar, dentro das vagas, e a validade do concurso acabou sem nomeação. Qual ação ele pode usar? :: É liberdade de ir e vir? Não | É dado pessoal ou falta de norma? Não | Há documento que prova tudo: edital e resultado | Resposta: mandado de segurança
+! Pessoa jurídica não pode propor ação popular. E habeas data serve para dados da própria pessoa, não de outras.
+~ habeas corpus mandado de segurança
+Q O prazo para pedir mandado de segurança é de: | 120 dias | 30 dias | 90 dias | 5 anos :: Conta da ciência do ato, segundo a Lei 12.016/2009.
+Q Uma empresa quer anular um contrato que lesa o município. Ação popular: | não pode ser proposta por ela | pode, se ela pagar as custas | pode, se tiver sede no município | pode, com aval do prefeito :: Só o cidadão, pessoa com direitos políticos, tem essa ação.
+Q São gratuitas, pela Constituição, as ações de: | habeas corpus e habeas data | mandado de segurança e injunção | ação popular e ação civil | mandado de segurança e habeas corpus :: Art. 5º, LXXVII.
+## con-4
+@ Constituição Federal | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | 28/12/2026
+= Os cinco princípios :: Legalidade, impessoalidade, moralidade, publicidade e eficiência. Valem para os três Poderes e para União, estados, DF e municípios, na administração direta e indireta.
+= Entrada no serviço público :: Cargo efetivo e emprego público exigem <b>concurso</b>. Cargo em comissão é de livre nomeação e serve só para direção, chefia e assessoramento.
+= Acumular cargos :: A regra é não poder. Exceções, com horários compatíveis: dois cargos de professor; um de professor com outro <b>de qualquer natureza</b>, regra nova da Emenda 138, de 2025; dois de profissionais de saúde com profissão regulamentada.
+= Responsabilidade :: O Estado responde pelo dano que seus agentes causam, <b>mesmo sem culpa</b>. Depois, pode cobrar do agente, se ele agiu com dolo ou culpa.
+E Uma ambulância pública bate em um carro parado. O dono precisa provar que o motorista errou? :: Há dano e um agente público em serviço | A responsabilidade do Estado é objetiva | Basta mostrar o fato, o dano e a ligação entre eles | Resposta: não precisa provar culpa
+! Função de confiança é só para servidor efetivo. Cargo em comissão pode ter gente de fora.
+~ administração pública princípios
+Q Desde 2025, um professor pode acumular, com horários compatíveis: | outro cargo de qualquer natureza | só outro cargo técnico | mais dois cargos quaisquer | nenhum outro cargo público :: Emenda 138/2025. Provas e apostilas antigas ainda dizem "técnico ou científico".
+Q Funções de confiança são exercidas: | só por servidores de cargo efetivo | por qualquer cidadão | só por comissionados | por estagiários e efetivos :: Art. 37, V.
+Q A ação do Estado para cobrar do agente que causou o dano chama-se ação: | de regresso | popular | de improbidade | rescisória :: Cabe quando houve dolo ou culpa do agente.
+## con-5
+@ Constituição Federal | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | 28/12/2026
+= Caminho até a estabilidade :: Concurso, nomeação, posse, exercício. Depois vêm <b>3 anos</b> de efetivo exercício e uma avaliação especial por comissão.
+= Como o estável perde o cargo :: Sentença judicial definitiva, processo administrativo com ampla defesa ou avaliação periódica de desempenho, na forma de lei complementar.
+= Cargo extinto :: O estável fica em <b>disponibilidade</b>, com remuneração proporcional ao tempo de serviço, até ser aproveitado em outro cargo.
+= Emprego público :: Quem trabalha pela CLT em empresa pública, como a EBSERH, faz concurso, mas não tem a estabilidade do art. 41.
+E Um servidor estável foi demitido e a Justiça anulou a demissão. O que acontece? :: A demissão foi inválida | Ele volta ao cargo que tinha | Isso se chama reintegração | Resposta: ele é reintegrado, e quem estava na vaga sai ou é realocado
+! Reintegração é volta de quem foi demitido de forma ilegal. Reversão é volta de aposentado. Não troque.
+~ servidores públicos estabilidade
+Q O retorno do servidor demitido ilegalmente chama-se: | reintegração | reversão | recondução | readaptação :: A decisão judicial anula a demissão e ele volta ao cargo.
+Q Extinto o cargo, o servidor estável fica: | em disponibilidade, com pagamento proporcional | demitido, com indenização | aposentado de forma automática | em licença sem pagamento :: Art. 41, § 3º.
+Q O empregado concursado de uma empresa pública: | segue a CLT e não tem a estabilidade do art. 41 | tem estabilidade após 3 anos | é regido pela Lei 8.112 | ocupa cargo em comissão :: A estabilidade do art. 41 é de cargo efetivo.
+## adm-1
+= O que é :: Declaração do Estado, sob regras de direito público, que cria, muda ou extingue direitos. Está abaixo da lei.
+= Atributos :: <b>P-A-T-I</b>: presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade. Nem todo ato tem todos: a multa não é cobrada à força sem a Justiça.
+= Vinculado ou discricionário :: No vinculado, a lei já decidiu tudo. No discricionário, sobra escolha de conveniência no <b>motivo</b> e no <b>objeto</b>.
+= Como acaba :: Anulação para ilegal. Revogação para inconveniente. Cassação quando o beneficiário descumpre as condições.
+E Um servidor pede licença que a lei garante a quem cumpre três requisitos. Ele cumpre. O chefe pode negar por falta de pessoal? :: A lei fixou todos os requisitos | Então o ato é vinculado | Não sobra escolha para o chefe | Resposta: não pode negar
+! A Administração anula e revoga. O Judiciário só anula, quando julga ato de outro Poder.
+~ atos administrativos atributos
+Q O atributo que faz o ato valer até prova em contrário é: | presunção de legitimidade | autoexecutoriedade | imperatividade | tipicidade :: Cabe a quem reclama provar o erro.
+Q No ato discricionário, há liberdade quanto a: | motivo e objeto | competência e forma | finalidade e forma | competência e finalidade :: Competência, finalidade e forma são sempre vinculadas, na visão clássica.
+Q O dono do bar perdeu a licença por descumprir as condições. Houve: | cassação | revogação | anulação | convalidação :: A culpa é do beneficiário. O ato nasceu válido.
+## adm-2
+= Hierárquico :: Dar ordens, fiscalizar, delegar e trazer para si tarefas de subordinados. Só existe dentro da mesma pessoa jurídica.
+= Disciplinar :: Punir servidor e também particular <b>com vínculo especial</b>, como a empresa contratada.
+= De polícia :: Limitar direitos do particular em geral, pelo interesse de todos. Exemplos: vigilância sanitária e trânsito.
+= Regulamentar :: O chefe do Executivo edita decretos para a lei ser cumprida. Decreto não cria obrigação nova.
+E A prefeitura multa uma empresa contratada que atrasou a obra. Que poder usou? :: Quem foi punido? Uma empresa particular | Ela tem contrato, um vínculo especial | Polícia é para particulares em geral | Resposta: poder disciplinar
+! Entre a União e uma autarquia não há hierarquia. Há vinculação, o chamado controle finalístico.
+~ poderes administrativos polícia disciplinar
+Q Multar motorista que avançou o sinal é poder: | de polícia | disciplinar | hierárquico | regulamentar :: O motorista não tem vínculo especial com o Estado.
+Q Aplicar multa prevista em contrato administrativo é poder: | disciplinar | de polícia | regulamentar | hierárquico :: A empresa tem vínculo especial, o contrato.
+Q O agente competente que remove um servidor por vingança comete: | desvio de finalidade | excesso de poder | usurpação de função | ato legítimo :: Ele pode remover, mas usou o ato para outro fim.
+## adm-3
+@ Lei 14.133/2021 | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133.htm | 28/12/2026
+= Para que serve :: Escolher a proposta mais vantajosa, com tratamento igual, competição justa e incentivo à inovação e ao desenvolvimento sustentável.
+= As fases :: Preparação, edital, propostas e lances, julgamento, habilitação, recursos e homologação. Na regra atual, <b>julga antes e habilita depois</b>.
+= Modalidades :: Pregão para bens e serviços comuns. Concorrência para bens e serviços especiais e obras. Concurso para trabalho técnico, científico ou artístico. Leilão para vender. Diálogo competitivo para soluções complexas.
+= Contratar sem licitar :: <b>Inexigível</b>: não há como competir. <b>Dispensável</b>: daria, mas a lei autoriza, como em emergência e em valores baixos.
+E O hospital precisa comprar 200 computadores comuns. Qual modalidade? :: O item tem especificação usual de mercado? Sim | Então é bem comum | Bem comum se compra por pregão | Resposta: pregão, com menor preço ou maior desconto
+! A escolha da modalidade depende do tipo de objeto, não do valor. O valor importa para a dispensa.
+~ licitação lei 14.133
+Q Na Lei 14.133, a regra é que a habilitação venha: | depois do julgamento | antes da publicação do edital | antes das propostas | depois da homologação :: Só se confere a documentação de quem venceu, salvo decisão motivada em contrário.
+Q Para vender veículos usados do órgão, usa-se: | leilão | pregão | concurso | diálogo competitivo :: O leilão serve para alienar bens, com maior lance.
+Q Contratar artista consagrado pela crítica ou pelo público é caso de: | inexigibilidade | dispensa por valor | pregão eletrônico | concorrência :: A competição é inviável.
+## adm-4
+@ Lei 8.429/1992 | https://www.planalto.gov.br/ccivil_03/leis/l8429.htm | 28/12/2026
+= Quem pode responder :: Agentes públicos, servidores ou não, e o particular que induza ou participe com dolo.
+= Os três tipos :: Art. 9º: enriquecimento ilícito. Art. 10: prejuízo ao erário. Art. 11: ofensa a princípios, em <b>lista fechada</b> desde 2021.
+= As punições :: Perda dos bens ganhos de forma ilícita, perda da função, suspensão dos direitos políticos, multa e proibição de contratar com o poder público.
+= Prazo :: A ação prescreve em <b>8 anos</b>, contados do fato ou do fim da infração permanente.
+E Um servidor esqueceu de publicar um aviso, por descuido. É improbidade? :: Houve intenção? Não, foi descuido | Improbidade exige dolo | Pode haver punição disciplinar | Resposta: não é improbidade
+! Improbidade não é crime. É ilícito civil, mas o mesmo fato pode gerar também processo penal.
+~ improbidade administrativa
+Q O prazo de prescrição da ação de improbidade é de: | 8 anos | 5 anos | 3 anos | 10 anos :: Art. 23, com a redação de 2021.
+Q A ofensa a princípios, no art. 11, hoje tem: | lista fechada de condutas | lista só de exemplos | punição por culpa leve | aplicação só a prefeitos :: A Lei 14.230/2021 tornou o rol taxativo.
+Q Um particular que participa com dolo do ato de improbidade: | também pode responder | nunca responde | responde só na esfera trabalhista | só devolve o salário :: Art. 3º da Lei 8.429.
+## sus-1
+@ Constituição Federal | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | 28/12/2026
+= Direito de todos (art. 196) :: A saúde é garantida por políticas sociais e econômicas que reduzam o risco de doença, com acesso <b>universal e igualitário</b>.
+= Relevância pública (art. 197) :: O poder público regula, fiscaliza e controla. A execução pode ser direta ou por terceiros.
+= Diretrizes (art. 198) :: <b>DAP</b>: descentralização, atendimento integral com prioridade para prevenção, participação da comunidade.
+= Iniciativa privada (art. 199) :: É livre. Pode participar do SUS de forma complementar, por contrato de direito público ou convênio.
+E "O atendimento integral prioriza os serviços assistenciais, sem prejuízo das ações preventivas." Certo ou errado? :: Lembre a diretriz do art. 198 | A prioridade é da prevenção | A frase trocou as duas palavras | Resposta: errado
+! É proibido destinar recurso público para auxílio ou subvenção a instituição privada <b>com</b> fins lucrativos.
+~ saúde constituição SUS
+Q No atendimento integral, a prioridade é das atividades: | preventivas | assistenciais | cirúrgicas | administrativas :: Sem prejuízo dos serviços assistenciais, art. 198, II.
+Q A assistência à saúde é, para a iniciativa privada: | livre | proibida | permitida só a filantrópicas | dependente de lei municipal :: Art. 199, caput.
+Q O acesso às ações e serviços de saúde deve ser: | universal e igualitário | restrito a contribuintes | proporcional à renda | limitado a urgências :: Art. 196.
+## sus-2
+@ Lei 8.080/1990 | https://www.planalto.gov.br/ccivil_03/leis/l8080.htm | 28/12/2026
+= O que é o SUS :: Conjunto de ações e serviços de saúde prestados por órgãos públicos federais, estaduais e municipais e por fundações mantidas pelo poder público.
+= Mais que hospital :: Entram também vigilância sanitária, epidemiológica, saúde do trabalhador e assistência farmacêutica.
+= Quem faz o quê :: União define normas gerais e coordena. Estado apoia e age de forma complementar. <b>Município executa</b> os serviços.
+= Direção única :: Em cada esfera há um só comando: Ministério da Saúde, secretaria estadual e secretaria municipal.
+E Inspecionar a cozinha de um restaurante e investigar um surto de dengue são o mesmo tipo de vigilância? :: Restaurante: risco em produto e serviço | Isso é vigilância sanitária | Dengue: acompanhar doença na população | Resposta: não, a segunda é epidemiológica
+! Igualdade: sem preconceito ou privilégio. Equidade: cuidar mais de quem precisa mais. A lei escreve igualdade.
+~ lei 8.080 princípios SUS
+Q Executar os serviços públicos de saúde compete principalmente à direção: | municipal | estadual | nacional | regional privada :: Art. 18 da Lei 8.080.
+Q Controlar riscos em alimentos e medicamentos é vigilância: | sanitária | epidemiológica | patrimonial | orçamentária :: Ela age sobre produtos, serviços e ambientes.
+Q A direção do SUS é: | única em cada esfera de governo | dividida entre três ministérios | exclusiva da União | exercida pelos conselhos :: Art. 9º da Lei 8.080.
+## sus-3
+@ Lei 8.142/1990 | https://www.planalto.gov.br/ccivil_03/leis/l8142.htm | 28/12/2026
+= Conferência de Saúde :: Reúne vários segmentos <b>a cada 4 anos</b> para avaliar a situação e propor diretrizes. É convocada pelo Executivo ou, em casos extraordinários, por ela mesma ou pelo Conselho.
+= Conselho de Saúde :: Permanente e deliberativo. Tem governo, prestadores, profissionais e usuários. Controla também o dinheiro.
+= Dinheiro :: Para receber repasse, o município precisa de Fundo, Conselho, plano de saúde, relatório de gestão, contrapartida e comissão para plano de carreira.
+= Paridade :: Usuários são metade do total. A outra metade se divide entre os demais.
+E Um conselho tem 20 membros. Quantos representam os usuários? :: Usuários são paritários com o resto somado | Metade de 20 | 20 dividido por 2 | Resposta: 10
+! Conferência propõe e conselho delibera. A banca troca os dois.
+~ lei 8.142 conselho saúde
+Q As decisões do Conselho são homologadas: | pelo chefe do Poder Executivo da esfera | pelo Poder Judiciário | pela Conferência de Saúde | pelo Tribunal de Contas :: Art. 1º, § 2º, da Lei 8.142.
+Q Um conselho de 32 membros deve ter quantos usuários? | 16 | 8 | 10 | 24 :: Metade do total.
+Q Para receber recursos do Fundo Nacional, o município deve ter: | Fundo e Conselho de Saúde | hospital próprio | plano privado conveniado | faculdade de medicina :: Entre outros itens do art. 4º.
+## sus-4
+@ Lei 12.550/2011 | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12550.htm | 28/12/2026
+= O que é :: Empresa pública de direito privado, vinculada ao Ministério da Educação, com capital integralmente da União.
+= Para que existe :: Prestar assistência médico-hospitalar gratuita pelo SUS e apoiar ensino, pesquisa e formação de profissionais nos hospitais universitários federais.
+= Contrato com as universidades :: A universidade continua autônoma. A gestão do hospital passa por contrato, com metas, indicadores e prazos.
+= As pessoas :: Contratação pela <b>CLT</b>, com concurso público de provas ou de provas e títulos.
+E "A EBSERH é uma autarquia ligada ao Ministério da Saúde." O que está errado? :: Natureza: é empresa pública, não autarquia | Vínculo: é com o Ministério da Educação | São dois erros | Resposta: empresa pública vinculada ao MEC
+! Ela atende só pelo SUS, mas o ministério supervisor é o da Educação.
+~ EBSERH hospitais universitários
+Q O capital social da EBSERH pertence: | integralmente à União | metade a estados | a acionistas privados | às universidades federais :: Art. 2º da Lei 12.550.
+Q O regime do pessoal permanente da EBSERH é: | CLT, com concurso | estatutário, com concurso | temporário, sem concurso | CLT, sem concurso :: Art. 10 da Lei 12.550.
+Q A relação entre a universidade e a EBSERH é formalizada por: | contrato | decreto municipal | medida provisória | edital de leilão :: O contrato traz obrigações, metas e prazos.
+## ti-1
+= Por que camadas :: Dividir facilita: cada camada conversa com a de cima e a de baixo. Trocar o cabo não muda o site.
+= O caminho do dado :: Ao enviar, cada camada põe um cabeçalho. Isso é <b>encapsulamento</b>. Na chegada, cada uma tira o seu.
+= Nomes do pacote :: Transporte: segmento. Rede: pacote. Enlace: quadro. Física: bits.
+= Do OSI ao TCP/IP :: No TCP/IP de 4 camadas, aplicação junta as três de cima do OSI. Acesso à rede junta enlace e física.
+E O computador tem cabo e IP certo, abre 8.8.8.8, mas não abre site pelo nome. Em que camada está o problema? :: O cabo funciona: física e enlace certas | Chega a um IP: rede certa | Falta trocar nome por IP: DNS | Resposta: aplicação, no serviço DNS
+! Switch comum é camada 2. Roteador é camada 3. Hub é camada 1. Existe switch de camada 3, e a prova avisa.
+~ modelo OSI camadas
+Q A unidade de dados da camada de rede é o: | pacote | quadro | segmento | bit :: Quadro é do enlace e segmento é do transporte.
+Q Criptografar e converter formatos, no OSI, é papel da camada de: | apresentação | sessão | transporte | enlace :: É a camada 6.
+Q Um hub trabalha em qual camada? | 1, física | 2, enlace | 3, rede | 4, transporte :: Ele só repete o sinal para todas as portas.
+Q Qual protocolo descobre o MAC a partir do IP na rede local? | ARP | DNS | ICMP | DHCP :: O ARP pergunta a todos quem tem aquele IP.
+## ti-2
+= O básico para navegar :: O computador precisa de IP, máscara, gateway e DNS. O <b>DHCP</b> entrega tudo isso sozinho.
+= Máscara :: Diz qual parte do IP é a rede. Em 192.168.1.10/24, a rede é 192.168.1 e sobram 8 bits para aparelhos.
+= Quantos cabem :: 2 elevado aos bits de aparelho, menos 2: o endereço da rede e o de broadcast não são usados.
+= E-mail :: <b>SMTP</b> envia. <b>IMAP</b> lê e mantém no servidor. <b>POP3</b> baixa para o computador.
+E Quantos computadores cabem em uma rede /26? :: Um IPv4 tem 32 bits | 32 menos 26 = 6 bits para aparelhos | 2 elevado a 6 = 64 | Resposta: 64 menos 2 = 62
+! NAT não é firewall. Ele troca endereços privados por um público. A proteção vem das regras do firewall.
+~ DNS DHCP protocolos portas
+Q Quantos aparelhos cabem em uma rede /24? | 254 | 256 | 255 | 128 :: 2 elevado a 8 é 256, menos 2.
+Q Para ler e-mails em vários aparelhos, deixando tudo no servidor, usa-se: | IMAP | POP3 | SMTP | FTP :: O POP3 costuma baixar para um aparelho.
+Q Qual registro do DNS indica o servidor de e-mail do domínio? | MX | A | CNAME | PTR :: O A aponta um nome para IPv4.
+Q A porta padrão do SSH é: | 22 | 23 | 25 | 21 :: 23 é do Telnet, que não protege os dados.
+## ti-3
+= Três letras :: <b>Confidencialidade</b>: só quem pode vê. <b>Integridade</b>: está correto e completo. <b>Disponibilidade</b>: funciona quando preciso.
+= Mais duas :: <b>Autenticidade</b>: é mesmo de quem diz ser. <b>Irretratabilidade</b>: o autor não consegue negar depois.
+= Risco :: Une três coisas: um ativo, uma vulnerabilidade e uma ameaça. O tamanho vem da chance e do impacto.
+= O que fazer com o risco :: Reduzir com controles, evitar a atividade, transferir, como em um seguro, ou aceitar de forma consciente.
+E Um notebook sem senha é furtado com dados de pacientes. Separe os conceitos. :: Ativo: os dados e o notebook | Vulnerabilidade: falta de senha e de criptografia | Ameaça: o furto | Resposta: a confidencialidade e a disponibilidade foram atingidas
+! ISO 27001 traz <b>requisitos</b> e pode certificar a empresa. ISO 27002 traz <b>orientações</b> de controles.
+~ confidencialidade integridade disponibilidade
+Q Contratar um seguro contra ataques é um jeito de: | transferir ou compartilhar o risco | eliminar a vulnerabilidade | evitar o risco | ignorar o impacto :: Parte do prejuízo passa para outra parte.
+Q Qual norma traz os requisitos para certificar um sistema de gestão? | ISO 27001 | ISO 27002 | ISO 27005 | ISO 31000 :: A 27002 orienta e a 27005 trata de riscos.
+Q Dar a cada pessoa só o acesso necessário ao trabalho é o princípio do: | menor privilégio | duplo fator | acesso remoto | não repúdio :: Reduz o estrago se a conta for invadida.
+Q Senha mais código do celular é autenticação: | multifator | simples | biométrica | anônima :: São dois fatores: o que sei e o que tenho.
+## ti-4
+= Simétrica :: A mesma chave fecha e abre. É rápida, boa para muitos dados. O problema é entregar a chave com segurança. Exemplo: AES.
+= Assimétrica :: Um par de chaves. O que uma fecha, só a outra abre. É mais lenta. Exemplos: RSA e curvas elípticas.
+= Hash :: Gera um resumo de tamanho fixo. Mudou uma vírgula, muda tudo. Não dá para voltar ao original.
+= Assinatura digital :: Faz o hash do documento e assina com a <b>chave privada do autor</b>. Garante autoria, integridade e irretratabilidade, mas <b>não sigilo</b>.
+E Ana quer mandar um arquivo assinado e secreto para Beto. Que chaves usar? :: Assinar: chave privada da Ana | Secreto: chave pública do Beto | Beto abre com a privada dele | Resposta: ele confere a assinatura com a pública da Ana
+! O HTTPS usa as duas: assimétrica para combinar a chave e simétrica para a conversa.
+~ criptografia assimétrica chave pública
+Q A assinatura digital, sozinha, NÃO garante: | sigilo do conteúdo | integridade | autoria | irretratabilidade :: Qualquer um pode ler o documento assinado.
+Q Quem confere uma assinatura digital usa: | a chave pública do autor | a chave privada do autor | a chave privada de quem lê | uma senha combinada :: A pública está no certificado do autor.
+Q A principal vantagem da criptografia simétrica é: | a velocidade | a troca fácil de chaves | ter duas chaves | dispensar segredo :: Por isso ela cifra grandes volumes.
+Q Quem emite e responde pelo certificado digital é a: | autoridade certificadora | autoridade de proteção de dados | empresa de hospedagem | operadora de internet :: No Brasil, a ICP-Brasil organiza essa cadeia.
+## ti-5
+= Programas maliciosos :: <b>Vírus</b> precisa de um arquivo. <b>Worm</b> se espalha sozinho. <b>Trojan</b> finge ser útil. <b>Ransomware</b> sequestra dados. <b>Spyware</b> espiona.
+= Golpes em pessoas :: Phishing por e-mail, smishing por SMS, vishing por voz. Todos usam pressa, medo ou prêmio.
+= Backup :: <b>Completo</b> copia tudo. <b>Incremental</b> só o que mudou desde o último backup. <b>Diferencial</b> o que mudou desde o último completo.
+= Regra 3-2-1 :: Três cópias, em dois tipos de mídia, uma fora do local. Contra ransomware, uma delas desconectada. E teste a restauração.
+E Completo no domingo e incremental de segunda a quinta. O disco quebra na sexta cedo. O que restaurar? :: Primeiro o completo de domingo | Depois cada incremental, na ordem | Segunda, terça, quarta e quinta | Resposta: 5 cópias. Com diferencial seriam só 2
+! IDS <b>detecta</b> e avisa. IPS detecta e <b>bloqueia</b>. RAID não é backup.
+~ malware ransomware backup
+Q Qual equipamento detecta e bloqueia o ataque em tempo real? | IPS | IDS | Hub | Proxy DNS :: O IDS só avisa.
+Q Um programa que parece um jogo, mas abre acesso ao invasor, é: | cavalo de troia | worm | adware | hoax :: Ele engana para ser instalado pela própria pessoa.
+Q Completo no domingo e diferencial todo dia. Falha na quinta cedo. Restaura-se: | domingo e quarta | domingo, segunda, terça e quarta | só quarta | só domingo :: O diferencial de quarta já tem tudo desde domingo.
+Q Um ataque com milhares de máquinas para derrubar um serviço é: | DDoS | phishing | força bruta | SQL injection :: Negação de serviço distribuída.
+## ti-6
+= Tudo a partir da raiz :: <b>/etc</b> configurações, <b>/home</b> usuários, <b>/var/log</b> registros, <b>/tmp</b> temporários, <b>/root</b> casa do administrador.
+= Comandos do dia a dia :: ls lista, cd entra, cp copia, mv move ou renomeia, rm apaga, cat mostra, grep procura.
+= Permissões :: Três grupos: dono, grupo e outros. Some r = 4, w = 2, x = 1. O chmod muda permissão e o <b>chown</b> muda o dono.
+= Juntar comandos :: A barra vertical passa a saída de um para o outro. O sinal > grava em arquivo e apaga o que havia. O >> acrescenta no fim.
+E Um script deve ser usado e alterado pelo dono, lido e executado pelo grupo e fechado para os outros. Qual número? :: Dono: 4 + 2 + 1 = 7 | Grupo: 4 + 1 = 5 | Outros: 0 | Resposta: chmod 750
+! O sinal > sozinho apaga o conteúdo antigo do arquivo. Para manter, use >>.
+~ linux comandos permissões
+Q O texto rw-r--r-- em números é: | 644 | 755 | 640 | 664 :: 4 + 2 = 6 para o dono, 4 e 4 para os demais.
+Q Para mudar o dono de um arquivo, usa-se: | chown | chmod | chgrp | passwd :: O chmod muda permissões e o chgrp muda o grupo.
+Q Os registros do sistema ficam, em geral, em: | /var/log | /etc/log | /home/log | /bin/log :: Lá estão os registros de sistema e serviços.
+Q Para acrescentar texto no fim de um arquivo sem apagar o que há, usa-se: | >> | > | < | & :: Um sinal só substitui o conteúdo.
+## ti-7
+= Tabelas e chaves :: <b>Chave primária</b> identifica a linha: não repete e não fica vazia. <b>Chave estrangeira</b> aponta para outra tabela.
+= A ordem da consulta :: Escrevemos SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY. O banco começa pelo FROM e o WHERE.
+= Junções :: INNER traz só os pares. LEFT traz todos da esquerda. Sem par, vem nulo.
+= Normalização :: <b>1FN</b>: um valor por campo. <b>2FN</b>: tudo depende da chave inteira. <b>3FN</b>: nada depende de campo que não é chave.
+E Mostrar os setores com mais de 5 funcionários. Como montar? :: SELECT setor, COUNT(*) FROM funcionario | Junte por setor: GROUP BY setor | O filtro é sobre o grupo, então HAVING | Resposta: HAVING COUNT(*) > 5
+! DELETE sem WHERE apaga todas as linhas. TRUNCATE esvazia a tabela. DROP apaga a tabela inteira.
+~ banco de dados SQL normalização
+Q A tabela tem chave composta e um campo depende só de parte dela. Fere a: | 2FN | 1FN | 3FN | integridade referencial :: A segunda forma exige depender da chave inteira.
+Q Para listar todos os clientes, até os sem pedido, com seus pedidos, use: | LEFT JOIN a partir de clientes | INNER JOIN | CROSS JOIN | UNION :: Quem não tem pedido aparece com nulo.
+Q A propriedade "ou faz tudo, ou não faz nada" é a: | atomicidade | consistência | durabilidade | isolamento :: É a letra A de ACID.
+Q Qual comando desfaz uma transação ainda não confirmada? | ROLLBACK | COMMIT | GRANT | DROP :: O COMMIT confirma.
+## ti-8
+= Cinco características (NIST) :: Autosserviço sob demanda, acesso amplo pela rede, recursos compartilhados, elasticidade rápida e serviço medido.
+= Modelos de serviço :: Pense em uma pizza. <b>IaaS</b>: ingredientes e forno alugado. <b>PaaS</b>: a massa pronta, você põe o recheio. <b>SaaS</b>: a pizza na mesa.
+= Modelos de implantação :: Pública, privada, comunitária e híbrida. Privada pode ficar dentro ou fora da empresa.
+= Quem cuida do quê :: O provedor cuida da segurança <b>da</b> nuvem. O cliente cuida da segurança <b>na</b> nuvem: dados, acessos e configurações.
+E A equipe quer publicar um sistema sem cuidar de servidor nem de sistema operacional. Qual modelo? :: Quer controlar o código? Sim | Quer cuidar do sistema operacional? Não | IaaS exigiria isso, e SaaS não aceita seu código | Resposta: PaaS
+! Escalar na vertical é aumentar a máquina. Na horizontal é pôr mais máquinas.
+~ computação em nuvem IaaS PaaS SaaS
+Q Colocar mais servidores iguais para dividir a carga é escalabilidade: | horizontal | vertical | diagonal | estática :: Na vertical, a mesma máquina fica mais forte.
+Q Em IaaS, quem atualiza o sistema operacional da máquina virtual é: | o cliente | o provedor | o fabricante do hardware | ninguém :: O provedor cuida do hardware e da virtualização.
+Q Nuvem usada por órgãos com interesses em comum é: | comunitária | pública | híbrida | privada individual :: Várias organizações compartilham as mesmas exigências.
+Q Pagar conforme o uso medido corresponde a: | serviço medido | elasticidade | acesso amplo | autosserviço :: Uma das cinco características do NIST.
+## ti-9
+= Valor é criado junto :: Na ITIL 4, provedor e cliente criam valor em conjunto. O centro é o Sistema de Valor de Serviço.
+= Quatro dimensões :: Organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos.
+= Práticas mais cobradas :: Incidente, problema, <b>habilitação de mudança</b>, central de serviço, requisição e nível de serviço.
+= Os sete princípios :: Foque no valor. Comece de onde está. Progrida aos poucos com feedback. Colabore. Pense no todo. Mantenha simples. Otimize e automatize.
+E A impressora do setor para toda semana. Reiniciar resolve na hora. Que práticas aparecem? :: Parou: é incidente | Reiniciar é solução de contorno | Descobrir por que repete é tratar o problema | Resposta: incidente toda semana e um problema aberto
+! Pedir um mouse novo não é incidente. É requisição de serviço.
+~ ITIL gerenciamento serviços incidente
+Q Um usuário pede acesso a uma pasta. Isso é: | requisição de serviço | incidente | problema | mudança emergencial :: Nada quebrou. É um pedido previsto.
+Q Uma solução temporária que reduz o impacto é: | solução de contorno | erro conhecido | causa raiz | linha de base :: Em inglês, workaround.
+Q Quantos são os princípios orientadores da ITIL 4? | 7 | 4 | 5 | 34 :: Quatro são as dimensões e 34 as práticas.
+Q Mudança de baixo risco, já aprovada antes, é: | padrão | normal | emergencial | proibida :: Não precisa de nova aprovação a cada vez.
+## ti-10
+= Três pilares :: Transparência, inspeção e adaptação. O Scrum aprende com o que já foi feito.
+= Cinco eventos :: Sprint, que contém os outros; Planning; Daily; Review; Retrospective.
+= Artefatos e compromissos :: Product Backlog com a Meta do Produto. Sprint Backlog com a Meta da Sprint. Incremento com a Definição de Pronto.
+= Tempos para Sprint de um mês :: Planning até 8 horas, Review até 4, Retrospective até 3. Daily sempre 15 minutos.
+E No meio da Sprint, o cliente pede uma função nova que ameaça a meta. O que fazer? :: A Meta da Sprint não deve ser posta em risco | O pedido vai para o Product Backlog | O Product Owner define a prioridade | Resposta: entra em uma próxima Sprint
+! O Scrum Master não é chefe do time e não distribui tarefas. Só o Product Owner pode cancelar a Sprint.
+~ Scrum ágil sprint
+Q Quem pode cancelar uma Sprint? | Product Owner | Scrum Master | Developers | Gerente de projeto :: Acontece quando a meta fica obsoleta.
+Q O compromisso ligado ao Incremento é a: | Definição de Pronto | Meta do Produto | Meta da Sprint | velocidade do time :: Ela diz quando algo está realmente terminado.
+Q No Kanban, limitar o trabalho em andamento serve para: | melhorar o fluxo | aumentar reuniões | trocar o time | fixar Sprints :: Menos coisas abertas, mais coisas prontas.
+Q A Planning de uma Sprint de um mês dura no máximo: | 8 horas | 4 horas | 3 horas | 15 minutos :: Quatro é a Review e três a Retrospective.
+## ti-11
+@ Lei 13.709/2018 | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm | 28/12/2026
+= A quem se aplica :: A quem trata dados de pessoas no Brasil, em papel ou digital, empresa ou governo. Não vale para uso particular sem fim econômico nem para fins só jornalísticos ou artísticos.
+= Bases legais :: Consentimento é só <b>uma</b> delas. Há também obrigação legal, políticas públicas, contrato, proteção da vida, tutela da saúde e legítimo interesse.
+= Direitos do titular :: Saber se há tratamento, acessar, corrigir, pedir portabilidade, apagar dados tratados com consentimento e retirar o consentimento.
+= Punições :: De advertência a multa de até <b>2% do faturamento</b>, com teto de <b>R$ 50 milhões por infração</b>. Quem aplica é a ANPD, hoje Agência Nacional de Proteção de Dados.
+E O hospital precisa atender um paciente desacordado. Pode tratar os dados dele sem consentimento? :: Ele não pode consentir agora | Existe outra base legal? Sim | Proteção da vida e tutela da saúde | Resposta: pode, só com o necessário
+! Dado anonimizado não é dado pessoal, a menos que dê para reverter com esforço razoável.
+~ LGPD dados pessoais
+Q O consentimento, na LGPD, é: | uma entre várias bases legais | a única base legal | exigido só do governo | válido para sempre :: Pode ser retirado a qualquer momento.
+Q O teto da multa por infração é de: | R$ 50 milhões | R$ 5 milhões | R$ 500 milhões | R$ 1 bilhão :: Até 2% do faturamento no Brasil, limitada a esse valor.
+Q Coletar só os dados necessários atende ao princípio da: | necessidade | transparência | qualidade | segurança :: Também chamado de minimização.
+Q O canal entre a empresa, os titulares e a ANPD é o: | encarregado | operador | controlador | titular :: Conhecido pela sigla DPO.

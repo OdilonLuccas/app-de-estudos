@@ -1,2 +1,2 @@
-{ "name": "app-estudos", "version": "0.11.0", "private": true, "type": "module",
+{ "name": "app-estudos", "version": "0.12.0", "private": true, "type": "module",
   "scripts": { "abrir": "./abrir.sh", "testar": "node --test testes/nucleo.test.mjs testes/servidor.test.mjs testes/redes.test.mjs", "tudo": "./testes/tudo.sh" } }

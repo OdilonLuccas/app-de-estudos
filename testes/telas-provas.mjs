@@ -5,7 +5,7 @@ await usar('Provas e cores', async ({ d, a, fs, js, cmd, espera, ate, clicar, te
   const g = d + '/mat/Curso X/01 - Módulo/01 - Fundamentos de Sistemas Operacionais/PDF'; fs.mkdirSync(g, { recursive: true }); await tem('Quem vai estudar?');
   await js('document.body.innerHTML="<h1>Processo</h1><p>Um processo é um programa em execução, com memória e estado próprios.</p>"'); const pdf = Buffer.from((await cmd('Page.printToPDF')).data, 'base64'); await cmd('Page.reload');
   for (const n of [1, 5, 12, 13, 15, 18, 27, 34]) fs.writeFileSync(`${g}/Aula ${String(n).padStart(2, '0')} - Tema ${n}.pdf`, pdf);
-  await clicar('Criar perfil'); await por('#n-nome', 'Prova'); await clicar('Continuar'); await clicar('Concurso'); for (let i = 0; i < 4; i++) await clicar('Continuar'); await clicar('Montar meu plano'); await clicar('Biblioteca'); await clicar('Escolher pasta'); await tem('Usar esta pasta');
+  await clicar('Criar perfil'); await por('#n-nome', 'Prova'); await clicar('Continuar'); await clicar('Concurso'); for (let i = 0; i < 4; i++) await clicar('Continuar'); await clicar('Decidir depois'); await clicar('Biblioteca'); await clicar('Escolher pasta'); await tem('Usar esta pasta');
   const ir = async (f, x) => { await js(`{const b=document.createElement('button');b.dataset.f=${JSON.stringify(f)};b.dataset.x=${JSON.stringify(x)};document.querySelector('#nav').append(b);b.click();b.remove()}`); await espera(150); };
   await ir('pasta', d + '/mat'); await tem('Curso X'); await clicar('Usar esta pasta'); await tem('8 aulas'); await clicar('Criar matéria'); await tem('0 de 8 feitas');
   await clicar('Matérias'); await clicar('Curso X'); await clicar('Provas'); await tem('Falta 1 disciplina'); await clicar('Treinar 8 questões');

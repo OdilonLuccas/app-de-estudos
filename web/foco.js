@@ -45,7 +45,10 @@ ${i ? `<section class="stackd"><h2>Adicionar matérias</h2><p>Comece a matéria 
   };
   // Primeiro acesso: planos prontos conforme o objetivo, e busca por área, matéria ou assunto.
   const igual = (n, k) => k.foc.length === n.foc.length && k.foc.every((x) => n.foc.includes(x)) && (k.tri || []).every((x) => n.tri.includes(x)) && n.tri.length === (k.tri || []).length;
-  const prontos = (n) => { const l = [...KITS.filter((k) => k.obj.some((o) => n.obj.includes(o))), ...KITS.filter((k) => !k.obj.some((o) => n.obj.includes(o)))].slice(0, 6); return `<div class="grade fc-areas">${l.map((k) => `<button class="cx fc-area" data-f="nkit" data-x="${k.id}" aria-pressed="${igual(n, k)}"><b>${esc(k.nome)}</b><small>${esc(k.d)}</small></button>`).join('')}</div>`; };
+  const ordem = (n) => [...KITS.filter((k) => k.obj.some((o) => n.obj.includes(o))), ...KITS.filter((k) => !k.obj.some((o) => n.obj.includes(o)))];
+  // Quem não escolheu nada recebe a oferta do primeiro plano pronto do seu objetivo.
+  const sugerido = (n) => (n.foc.length || n.tri.length || linhas(n).length ? null : ordem(n)[0]);
+  const prontos = (n) => { const l = ordem(n).slice(0, 6); return `<div class="grade fc-areas">${l.map((k) => `<button class="cx fc-area" data-f="nkit" data-x="${k.id}" aria-pressed="${igual(n, k)}"><b>${esc(k.nome)}</b><small>${esc(k.d)}</small></button>`).join('')}</div>`; };
   const linhas = (n) => n.outras.split('\n').map((x) => x.trim()).filter(Boolean);
   const escolhidos = (n) => { const l = [...n.foc.map((k) => ['f:' + k, def(k).nome]), ...n.tri.map((k) => ['t:' + k, TRI.find((t) => t.id === k).nome]), ...linhas(n).map((x) => ['o:' + x, x])]; return l.length ? `<section class="fc-escolha"><b>Você escolheu</b><div class="row">${l.map(([k, t]) => `<button class="chip" data-f="ntira" data-x="${esc(k)}" aria-label="Tirar ${esc(t)}">${esc(t)} ✕</button>`).join('')}</div></section>` : ''; };
   const resultado = (q) => { const ps = plano(q).split(/\s+/).filter(Boolean), bate = (t) => { const s = plano(t); return ps.every((p) => s.includes(p)); }; if (q.length < 2) return '';
@@ -55,6 +58,7 @@ ${i ? `<section class="stackd"><h2>Adicionar matérias</h2><p>Comece a matéria 
   const entrar = (p) => { X.novasNoticias(); X.P.config = Date.now(); X.salvar(); return p; };
   const volta6 = () => { draw(); };
   const A = {
+    ncomecar: () => { const k = sugerido(X.novo); if (k) { X.novo.foc = [...k.foc]; X.novo.tri = [...(k.tri || [])]; } return X.avancar(); },
     nkit: (i) => { const k = KITS.find((y) => y.id === i), n = X.novo, ja = igual(n, k); n.foc = ja ? [] : [...k.foc]; n.tri = ja ? [] : [...(k.tri || [])]; volta6(); },
     nfoco: (i) => { const n = X.novo; if (!n.foc.includes(i)) n.foc.push(i); volta6(); avisar('Adicionado. Pode procurar outro ou montar o plano.'); },
     noutra: () => { const n = X.novo, q = document.querySelector('#n-busca').value.trim(); if (q && !linhas(n).includes(q)) n.outras = [...linhas(n), q].join('\n'); volta6(); },
@@ -72,5 +76,5 @@ ${i ? `<section class="stackd"><h2>Adicionar matérias</h2><p>Comece a matéria 
   document.addEventListener('keydown', (ev) => { if (ev.target.id === 'n-busca' && ev.key === 'Enter') { ev.preventDefault(); document.querySelector('#n-res button')?.click(); } });
   document.addEventListener('input', (ev) => { if (ev.target.id === 'n-busca') { document.querySelector('#n-res').innerHTML = resultado(ev.target.value.trim()); return; } if (ev.target.id !== 'fc-q') return; const q = ev.target.value.trim(), ps = plano(q).split(/\s+/).filter(Boolean); document.querySelectorAll('.fc-area').forEach((b) => (b.hidden = !ps.every((p) => b.dataset.b.includes(p)))); const c = document.querySelector('#fc-criar'); c.hidden = q.length < 2; c.firstElementChild.textContent = `Criar "${q}" do meu jeito`; });
   document.addEventListener('change', (ev) => { const e = ev.target, k = e.dataset?.fe; if (!k || !X.P) return; if (k === 'lab') X.P.ajustes.lab = e.checked; else { const [a, b] = e.dataset.x.split(':'), t = mat(a)?.topicos.find((y) => y.id === b), v = e.value.trim(); if (!t || !v) { if (t) e.value = t.nome; return; } t.nome = v; } mudou(); });
-  return { T: { meufoco: T.meufoco, novofoco: T.novofoco, editarfoco: T.editarfoco }, A, prontos, escolhidos, menuLab: T.vermenu, termos: () => N.focos(X.P).filter((f) => f.ativo && f.id && (f.foco || X.P.planos.find((p) => p.id === f.id).tipo === 'livre')).map((f) => def(f.foco)?.noticias || f.nome).slice(0, 5) };
+  return { T: { meufoco: T.meufoco, novofoco: T.novofoco, editarfoco: T.editarfoco }, A, prontos, escolhidos, sugerido, menuLab: T.vermenu, termos: () => N.focos(X.P).filter((f) => f.ativo && f.id && (f.foco || X.P.planos.find((p) => p.id === f.id).tipo === 'livre')).map((f) => def(f.foco)?.noticias || f.nome).slice(0, 5) };
 }

@@ -11,7 +11,7 @@
 
 Foi feito para quem trabalha, faz plantão, chega cansado ou se perde em listas enormes. Se um dia não deu, o plano se refaz sozinho e nada vira dívida.
 
-- **Funciona sem internet.** Só as notícias e a busca de materiais usam a rede.
+- **Funciona sem internet.** Só as notícias, a busca de materiais e o aviso de versão nova usam a rede.
 - **Sem conta, sem anúncio e sem mensalidade.** Os dados ficam no seu computador.
 - **Serve para qualquer área.** Concurso, ENEM, faculdade, enfermagem, arte, programação, violão ou o que você escrever.
 

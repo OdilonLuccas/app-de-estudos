@@ -11,7 +11,7 @@ try {
   await cmd('Emulation.setDeviceMetricsOverride', { width: 1280, height: 820, deviceScaleFactor: 1, mobile: false }); await cmd('Page.navigate', { url: 'http://estudos.localhost:8095/' }); await tem('Quem vai estudar?');
   if (passo === 'primeiro') {
     await clicar('Criar perfil'); await ate(`!!document.querySelector('#n-nome')`); await js(`{const e=document.querySelector('#n-nome');e.value='Zoé';for(const t of ['input','change'])e.dispatchEvent(new Event(t,{bubbles:true}))}`);
-    await clicar('Continuar'); await clicar('Concurso'); await clicar('Continuar'); await clicar('Minha rotina muda'); for (let i = 0; i < 3; i++) await clicar('Continuar'); await clicar('Montar meu plano'); await tem('Plano de hoje'); await foto('hoje');
+    await clicar('Continuar'); await clicar('Concurso'); await clicar('Continuar'); await clicar('Minha rotina muda'); for (let i = 0; i < 3; i++) await clicar('Continuar'); await clicar('Começar com'); await tem('Plano de hoje'); await foto('hoje');
     await clicar('Começar aula guiada'); await clicar('Continuar'); await foto('aula'); await clicar('Parar e continuar depois');
     await clicar('Praticar'); await clicar('Questões'); await foto('praticar'); await clicar('Achar material'); await w(4000); await foto('achar'); await w(700);
   } else { await tem('Zoé'); await clicar('Entrar'); await tem('Plano de hoje'); await tem('Você parou no meio desta aula'); await foto('reaberto'); }

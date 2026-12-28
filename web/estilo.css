@@ -125,3 +125,4 @@ a.bt{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;borde
 #tocador{position:fixed;right:20px;bottom:20px;z-index:9;display:flex;gap:14px;align-items:center;max-width:min(720px,calc(100vw - 40px));padding:12px 16px;border-radius:16px;background:var(--bg);border:1px solid var(--line);box-shadow:0 8px 30px #0004}#tocador div{display:grid;min-width:0}#tocador b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:240px}.tocando #m{padding-bottom:110px}
 @media(max-width:900px){.ac-item{display:grid}#tocador{flex-wrap:wrap}}
 .fc-area[aria-pressed=true]{outline:3px solid var(--btn)}.fc-escolha{display:grid;gap:8px;padding:14px 16px;border-radius:14px;background:var(--soft)}#n-res .op small{color:var(--sub)}#n-res:empty{display:none}
+a.mini{color:inherit;display:inline-flex;align-items:center}

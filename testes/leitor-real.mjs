@@ -2,7 +2,7 @@
 import { usar } from './navegador.mjs'; import { indice } from '../biblioteca.mjs';
 const raiz = process.argv[2], img = process.argv[3], cs = await indice(raiz); process.argv[2] = img;
 await usar('Leitor com arquivos reais', async ({ js, clicar, por, tem, ate, a, foto }) => {
-  await tem('Quem vai estudar?'); await clicar('Criar perfil'); await por('#n-nome', 'Real'); for (let i = 0; i < 5; i++) await clicar('Continuar'); await clicar('Montar meu plano'); await clicar('Biblioteca'); await clicar('Escolher pasta'); await tem('Usar esta pasta');
+  await tem('Quem vai estudar?'); await clicar('Criar perfil'); await por('#n-nome', 'Real'); for (let i = 0; i < 5; i++) await clicar('Continuar'); await clicar('Decidir depois'); await clicar('Biblioteca'); await clicar('Escolher pasta'); await tem('Usar esta pasta');
   await js(`{const b=document.createElement('button');b.dataset.f='pasta';b.dataset.x=${JSON.stringify(raiz)};document.querySelector('#m').append(b);b.click()}`); await tem(cs[0].nome); await clicar('Usar esta pasta'); await tem(cs[0].aulas.length + ' aulas');
   let n = 0; for (const [c, k] of cs.entries()) for (const i of [3, Math.floor(k.aulas.length / 2), k.aulas.findIndex((x) => x.arqs.some((y) => /aac$/.test(y.p)))]) { const x = k.aulas[i]; if (!x) continue;
     await js(`{const b=document.createElement('button');b.dataset.f='aula';b.dataset.x='${c}:${i}';document.querySelector('#m').append(b);b.click()}`); await tem(x.nome);

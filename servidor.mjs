@@ -13,6 +13,13 @@ import { achar, video, FONTES as MATERIAL } from './achar.mjs';
 import { juntar } from './web/nucleo.js';
 const scrypt = promisify(sc), AQUI = path.dirname(fileURLToPath(import.meta.url));
 const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.webp': 'image/webp', '.mjs': 'text/javascript; charset=utf-8', '.bcmap': 'application/octet-stream', '.pfb': 'application/octet-stream', '.ttf': 'font/ttf' };
+const VERSAO = JSON.parse(fs.readFileSync(path.join(AQUI, 'package.json'), 'utf8')).version, SITE = 'OdilonLuccas/app-de-estudos';
+// Há versão mais nova publicada? Pergunta no máximo duas vezes por dia; sem internet, fica quieto.
+export const maisNova = (a, b) => { const [x, y] = [a, b].map((v) => (/^v?(\d+)\.(\d+)\.(\d+)$/.exec(v) || []).slice(1).map(Number)); if (x.length < 3 || y.length < 3) return false; const i = x.findIndex((n, k) => n !== y[k]); return i >= 0 && x[i] > y[i]; };
+let ultima = { em: 0, v: null }; async function novidade() {
+  if (Date.now() - ultima.em > 432e5) { ultima = { em: Date.now(), v: ultima.v }; try { const r = await fetch(`https://api.github.com/repos/${SITE}/releases/latest`, { signal: AbortSignal.timeout(6000), headers: { 'user-agent': 'app-de-estudos' } }); if (r.ok) ultima.v = String((await r.json()).tag_name); } catch {} }
+  return ultima.v && maisNova(ultima.v, VERSAO) ? { versao: ultima.v.replace(/^v/, ''), url: `https://github.com/${SITE}/releases/latest` } : null;
+}
 // Notícias: só estes endereços, nunca um escolhido pela página.
 const FONTES = { google: (q) => 'https://news.google.com/rss/search?hl=pt-BR&gl=BR&ceid=BR:pt-419&q=' + encodeURIComponent(q), g1: () => 'https://g1.globo.com/rss/g1/concursos-e-emprego/', educacao: () => 'https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml', cert: () => 'https://www.cert.br/rss/certbr-rss.xml' };
 const erro = (status, msg) => Object.assign(new Error(msg), { status });
@@ -59,6 +66,7 @@ export function criar({ porta = 8095, dados = process.platform === 'win32' ? pat
   }
   async function api(req, partes, busca) {
     const [rec, id, sub] = partes, m = req.method;
+    if (rec === 'versao' && m === 'GET') return { versao: VERSAO, sistema: `${{ win32: 'Windows', linux: 'Linux' }[process.platform] || process.platform} ${os.release()}`, nova: id === 'nova' ? await novidade() : null };
     if (rec === 'noticias' && m === 'GET') return noticias(id, sub);
     if (rec === 'achar' && m === 'GET') { if (id !== 'video' && !Object.hasOwn(MATERIAL, id)) throw erro(404, 'Fonte desconhecida'); try { return await (id === 'video' ? video(sub) : achar(id, sub)); } catch { throw erro(502, 'Sem conexão com esta fonte agora'); } }
     if (rec === 'perfis' && m === 'GET') return fs.readdirSync(pasta).filter((n) => /^[a-f0-9]{12}\.json$/.test(n)).flatMap((n) => { try { const x = ler(n.slice(0, -5)); return [{ id: x.id, nome: x.nome, temSenha: !!x.senha }]; } catch { return []; } }).sort((a, b) => a.nome.localeCompare(b.nome));

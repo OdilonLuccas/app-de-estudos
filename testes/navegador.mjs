@@ -2,7 +2,7 @@
 import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import a from 'node:assert/strict'; import { criar } from '../servidor.mjs';
 export async function usar(titulo, passos) {
 const d = fs.mkdtempSync(path.join(os.tmpdir(), 'estudos-telas-')), img = process.argv[2], s = await criar({ porta: 0, dados: d, portaCelular: 0 }), u = `http://localhost:${s.address().port}/`;
-const c = spawn('google-chrome', ['--headless', '--disable-gpu', '--no-first-run', '--remote-debugging-pipe', '--user-data-dir=' + d + '/cr'], { stdio: ['ignore', 'ignore', 'ignore', 'pipe', 'pipe'] });
+const c = spawn(process.env.NAVEGADOR || 'google-chrome', ['--headless', '--disable-gpu', '--no-first-run', '--remote-debugging-pipe', '--user-data-dir=' + d + '/cr'], { stdio: ['ignore', 'ignore', 'ignore', 'pipe', 'pipe'] });
 let n = 0, buf = '', falhas = []; const esp = new Map();
 c.stdio[4].on('data', (x) => { buf += x; let i; while ((i = buf.indexOf('\0')) >= 0) { const m = JSON.parse(buf.slice(0, i)); buf = buf.slice(i + 1); if (m.id) { const [ok, no] = esp.get(m.id); m.error ? no(new Error(m.error.message)) : ok(m.result); } else if (m.method === 'Runtime.exceptionThrown') falhas.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text); } });
 let sid; const cmd = (method, params = {}) => new Promise((ok, no) => { esp.set(++n, [ok, no]); c.stdio[3].write(JSON.stringify({ id: n, method, params, sessionId: sid }) + '\0'); });

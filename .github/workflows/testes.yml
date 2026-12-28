@@ -1,0 +1,44 @@
+name: Testes
+on:
+  push: { branches: [main, 'teste-*'] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  linux:
+    name: Linux e instalador
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: ./testes/tudo.sh
+      - run: sudo apt-get update -qq && sudo apt-get install -yqq nsis && ./windows/montar-pacote.sh
+      - uses: actions/upload-artifact@v4
+        with: { name: instalador, path: dist/*.exe }
+  telas-windows:
+    name: Telas no Windows
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: ./testes/tudo.sh
+        shell: bash
+        env: { NAVEGADOR: 'C:\Program Files\Google\Chrome\Application\chrome.exe' }
+  instalador-windows:
+    name: Instalar, usar e desinstalar no Windows
+    needs: linux
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: instalador, path: baixado }
+      - run: ./testes/windows.ps1 -Instalador (Get-ChildItem baixado/*.exe).FullName -Fotos fotos
+        shell: powershell
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: fotos-windows, path: fotos }

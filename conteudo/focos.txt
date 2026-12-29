@@ -106,3 +106,111 @@ C Git e GitHub são a mesma coisa? :: Não. Git é a ferramenta. GitHub é um si
 C Para que serve uma branch? :: Trabalhar em uma linha separada, sem mexer na principal.
 Q O commit foi feito, mas não aparece no GitHub. O que falta? | git push | git add | git init | git status :: O commit fica no seu computador até você enviar.
 Q Duas pessoas mudaram a mesma linha. Ao juntar, pode haver: | conflito, que alguém precisa resolver | perda do projeto inteiro | uma senha nova | nada, o Git sorteia :: O Git marca o trecho e pede uma decisão.
+# urg | Urgência e emergência | Enfermagem
+## Suporte básico de vida
+> Quando o coração para, apertar o peito com força e rapidez mantém sangue chegando ao cérebro até o socorro.
+* Adulto: <b>100 a 120</b> compressões por minuto, com <b>5 a 6 cm</b> de profundidade, deixando o peito voltar.
+C Qual a relação entre compressões e ventilações no adulto, sem via aérea avançada? :: 30 compressões para 2 ventilações.
+C O que fazer logo depois do choque do DEA? :: Voltar às compressões na hora, sem parar para checar o pulso.
+Q Qual o ritmo recomendado de compressões no adulto? | 100 a 120 por minuto | 60 a 80 por minuto | 80 a 90 por minuto | 140 a 160 por minuto :: Mais devagar leva pouco sangue. Rápido demais não deixa o coração encher.
+Q O adulto não responde e não respira normalmente. Você está só, com celular. O primeiro passo é: | pedir ajuda, com o DEA, e iniciar compressões | oferecer água | esperar 10 minutos para ver se melhora | colocar a pessoa sentada :: Chame o 192 no viva-voz, peça um DEA e comece a comprimir.
+## Classificação de risco
+> A fila da urgência segue a gravidade, e não a ordem de chegada.
+* No protocolo de Manchester: <b>vermelho</b> imediato, <b>laranja</b> até 10 min, <b>amarelo</b> até 60, <b>verde</b> até 120, <b>azul</b> até 240.
+C Classificar risco é dar diagnóstico? :: Não. É definir a prioridade a partir de queixas, sinais e medidas.
+C Em Manchester, qual cor tem espera de até 10 minutos? :: Laranja, muito urgente.
+Q Em Manchester, qual cor pede atendimento imediato? | Vermelho | Laranja | Amarelo | Verde :: Vermelho é emergência, com tempo zero de espera.
+Q Um paciente verde piora enquanto espera. O correto é: | reclassificar o paciente | manter a cor até ser chamado | mandar voltar outro dia | passar para azul :: A classificação é dinâmica: mudou o quadro, muda a prioridade.
+## Choque
+> Choque é falta de sangue ou oxigênio suficiente chegando aos tecidos, mesmo que a pressão ainda pareça normal.
+* Quatro tipos: <b>hipovolêmico</b> (falta volume), <b>cardiogênico</b> (falha a bomba), <b>distributivo</b> (vasos dilatados) e <b>obstrutivo</b> (algo bloqueia).
+C Qual tipo de choque a sepse causa? :: Distributivo, porque os vasos dilatam.
+C A queda da pressão é sinal precoce de choque? :: Nem sempre. No choque por perda de sangue, ela costuma ser tardia.
+Q Hemorragia grave leva a qual tipo de choque? | Hipovolêmico | Cardiogênico | Distributivo | Obstrutivo :: Falta volume de sangue circulando.
+Q Tamponamento cardíaco e embolia pulmonar maciça são causas de choque: | obstrutivo | hipovolêmico | anafilático | neurogênico :: Algo impede o sangue de encher ou sair do coração.
+## Trauma
+> No trauma, trate primeiro o que mata primeiro, sempre na mesma ordem.
+* Ordem <b>XABCDE</b>: X hemorragia grave, A via aérea e coluna cervical, B respiração, C circulação, D neurológico, E exposição e frio.
+C O que significa o X do XABCDE? :: Controlar a hemorragia externa grave, antes de tudo.
+C Qual a faixa da escala de coma de Glasgow? :: De 3 a 15. Quanto menor, mais grave.
+Q Vítima com sangramento em jato na coxa. A primeira ação é: | controlar a hemorragia | medir a temperatura | fazer a história completa | avaliar as pupilas :: Hemorragia externa grave é o X, o primeiro passo.
+Q Por que cobrir a vítima depois de expor o corpo? | Para evitar a hipotermia | Para esconder as lesões | Para baixar a pressão | Para impedir a respiração rápida :: O frio atrapalha a coagulação e piora o sangramento.
+## Infarto e AVC
+> Nos dois casos, cada minuto conta: tempo perdido é músculo ou cérebro perdido.
+* Dor no peito suspeita: <b>eletrocardiograma em até 10 minutos</b>. Suspeita de AVC: anote a <b>hora em que a pessoa foi vista bem</b> pela última vez.
+C Quais três sinais rápidos levantam suspeita de AVC? :: Boca torta, fraqueza em um braço e fala enrolada, de início súbito.
+C Por que medir a glicemia na suspeita de AVC? :: Porque a hipoglicemia pode imitar um AVC.
+Q Paciente com dor no peito suspeita de infarto. O eletrocardiograma deve ser feito em até: | 10 minutos | 2 horas | 6 horas | 24 horas :: O traçado decide cedo o tratamento para reabrir a artéria.
+Q Na suspeita de AVC, qual informação muda o tratamento? | A hora em que foi visto bem pela última vez | A marca do carro | O que comeu na semana passada | A altura exata :: O remédio que dissolve o coágulo tem janela curta, em geral de até 4 horas e meia.
+# rdp | Redes na prática | Tecnologia
+## Endereço IP e sub-redes
+> O IP diz em que rede o aparelho está. A máscara mostra qual parte é a rede e qual parte é o aparelho.
+* Quantos aparelhos cabem: <b>2 elevado aos bits livres, menos 2</b>. Em /24 sobram 8 bits: 256 - 2 = <b>254</b>.
+C Quais são as faixas de IP privado? :: 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16.
+C Por que se tiram 2 endereços na conta? :: Um é o da rede e o outro é o de broadcast.
+Q Quantos aparelhos cabem em uma rede /26? | 62 | 64 | 30 | 126 :: Sobram 6 bits: 64 endereços, menos 2.
+Q A máscara 255.255.255.0 equivale a: | /24 | /16 | /26 | /8 :: São três grupos de 8 bits ligados: 24.
+## Switches e VLAN
+> O switch liga os aparelhos da rede local. A VLAN divide um switch em redes separadas, sem comprar outro.
+* Porta de <b>acesso</b>: uma VLAN, para o computador. Porta <b>trunk</b>: várias VLANs, entre switches, com etiqueta <b>802.1Q</b>.
+C Como o switch sabe em qual porta entregar? :: Pela tabela de endereços MAC, que ele aprende com o tráfego.
+C Duas VLANs conversam direto entre si? :: Não. Precisam de um roteador ou de um switch de camada 3.
+Q Qual tipo de porta leva várias VLANs entre dois switches? | Trunk | Acesso | Console | USB :: O trunk marca cada quadro com o número da VLAN.
+Q Um computador na VLAN 10 não acessa o servidor na VLAN 20. O que falta conferir primeiro? | O roteamento entre as VLANs | A cor do cabo | O tamanho do monitor | O papel da impressora :: VLANs são redes diferentes, então precisam de roteamento.
+## Roteamento
+> O roteador lê o endereço de destino e escolhe o caminho para outra rede.
+* Se há mais de uma rota possível, ganha a <b>mais específica</b>: /24 vence /16, e a rota padrão <b>0.0.0.0/0</b> fica por último.
+C O que é o gateway padrão? :: O roteador para onde o aparelho manda o que vai para fora da rede dele.
+C O que faz o NAT de casa? :: Troca o IP privado pelo IP público, para vários aparelhos saírem por um endereço.
+Q O destino é 10.1.2.5. Qual rota o roteador usa? | 10.1.2.0/24 | 10.1.0.0/16 | 10.0.0.0/8 | 0.0.0.0/0 :: Todas servem, mas a mais específica ganha.
+Q Um computador acessa a rede local, mas nada fora dela. O suspeito principal é: | o gateway padrão | o teclado | o fundo de tela | o cabo do monitor :: Sem gateway correto, o aparelho não sabe para onde mandar o que é de fora.
+## Wi-Fi
+> O ar é dividido por todos: sinal fraco e canal lotado deixam a rede lenta, mesmo com internet boa.
+* Em <b>2,4 GHz</b>, use os canais <b>1, 6 ou 11</b>, que não se misturam. <b>5 GHz</b> é mais rápido, mas alcança menos.
+C Qual proteção usar no Wi-Fi hoje? :: WPA3, ou WPA2 com AES quando o aparelho não aceita WPA3.
+C Qual faixa atravessa melhor as paredes: 2,4 ou 5 GHz? :: 2,4 GHz, que alcança mais longe e é mais lenta.
+Q Quais canais de 2,4 GHz não se misturam? | 1, 6 e 11 | 1, 2 e 3 | 5, 6 e 7 | 9, 10 e 11 :: Cada canal ocupa espaço dos vizinhos. Só esses três ficam livres entre si.
+Q Qual opção de segurança deve ser evitada por ser fácil de quebrar? | WEP | WPA3 | WPA2 com AES | WPA2 corporativo :: O WEP foi abandonado há muitos anos por falhas graves.
+## Diagnóstico de falhas
+> Teste do perto para o longe. O primeiro passo que falha mostra onde está o problema.
+* Ordem: <b>cabo ou Wi-Fi → IP → gateway → IP de fora → nome</b>. Se o IP de fora responde e o nome não, o problema é o <b>DNS</b>.
+C O que indica um IP que começa com 169.254? :: O aparelho não recebeu endereço do DHCP.
+C Para que serve o tracert (ou traceroute)? :: Mostrar os roteadores do caminho e onde ele para.
+Q O ping em 8.8.8.8 funciona, mas nenhum site abre pelo nome. Suspeite de: | DNS | cabo de rede solto | placa de rede queimada | falta de energia no switch :: Se um IP de fora responde, a conexão existe. Falta traduzir os nomes.
+Q O computador recebeu o IP 169.254.10.3. O que falhou? | O DHCP | O DNS | O navegador | O antivírus :: O sistema cria esse endereço quando nenhum servidor DHCP responde.
+# mod | Arte moderna | Artes
+## Cubismo
+> O artista mostra vários lados do mesmo objeto de uma vez, em formas geométricas.
+* <b>Analítico</b>: objeto quebrado em pedaços, cores apagadas. <b>Sintético</b>: formas maiores, cores e <b>colagem</b>.
+C Quais artistas criaram o Cubismo? :: Pablo Picasso e Georges Braque, em Paris.
+C Qual pintura de 1907 abriu caminho para o Cubismo? :: As senhoritas de Avignon, de Picasso.
+Q A principal quebra do Cubismo com a tradição foi: | abandonar o ponto de vista único | voltar à perspectiva renascentista | pintar só ao ar livre | usar apenas dourado :: O quadro reúne vários ângulos ao mesmo tempo.
+Q Uma obra com jornal colado e formas grandes e coloridas lembra o Cubismo: | sintético | analítico | gótico | barroco :: A colagem marca a fase sintética, a partir de 1912.
+## Surrealismo
+> A arte procura o sonho e o inconsciente, com cenas impossíveis ou desenho sem controle da razão.
+* Começa com o <b>Manifesto de 1924</b>, de André Breton, e bebe das ideias de <b>Freud</b> sobre o inconsciente.
+C O que é automatismo? :: Criar sem planejar, deixando a mão seguir livre.
+C Quem pintou os relógios moles de A persistência da memória? :: Salvador Dalí, em 1931.
+Q As ideias de qual pensador mais influenciaram o Surrealismo? | Freud | Newton | Darwin | Galileu :: O interesse pelo sonho e pelo inconsciente vem da psicanálise.
+Q Quem pintou um cachimbo com a frase "Isto não é um cachimbo"? | René Magritte | Claude Monet | Tarsila do Amaral | Piet Mondrian :: A obra lembra que a imagem de uma coisa não é a coisa.
+## Arte abstrata
+> A obra não precisa mostrar algo do mundo: cor, linha e forma já dizem alguma coisa.
+* Dois caminhos: <b>lírico</b>, solto e emotivo, como <b>Kandinsky</b>; e <b>geométrico</b>, com ordem e medida, como <b>Mondrian</b>.
+C Quais cores Mondrian usa nas obras mais conhecidas? :: Vermelho, azul e amarelo, com preto, branco e cinza.
+C Quem pintou o Quadrado preto? :: Kazimir Malevich, criador do Suprematismo.
+Q Linhas retas pretas e blocos de vermelho, azul e amarelo lembram: | Mondrian | Kandinsky | Dalí | Renoir :: É a linguagem do Neoplasticismo.
+Q Kandinsky comparava a pintura com qual arte? | A música | A culinária | A arquitetura militar | O teatro de sombras :: Para ele, a cor age sobre a pessoa como o som.
+## Pop art
+> A arte traz para o museu as imagens do consumo: propaganda, quadrinhos, embalagens e celebridades.
+* Nasce na <b>Inglaterra</b>, nos anos 1950, e fica famosa nos <b>Estados Unidos</b>, nos anos 1960.
+C Qual técnica Andy Warhol usou para repetir imagens? :: A serigrafia, que imprime a mesma imagem muitas vezes.
+C Qual artista ampliou quadrinhos com pontinhos de impressão? :: Roy Lichtenstein.
+Q As latas de sopa Campbell são obra de: | Andy Warhol | Roy Lichtenstein | Marcel Duchamp | Georges Braque :: Warhol usou um produto de mercado como tema de arte, em 1962.
+Q A repetição da mesma imagem, em Warhol, faz pensar em: | produção em massa e consumo | vida no campo | religião medieval | paisagem de inverno :: A obra imita a fábrica e a propaganda.
+## Performance e instalação
+> Na performance, a ação do artista é a obra. Na instalação, a obra é o espaço por onde você passa.
+* Antes delas, <b>Duchamp</b> já perguntava o que é arte com o <b>ready-made</b>: um objeto comum apresentado como obra, como A fonte, de 1917.
+C O que são os Parangolés, de Hélio Oiticica? :: Capas e bandeiras para vestir e dançar. A obra acontece com o corpo.
+C O que sobra de uma performance depois que ela acaba? :: Registros, como fotos, vídeos e relatos.
+Q Uma sala inteira com luz e som, onde o visitante caminha, é: | uma instalação | uma gravura | um afresco | uma miniatura :: O espaço faz parte da obra, e o visitante entra nela.
+Q Nos Bichos, de Lygia Clark, o público: | mexe nas peças e muda a forma | só observa de longe | compra a tinta | pinta a parede :: São peças com dobradiças, feitas para manipular.

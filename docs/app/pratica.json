@@ -881,6 +881,186 @@
    "topico": "prg-5",
    "p": "Para que serve uma branch?",
    "r": "Trabalhar em uma linha separada, sem mexer na principal."
+  },
+  {
+   "id": "urg-1-c1",
+   "topico": "urg-1",
+   "p": "Qual a relação entre compressões e ventilações no adulto, sem via aérea avançada?",
+   "r": "30 compressões para 2 ventilações."
+  },
+  {
+   "id": "urg-1-c2",
+   "topico": "urg-1",
+   "p": "O que fazer logo depois do choque do DEA?",
+   "r": "Voltar às compressões na hora, sem parar para checar o pulso."
+  },
+  {
+   "id": "urg-2-c1",
+   "topico": "urg-2",
+   "p": "Classificar risco é dar diagnóstico?",
+   "r": "Não. É definir a prioridade a partir de queixas, sinais e medidas."
+  },
+  {
+   "id": "urg-2-c2",
+   "topico": "urg-2",
+   "p": "Em Manchester, qual cor tem espera de até 10 minutos?",
+   "r": "Laranja, muito urgente."
+  },
+  {
+   "id": "urg-3-c1",
+   "topico": "urg-3",
+   "p": "Qual tipo de choque a sepse causa?",
+   "r": "Distributivo, porque os vasos dilatam."
+  },
+  {
+   "id": "urg-3-c2",
+   "topico": "urg-3",
+   "p": "A queda da pressão é sinal precoce de choque?",
+   "r": "Nem sempre. No choque por perda de sangue, ela costuma ser tardia."
+  },
+  {
+   "id": "urg-4-c1",
+   "topico": "urg-4",
+   "p": "O que significa o X do XABCDE?",
+   "r": "Controlar a hemorragia externa grave, antes de tudo."
+  },
+  {
+   "id": "urg-4-c2",
+   "topico": "urg-4",
+   "p": "Qual a faixa da escala de coma de Glasgow?",
+   "r": "De 3 a 15. Quanto menor, mais grave."
+  },
+  {
+   "id": "urg-5-c1",
+   "topico": "urg-5",
+   "p": "Quais três sinais rápidos levantam suspeita de AVC?",
+   "r": "Boca torta, fraqueza em um braço e fala enrolada, de início súbito."
+  },
+  {
+   "id": "urg-5-c2",
+   "topico": "urg-5",
+   "p": "Por que medir a glicemia na suspeita de AVC?",
+   "r": "Porque a hipoglicemia pode imitar um AVC."
+  },
+  {
+   "id": "rdp-1-c1",
+   "topico": "rdp-1",
+   "p": "Quais são as faixas de IP privado?",
+   "r": "10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16."
+  },
+  {
+   "id": "rdp-1-c2",
+   "topico": "rdp-1",
+   "p": "Por que se tiram 2 endereços na conta?",
+   "r": "Um é o da rede e o outro é o de broadcast."
+  },
+  {
+   "id": "rdp-2-c1",
+   "topico": "rdp-2",
+   "p": "Como o switch sabe em qual porta entregar?",
+   "r": "Pela tabela de endereços MAC, que ele aprende com o tráfego."
+  },
+  {
+   "id": "rdp-2-c2",
+   "topico": "rdp-2",
+   "p": "Duas VLANs conversam direto entre si?",
+   "r": "Não. Precisam de um roteador ou de um switch de camada 3."
+  },
+  {
+   "id": "rdp-3-c1",
+   "topico": "rdp-3",
+   "p": "O que é o gateway padrão?",
+   "r": "O roteador para onde o aparelho manda o que vai para fora da rede dele."
+  },
+  {
+   "id": "rdp-3-c2",
+   "topico": "rdp-3",
+   "p": "O que faz o NAT de casa?",
+   "r": "Troca o IP privado pelo IP público, para vários aparelhos saírem por um endereço."
+  },
+  {
+   "id": "rdp-4-c1",
+   "topico": "rdp-4",
+   "p": "Qual proteção usar no Wi-Fi hoje?",
+   "r": "WPA3, ou WPA2 com AES quando o aparelho não aceita WPA3."
+  },
+  {
+   "id": "rdp-4-c2",
+   "topico": "rdp-4",
+   "p": "Qual faixa atravessa melhor as paredes: 2,4 ou 5 GHz?",
+   "r": "2,4 GHz, que alcança mais longe e é mais lenta."
+  },
+  {
+   "id": "rdp-5-c1",
+   "topico": "rdp-5",
+   "p": "O que indica um IP que começa com 169.254?",
+   "r": "O aparelho não recebeu endereço do DHCP."
+  },
+  {
+   "id": "rdp-5-c2",
+   "topico": "rdp-5",
+   "p": "Para que serve o tracert (ou traceroute)?",
+   "r": "Mostrar os roteadores do caminho e onde ele para."
+  },
+  {
+   "id": "mod-1-c1",
+   "topico": "mod-1",
+   "p": "Quais artistas criaram o Cubismo?",
+   "r": "Pablo Picasso e Georges Braque, em Paris."
+  },
+  {
+   "id": "mod-1-c2",
+   "topico": "mod-1",
+   "p": "Qual pintura de 1907 abriu caminho para o Cubismo?",
+   "r": "As senhoritas de Avignon, de Picasso."
+  },
+  {
+   "id": "mod-2-c1",
+   "topico": "mod-2",
+   "p": "O que é automatismo?",
+   "r": "Criar sem planejar, deixando a mão seguir livre."
+  },
+  {
+   "id": "mod-2-c2",
+   "topico": "mod-2",
+   "p": "Quem pintou os relógios moles de A persistência da memória?",
+   "r": "Salvador Dalí, em 1931."
+  },
+  {
+   "id": "mod-3-c1",
+   "topico": "mod-3",
+   "p": "Quais cores Mondrian usa nas obras mais conhecidas?",
+   "r": "Vermelho, azul e amarelo, com preto, branco e cinza."
+  },
+  {
+   "id": "mod-3-c2",
+   "topico": "mod-3",
+   "p": "Quem pintou o Quadrado preto?",
+   "r": "Kazimir Malevich, criador do Suprematismo."
+  },
+  {
+   "id": "mod-4-c1",
+   "topico": "mod-4",
+   "p": "Qual técnica Andy Warhol usou para repetir imagens?",
+   "r": "A serigrafia, que imprime a mesma imagem muitas vezes."
+  },
+  {
+   "id": "mod-4-c2",
+   "topico": "mod-4",
+   "p": "Qual artista ampliou quadrinhos com pontinhos de impressão?",
+   "r": "Roy Lichtenstein."
+  },
+  {
+   "id": "mod-5-c1",
+   "topico": "mod-5",
+   "p": "O que são os Parangolés, de Hélio Oiticica?",
+   "r": "Capas e bandeiras para vestir e dançar. A obra acontece com o corpo."
+  },
+  {
+   "id": "mod-5-c2",
+   "topico": "mod-5",
+   "p": "O que sobra de uma performance depois que ela acaba?",
+   "r": "Registros, como fotos, vídeos e relatos."
   }
  ],
  "questoes": [
@@ -4385,6 +4565,366 @@
    "e": "O Git marca o trecho e pede uma decisão."
   },
   {
+   "id": "urg-1-q1",
+   "topico": "urg-1",
+   "p": "Qual o ritmo recomendado de compressões no adulto?",
+   "o": [
+    "100 a 120 por minuto",
+    "60 a 80 por minuto",
+    "80 a 90 por minuto",
+    "140 a 160 por minuto"
+   ],
+   "e": "Mais devagar leva pouco sangue. Rápido demais não deixa o coração encher."
+  },
+  {
+   "id": "urg-1-q2",
+   "topico": "urg-1",
+   "p": "O adulto não responde e não respira normalmente. Você está só, com celular. O primeiro passo é:",
+   "o": [
+    "pedir ajuda, com o DEA, e iniciar compressões",
+    "oferecer água",
+    "esperar 10 minutos para ver se melhora",
+    "colocar a pessoa sentada"
+   ],
+   "e": "Chame o 192 no viva-voz, peça um DEA e comece a comprimir."
+  },
+  {
+   "id": "urg-2-q1",
+   "topico": "urg-2",
+   "p": "Em Manchester, qual cor pede atendimento imediato?",
+   "o": [
+    "Vermelho",
+    "Laranja",
+    "Amarelo",
+    "Verde"
+   ],
+   "e": "Vermelho é emergência, com tempo zero de espera."
+  },
+  {
+   "id": "urg-2-q2",
+   "topico": "urg-2",
+   "p": "Um paciente verde piora enquanto espera. O correto é:",
+   "o": [
+    "reclassificar o paciente",
+    "manter a cor até ser chamado",
+    "mandar voltar outro dia",
+    "passar para azul"
+   ],
+   "e": "A classificação é dinâmica: mudou o quadro, muda a prioridade."
+  },
+  {
+   "id": "urg-3-q1",
+   "topico": "urg-3",
+   "p": "Hemorragia grave leva a qual tipo de choque?",
+   "o": [
+    "Hipovolêmico",
+    "Cardiogênico",
+    "Distributivo",
+    "Obstrutivo"
+   ],
+   "e": "Falta volume de sangue circulando."
+  },
+  {
+   "id": "urg-3-q2",
+   "topico": "urg-3",
+   "p": "Tamponamento cardíaco e embolia pulmonar maciça são causas de choque:",
+   "o": [
+    "obstrutivo",
+    "hipovolêmico",
+    "anafilático",
+    "neurogênico"
+   ],
+   "e": "Algo impede o sangue de encher ou sair do coração."
+  },
+  {
+   "id": "urg-4-q1",
+   "topico": "urg-4",
+   "p": "Vítima com sangramento em jato na coxa. A primeira ação é:",
+   "o": [
+    "controlar a hemorragia",
+    "medir a temperatura",
+    "fazer a história completa",
+    "avaliar as pupilas"
+   ],
+   "e": "Hemorragia externa grave é o X, o primeiro passo."
+  },
+  {
+   "id": "urg-4-q2",
+   "topico": "urg-4",
+   "p": "Por que cobrir a vítima depois de expor o corpo?",
+   "o": [
+    "Para evitar a hipotermia",
+    "Para esconder as lesões",
+    "Para baixar a pressão",
+    "Para impedir a respiração rápida"
+   ],
+   "e": "O frio atrapalha a coagulação e piora o sangramento."
+  },
+  {
+   "id": "urg-5-q1",
+   "topico": "urg-5",
+   "p": "Paciente com dor no peito suspeita de infarto. O eletrocardiograma deve ser feito em até:",
+   "o": [
+    "10 minutos",
+    "2 horas",
+    "6 horas",
+    "24 horas"
+   ],
+   "e": "O traçado decide cedo o tratamento para reabrir a artéria."
+  },
+  {
+   "id": "urg-5-q2",
+   "topico": "urg-5",
+   "p": "Na suspeita de AVC, qual informação muda o tratamento?",
+   "o": [
+    "A hora em que foi visto bem pela última vez",
+    "A marca do carro",
+    "O que comeu na semana passada",
+    "A altura exata"
+   ],
+   "e": "O remédio que dissolve o coágulo tem janela curta, em geral de até 4 horas e meia."
+  },
+  {
+   "id": "rdp-1-q1",
+   "topico": "rdp-1",
+   "p": "Quantos aparelhos cabem em uma rede /26?",
+   "o": [
+    "62",
+    "64",
+    "30",
+    "126"
+   ],
+   "e": "Sobram 6 bits: 64 endereços, menos 2."
+  },
+  {
+   "id": "rdp-1-q2",
+   "topico": "rdp-1",
+   "p": "A máscara 255.255.255.0 equivale a:",
+   "o": [
+    "/24",
+    "/16",
+    "/26",
+    "/8"
+   ],
+   "e": "São três grupos de 8 bits ligados: 24."
+  },
+  {
+   "id": "rdp-2-q1",
+   "topico": "rdp-2",
+   "p": "Qual tipo de porta leva várias VLANs entre dois switches?",
+   "o": [
+    "Trunk",
+    "Acesso",
+    "Console",
+    "USB"
+   ],
+   "e": "O trunk marca cada quadro com o número da VLAN."
+  },
+  {
+   "id": "rdp-2-q2",
+   "topico": "rdp-2",
+   "p": "Um computador na VLAN 10 não acessa o servidor na VLAN 20. O que falta conferir primeiro?",
+   "o": [
+    "O roteamento entre as VLANs",
+    "A cor do cabo",
+    "O tamanho do monitor",
+    "O papel da impressora"
+   ],
+   "e": "VLANs são redes diferentes, então precisam de roteamento."
+  },
+  {
+   "id": "rdp-3-q1",
+   "topico": "rdp-3",
+   "p": "O destino é 10.1.2.5. Qual rota o roteador usa?",
+   "o": [
+    "10.1.2.0/24",
+    "10.1.0.0/16",
+    "10.0.0.0/8",
+    "0.0.0.0/0"
+   ],
+   "e": "Todas servem, mas a mais específica ganha."
+  },
+  {
+   "id": "rdp-3-q2",
+   "topico": "rdp-3",
+   "p": "Um computador acessa a rede local, mas nada fora dela. O suspeito principal é:",
+   "o": [
+    "o gateway padrão",
+    "o teclado",
+    "o fundo de tela",
+    "o cabo do monitor"
+   ],
+   "e": "Sem gateway correto, o aparelho não sabe para onde mandar o que é de fora."
+  },
+  {
+   "id": "rdp-4-q1",
+   "topico": "rdp-4",
+   "p": "Quais canais de 2,4 GHz não se misturam?",
+   "o": [
+    "1, 6 e 11",
+    "1, 2 e 3",
+    "5, 6 e 7",
+    "9, 10 e 11"
+   ],
+   "e": "Cada canal ocupa espaço dos vizinhos. Só esses três ficam livres entre si."
+  },
+  {
+   "id": "rdp-4-q2",
+   "topico": "rdp-4",
+   "p": "Qual opção de segurança deve ser evitada por ser fácil de quebrar?",
+   "o": [
+    "WEP",
+    "WPA3",
+    "WPA2 com AES",
+    "WPA2 corporativo"
+   ],
+   "e": "O WEP foi abandonado há muitos anos por falhas graves."
+  },
+  {
+   "id": "rdp-5-q1",
+   "topico": "rdp-5",
+   "p": "O ping em 8.8.8.8 funciona, mas nenhum site abre pelo nome. Suspeite de:",
+   "o": [
+    "DNS",
+    "cabo de rede solto",
+    "placa de rede queimada",
+    "falta de energia no switch"
+   ],
+   "e": "Se um IP de fora responde, a conexão existe. Falta traduzir os nomes."
+  },
+  {
+   "id": "rdp-5-q2",
+   "topico": "rdp-5",
+   "p": "O computador recebeu o IP 169.254.10.3. O que falhou?",
+   "o": [
+    "O DHCP",
+    "O DNS",
+    "O navegador",
+    "O antivírus"
+   ],
+   "e": "O sistema cria esse endereço quando nenhum servidor DHCP responde."
+  },
+  {
+   "id": "mod-1-q1",
+   "topico": "mod-1",
+   "p": "A principal quebra do Cubismo com a tradição foi:",
+   "o": [
+    "abandonar o ponto de vista único",
+    "voltar à perspectiva renascentista",
+    "pintar só ao ar livre",
+    "usar apenas dourado"
+   ],
+   "e": "O quadro reúne vários ângulos ao mesmo tempo."
+  },
+  {
+   "id": "mod-1-q2",
+   "topico": "mod-1",
+   "p": "Uma obra com jornal colado e formas grandes e coloridas lembra o Cubismo:",
+   "o": [
+    "sintético",
+    "analítico",
+    "gótico",
+    "barroco"
+   ],
+   "e": "A colagem marca a fase sintética, a partir de 1912."
+  },
+  {
+   "id": "mod-2-q1",
+   "topico": "mod-2",
+   "p": "As ideias de qual pensador mais influenciaram o Surrealismo?",
+   "o": [
+    "Freud",
+    "Newton",
+    "Darwin",
+    "Galileu"
+   ],
+   "e": "O interesse pelo sonho e pelo inconsciente vem da psicanálise."
+  },
+  {
+   "id": "mod-2-q2",
+   "topico": "mod-2",
+   "p": "Quem pintou um cachimbo com a frase \"Isto não é um cachimbo\"?",
+   "o": [
+    "René Magritte",
+    "Claude Monet",
+    "Tarsila do Amaral",
+    "Piet Mondrian"
+   ],
+   "e": "A obra lembra que a imagem de uma coisa não é a coisa."
+  },
+  {
+   "id": "mod-3-q1",
+   "topico": "mod-3",
+   "p": "Linhas retas pretas e blocos de vermelho, azul e amarelo lembram:",
+   "o": [
+    "Mondrian",
+    "Kandinsky",
+    "Dalí",
+    "Renoir"
+   ],
+   "e": "É a linguagem do Neoplasticismo."
+  },
+  {
+   "id": "mod-3-q2",
+   "topico": "mod-3",
+   "p": "Kandinsky comparava a pintura com qual arte?",
+   "o": [
+    "A música",
+    "A culinária",
+    "A arquitetura militar",
+    "O teatro de sombras"
+   ],
+   "e": "Para ele, a cor age sobre a pessoa como o som."
+  },
+  {
+   "id": "mod-4-q1",
+   "topico": "mod-4",
+   "p": "As latas de sopa Campbell são obra de:",
+   "o": [
+    "Andy Warhol",
+    "Roy Lichtenstein",
+    "Marcel Duchamp",
+    "Georges Braque"
+   ],
+   "e": "Warhol usou um produto de mercado como tema de arte, em 1962."
+  },
+  {
+   "id": "mod-4-q2",
+   "topico": "mod-4",
+   "p": "A repetição da mesma imagem, em Warhol, faz pensar em:",
+   "o": [
+    "produção em massa e consumo",
+    "vida no campo",
+    "religião medieval",
+    "paisagem de inverno"
+   ],
+   "e": "A obra imita a fábrica e a propaganda."
+  },
+  {
+   "id": "mod-5-q1",
+   "topico": "mod-5",
+   "p": "Uma sala inteira com luz e som, onde o visitante caminha, é:",
+   "o": [
+    "uma instalação",
+    "uma gravura",
+    "um afresco",
+    "uma miniatura"
+   ],
+   "e": "O espaço faz parte da obra, e o visitante entra nela."
+  },
+  {
+   "id": "mod-5-q2",
+   "topico": "mod-5",
+   "p": "Nos Bichos, de Lygia Clark, o público:",
+   "o": [
+    "mexe nas peças e muda a forma",
+    "só observa de longe",
+    "compra a tinta",
+    "pinta a parede"
+   ],
+   "e": "São peças com dobradiças, feitas para manipular."
+  },
+  {
    "id": "con-1-q4",
    "topico": "con-1",
    "p": "Concessão de asilo político é, na Constituição:",
@@ -6423,6 +6963,186 @@
     "git init"
    ],
    "e": "Use sempre antes do commit."
+  },
+  {
+   "id": "urg-1-q3",
+   "topico": "urg-1",
+   "p": "Por que trocar quem comprime a cada 2 minutos?",
+   "o": [
+    "Porque o cansaço piora as compressões",
+    "Porque o DEA exige outra pessoa",
+    "Porque a mão esfria",
+    "Porque muda a relação para 15 por 1"
+   ],
+   "e": "A qualidade cai antes de a pessoa perceber que cansou."
+  },
+  {
+   "id": "urg-2-q3",
+   "topico": "urg-2",
+   "p": "A classificação de risco define:",
+   "o": [
+    "a prioridade do atendimento",
+    "o diagnóstico médico",
+    "o remédio que será usado",
+    "a data da alta"
+   ],
+   "e": "Ela organiza a fila. O diagnóstico vem depois, na avaliação."
+  },
+  {
+   "id": "urg-3-q3",
+   "topico": "urg-3",
+   "p": "Qual sinal costuma aparecer antes da queda de pressão na perda de sangue?",
+   "o": [
+    "Pulso acelerado",
+    "Pulso muito lento",
+    "Pele quente e seca",
+    "Aumento da urina"
+   ],
+   "e": "O coração acelera para compensar o volume perdido."
+  },
+  {
+   "id": "urg-4-q3",
+   "topico": "urg-4",
+   "p": "Glasgow com olhos 4, fala 5 e movimento 6 dá:",
+   "o": [
+    "15",
+    "14",
+    "13",
+    "10"
+   ],
+   "e": "4 + 5 + 6 = 15, o valor máximo."
+  },
+  {
+   "id": "urg-5-q3",
+   "topico": "urg-5",
+   "p": "Por que fazer tomografia antes do remédio que dissolve coágulo no AVC?",
+   "o": [
+    "Para descartar sangramento",
+    "Para medir a altura",
+    "Para tratar a dor",
+    "Para ver o coração"
+   ],
+   "e": "Se houver sangramento, o remédio pode piorar muito o quadro."
+  },
+  {
+   "id": "rdp-1-q3",
+   "topico": "rdp-1",
+   "p": "192.168.1.130/26 está em qual rede?",
+   "o": [
+    "192.168.1.128",
+    "192.168.1.64",
+    "192.168.1.130",
+    "192.168.1.192"
+   ],
+   "e": "130 fica no bloco que vai de 128 a 191."
+  },
+  {
+   "id": "rdp-2-q3",
+   "topico": "rdp-2",
+   "p": "A porta ligada ao computador de um usuário costuma ser:",
+   "o": [
+    "de acesso, em uma VLAN",
+    "trunk, com todas as VLANs",
+    "sem VLAN nenhuma",
+    "de console"
+   ],
+   "e": "O computador comum trabalha em uma rede só e não precisa ver as etiquetas."
+  },
+  {
+   "id": "rdp-3-q3",
+   "topico": "rdp-3",
+   "p": "Para que serve a rota 0.0.0.0/0?",
+   "o": [
+    "Levar o que não tem rota mais específica",
+    "Bloquear todo o tráfego",
+    "Dar IP aos computadores",
+    "Traduzir nomes de sites"
+   ],
+   "e": "É a rota padrão, usada quando nada mais combina."
+  },
+  {
+   "id": "rdp-4-q3",
+   "topico": "rdp-4",
+   "p": "Perto do roteador a internet é rápida, e longe é lenta. A causa provável é:",
+   "o": [
+    "sinal fraco",
+    "DNS errado",
+    "falta de memória no site",
+    "teclado com defeito"
+   ],
+   "e": "Se perto funciona bem, o problema está no alcance do sinal."
+  },
+  {
+   "id": "rdp-5-q3",
+   "topico": "rdp-5",
+   "p": "Só um computador da sala está sem rede. O primeiro lugar para olhar é:",
+   "o": [
+    "cabo, Wi-Fi e IP desse computador",
+    "o provedor de internet",
+    "o servidor DNS da empresa",
+    "o roteador principal"
+   ],
+   "e": "Se os outros funcionam, o que é comum a todos está bom."
+  },
+  {
+   "id": "mod-1-q3",
+   "topico": "mod-1",
+   "p": "O objetivo de quebrar o objeto em planos era:",
+   "o": [
+    "mostrar vários ângulos juntos",
+    "esconder erros de desenho",
+    "imitar uma fotografia",
+    "economizar tinta"
+   ],
+   "e": "O quadro mostra o que se sabe do objeto, e não só o que se vê de um lugar."
+  },
+  {
+   "id": "mod-2-q3",
+   "topico": "mod-2",
+   "p": "Deixar a mão desenhar sem planejar chama-se:",
+   "o": [
+    "automatismo",
+    "perspectiva",
+    "afresco",
+    "pontilhismo"
+   ],
+   "e": "A ideia era escapar do controle da razão."
+  },
+  {
+   "id": "mod-3-q3",
+   "topico": "mod-3",
+   "p": "Uma obra só com manchas soltas e coloridas, cheias de movimento, está mais perto de:",
+   "o": [
+    "Kandinsky",
+    "Mondrian",
+    "Leonardo da Vinci",
+    "Rafael"
+   ],
+   "e": "É a abstração lírica, ligada à emoção."
+  },
+  {
+   "id": "mod-4-q3",
+   "topico": "mod-4",
+   "p": "Quadrinho ampliado, contorno preto e pontinhos de impressão lembram:",
+   "o": [
+    "Roy Lichtenstein",
+    "Salvador Dalí",
+    "Claude Monet",
+    "Kazimir Malevich"
+   ],
+   "e": "Ele imitava à mão o visual da impressão barata."
+  },
+  {
+   "id": "mod-5-q3",
+   "topico": "mod-5",
+   "p": "Um objeto comum escolhido e apresentado como arte chama-se:",
+   "o": [
+    "ready-made",
+    "afresco",
+    "xilogravura",
+    "mosaico"
+   ],
+   "e": "O termo é de Marcel Duchamp."
   }
  ]
 }

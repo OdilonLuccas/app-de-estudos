@@ -26,8 +26,10 @@ const escapa = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), acha = (f, t) =>
 function termos(links, texto, titulo) { const t0 = new Set(palavras(titulo)), v = new Map(); for (const l of links || []) { const n = limpaT(l); if (n.length < 4 || n.length > 40 || /^\d|:|\bde \d{4}$|^(século|década|lista|anos?|língua)\b/i.test(n) || palavras(n).every((p) => t0.has(p))) continue; const m = acha(texto, n); if (m) v.set(semAcento(n).toLowerCase(), m[0]); } return [...v.values()]; }
 const maiuscula = (x) => /^[A-ZÀ-Ý]/.test(x), plural = (x) => /s$/i.test(x.split(' ')[0]), fimG = (x) => (/(a|ã|ção|dade|ência|ância)s?$/i.test(x.split(' ')[0]) ? 'f' : 'm');
 const jeitoDe = (t) => `${maiuscula(t) ? 'M' : 'm'}${plural(t) ? 'p' : 's'}${fimG(t)}`;
+// Sigla só concorre com sigla, e nome composto com nome composto: senão a resposta se entrega.
+const feitio = (x) => (/^[A-Z0-9-]{2,}$/.test(x) ? 's' : /\s/.test(x) ? 'c' : 'n');
 function erradas(certa, todos, frase, sorte) {
-  const c = jeitoDe(certa), ok = todos.filter((x) => semAcento(x).toLowerCase() !== semAcento(certa).toLowerCase() && !acha(frase, x) && !palavras(x).some((p) => palavras(certa).includes(p)) && maiuscula(x) === maiuscula(certa) && plural(x) === plural(certa));
+  const c = jeitoDe(certa), ok = todos.filter((x) => semAcento(x).toLowerCase() !== semAcento(certa).toLowerCase() && !acha(frase, x) && !palavras(x).some((p) => palavras(certa).includes(p)) && maiuscula(x) === maiuscula(certa) && plural(x) === plural(certa) && (!maiuscula(x) || feitio(x) === feitio(certa)));
   const l = ok.map((x) => [(jeitoDe(x) === c ? 0 : 2) + Math.abs(x.length - certa.length) / 8 + (x.split(' ').length === certa.split(' ').length ? 0 : 1) + sorte() * 0.8, x]).sort((a, b) => a[0] - b[0]), r = []; for (const [, x] of l) { if (!r.some((y) => palavras(y).some((p) => palavras(x).includes(p)))) r.push(x); if (r.length === 3) break; } return r;
 }
 function lacunas(fs, todos, n, sorte) {
@@ -47,7 +49,43 @@ export function aulaDeTexto({ t, texto, links, u, autor }, { parte = '', sorte =
   else { poe('A ideia', melhores(limpo[0].f, 2, w, alvo)); const l = limpo.slice(1).map((s, i) => ({ s, i, v: melhores(s.f, 2, w, alvo), n: s.f.filter(boa).length })).filter((x) => x.v.length); for (const x of l.sort((a, b) => Math.min(b.n, 12) - (b.i > 5 ? 4 : 0) - (Math.min(a.n, 12) - (a.i > 5 ? 4 : 0))).slice(0, 4).sort((a, b) => a.i - b.i)) poe(nomeParte(x.s.t), x.v); }
   if (passos.length < 2) return null; const ordem = [...usadas, ...melhores(fs, 30, w, alvo).filter((f) => !usadas.has(f))];
   const q = lacunas(ordem, ts, 6, sorte), c = definicoes([...ordem, ...tudo], 4, ts, t), ideia = [...usadas][0];
-  return { guia: { ideia, passos, exemplo: null, termos: ts.slice(0, 6).join('; '), auto: true, fonte: { t, u, autor, parte: so ? parte : '' } }, questoes: q, cartoes: c };
+  return { guia: { ideia, passos, exemplo: null, termos: ts.slice(0, 6).join('; '), auto: true, fonte: { t, u, autor, parte: so ? parte : '' } }, questoes: q, cartoes: c, pedir: pedirTermos(links, [...usadas].join('\n'), tudo.join('\n'), t) };
+}
+// Tira os parênteses, mesmo um dentro do outro.
+const semPar = (x) => { let r = '', n = 0; for (const c of x) { if (c === '(') n++; else if (c === ')') { if (n) n--; } else if (!n) r += c; } return r.replace(/\s+([,.;:])/g, '$1').replace(/\s+/g, ' ').trim(); };
+const raizes = (x) => palavras(x).map((p) => p.slice(0, Math.max(4, p.length - 2)));
+// "Magma é a rocha derretida que..." vira { termo: 'magma', d: 'Rocha derretida que...' }. Devolve null se a frase não define.
+export function definir({ t, x }) {
+  const termo = limpaT(t), f = frases(semPar(String(x || '').split('\n').find((l) => l.trim().length > 30) || ''))[0]; if (!f || !boa(f + (/[.!?]$/.test(f) ? '' : '.')) && f.length < 300) return null;
+  const m = /^(.{2,90}?),? (?:é|são) (?:(?:a|o) (?:designação|nome|termo|denominação)(?: \w+)? (?:a|à|ao|aos|às) )?((?:um|uma|uns|umas|o|a|os|as|qualquer|todo|toda|cada|parte|conjunto|tipo) .{18,})$/.exec(f); if (!m) return null;
+  const rt = raizes(termo); if (!rt.length || !raizes(m[1]).some((p) => rt.includes(p))) return null;
+  let d = m[2].replace(/[.;]\s*$/, ''); if (d.length > 150) { const c = Math.max(d.lastIndexOf(', ', 150), d.lastIndexOf('; ', 150)); if (c < 35) return null; d = d.slice(0, c); }
+  if (/^((um|uma|o|a) )?(que|termos?|palavras?|express[ãõ]\w+|nomes?|designa\w+|vocábulo|conceito|assunto|tema)\b/i.test(d) || /\b(que|de|do|da|e|ou|como|com|em|por|para|um|uma)$/i.test(d) || abre(d) === false || /[{}\\=|<>]/.test(d)) return null;
+  if (!/^(um|uma|o|a|os|as) (dos|das|mais|maior|menor|principal|seu|sua)\b/i.test(d)) d = d.replace(/^(um|uma|uns|umas|o|a|os|as) /i, '');
+  return { termo: /^[A-ZÀ-Ý][^A-ZÀ-Ý]*$/.test(termo) ? termo[0].toLowerCase() + termo.slice(1) : termo, d: d[0].toUpperCase() + d.slice(1) };
+}
+// Os títulos que valem definição: termos comuns ou siglas que aparecem no texto da aula, primeiro os que a aula mostra.
+function pedirTermos(links, mostrado, texto, titulo) {
+  const v = [], t0 = semAcento(titulo); for (const l of links || []) { const n = limpaT(l); if (n.length < 3 || n.length > 45 || /\d{3}|:|^(lista|século|década|anos?|língua)\b/i.test(n) || semAcento(n) === t0) continue; const a = acha(mostrado, n), b = a || acha(texto, n); if (!b || (maiuscula(b[0]) && !/^[A-Z0-9-]{2,}$/.test(b[0]) && !a)) continue; if (maiuscula(b[0]) && !/^[A-Z0-9-]{2,}$/.test(b[0]) && !/^(?:.*[.!?]\s)?$/.test((a ? mostrado : texto).slice(Math.max(0, b.index - 3), b.index))) continue; v.push([(a ? 3 : 0) + Math.min(12, texto.split(b[0]).length - 1), l]); }
+  return v.filter((x) => x[0] > 1).sort((x, y) => y[0] - x[0]).slice(0, 19).map((x) => x[1]);
+}
+const nucleoDe = (d) => raizes(d)[0];
+// Junta à aula as definições dos termos: uma parte "Palavras importantes", questões e cartões. As opções erradas são definições reais de outros termos, sempre de outro tipo de coisa.
+export function comTermos(r, itens, sorte = Math.random) {
+  const defs = [], ja = new Set(); for (const i of itens || []) { const d = definir(i); if (!d || ja.has(semAcento(d.termo))) continue; ja.add(semAcento(d.termo)); defs.push(d); }
+  const peca = new Map(r.pedir.map((l, i) => [semAcento(limpaT(l)), i])); defs.sort((a, b) => (peca.get(semAcento(a.termo)) ?? 99) - (peca.get(semAcento(b.termo)) ?? 99));
+  const conta = (d) => raizes(d.termo).some((p) => raizes(d.d).includes(p)), parecidas = (a, b) => { const x = new Set(raizes(a.d)), y = raizes(b.d), n = y.filter((p) => x.has(p)).length; return nucleoDe(a.d) === nucleoDe(b.d) || n / Math.min(x.size, y.length) > 0.34 || raizes(a.termo).some((p) => raizes(b.termo).includes(p)) || raizes(a.termo).some((p) => y.includes(p)) || raizes(b.termo).some((p) => x.has(p)); };
+  const q = [], usa = []; for (const c of defs) { if (q.length >= 4) break; if (conta(c)) continue;
+    const o = []; for (const x of defs.filter((y) => y !== c && !conta(y) && !parecidas(c, y)).map((y) => [Math.abs(y.d.length - c.d.length) / 40 + sorte(), y]).sort((a, b) => a[0] - b[0])) { if (!o.some((y) => parecidas(y, x[1]))) o.push(x[1]); if (o.length === 3) break; }
+    if (o.length < 3) continue; usa.push(c); const e = `${c.termo[0].toUpperCase() + c.termo.slice(1)}: ${c.d[0].toLowerCase() + c.d.slice(1)}.`;
+    q.push(q.length % 2 ? { p: `Qual termo combina com esta definição? "${c.d}."`, o: [c.termo, ...o.map((x) => x.termo)], e } : { p: `O que é "${c.termo}"?`, o: [c.d, ...o.map((x) => x.d)], e }); }
+  if (!usa.length) return r; const passos = [...r.guia.passos, { t: 'Palavras importantes', x: usa.map((c) => `<b>${c.termo[0].toUpperCase() + c.termo.slice(1)}</b>: ${c.d[0].toLowerCase() + c.d.slice(1)}.`).join(' ') }], cs = new Set(r.cartoes.map((c) => semAcento(c.p)));
+  return { ...r, guia: { ...r.guia, passos, fonte: { ...r.guia.fonte, verbetes: true } }, questoes: [...q, ...r.questoes.slice(0, Math.max(2, 6 - q.length))], cartoes: [...r.cartoes, ...usa.map((c) => ({ p: `O que é "${c.termo}"?`, r: c.d + '.' })).filter((c) => !cs.has(semAcento(c.p)))].slice(0, 6) };
+}
+// "Ossos e articulações": uma aula só, com o melhor de cada texto.
+export function juntarAulas(a, b) {
+  const p = (r) => r.guia.passos.slice(0, 3).map((x, i) => ({ t: i ? `${r.guia.fonte.t}: ${x.t[0].toLowerCase() + x.t.slice(1)}` : r.guia.fonte.t, x: x.x })), troca = (x, y) => x.flatMap((v, i) => (y[i] ? [v, y[i]] : [v])).concat(y.slice(x.length));
+  return { guia: { ...a.guia, passos: [...p(a), ...p(b)], termos: [a.guia.termos, b.guia.termos].filter(Boolean).join('; '), fonte: { ...a.guia.fonte, mais: b.guia.fonte } }, questoes: troca(a.questoes, b.questoes).slice(0, 6), cartoes: troca(a.cartoes, b.cartoes).slice(0, 4), pedir: troca(a.pedir, b.pedir).slice(0, 19) };
 }
 // As partes de um texto grande viram os assuntos de uma matéria nova.
 export function roteiro({ t, texto }, n = 10) { const s = secoes(texto).map((x) => ({ ...x, n: frases(x.x).filter(boa).length })), l = s.slice(1).filter((x) => x.n >= 5); if (l.length < 2) return []; return [...(s[0].n >= 5 ? [{ nome: `${t}: visão geral`, parte: '' }] : []), ...l.slice(0, n - 1).map((x) => ({ nome: palavras(x.t).length < 2 && !palavras(x.t).some((p) => palavras(t).includes(p)) ? `${t}: ${x.t.toLowerCase()}` : nomeParte(x.t), parte: x.t }))]; }

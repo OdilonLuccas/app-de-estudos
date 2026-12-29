@@ -33,7 +33,7 @@ Cada aula relembra o que você viu antes, explica em passos curtos, resolve um e
 
 ![Aula guiada, do aquecimento às questões](docs/midia/aula-guiada.gif)
 
-São **83 aulas guiadas**, com 467 questões e 147 cartões de revisão.
+São **98 aulas guiadas**, com 512 questões e 177 cartões de revisão.
 
 ## Não tem aula pronta? Ele monta
 
@@ -41,7 +41,9 @@ Escreva qualquer assunto. O app busca um texto aberto na Wikipédia ou no Wikili
 
 ![Astronomia vira uma lista de assuntos e uma aula com questões](docs/midia/montar-aula.gif)
 
-Ele usa só frases do próprio texto, com a fonte sempre indicada. Não usa inteligência artificial, então nada é inventado, mas ninguém revisa: confira antes de usar em prova ou trabalho.
+As perguntas usam definições reais de termos do assunto. Se alguma ficar estranha, toque em **Questão ruim, tirar**.
+
+Ele usa só frases do próprio texto e dos verbetes ligados a ele, com a fonte sempre indicada. Não usa inteligência artificial, então nada é inventado, mas ninguém revisa: confira antes de usar em prova ou trabalho.
 
 ## Encontre vídeos, áudios e textos
 

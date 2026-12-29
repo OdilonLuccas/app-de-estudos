@@ -2,7 +2,7 @@
 # enfermagem | Enfermagem | enfermeira enfermeiro tecnico coren cofen hospital | enfermagem Cofen
 @ enf
 Saúde do adulto: Hipertensão e diabetes; Cuidados no pré e pós-operatório; Feridas e curativos; Sondas, cateteres e drenos; Dor e conforto
-Urgência e emergência: Suporte básico de vida; Classificação de risco; Choque; Trauma; Infarto e AVC
+@ urg
 Saúde da mulher e da criança: Pré-natal; Parto e puerpério; Aleitamento materno; Crescimento e desenvolvimento; Calendário de vacinação
 Ética e legislação: Lei do exercício profissional (7.498/1986); Código de ética; Segurança do paciente; Anotação de enfermagem
 @ sus
@@ -28,7 +28,7 @@ Bases: Anatomia animal; Fisiologia; Parasitologia; Microbiologia
 Clínica: Cães e gatos; Animais de produção; Vacinação; Zoonoses; Inspeção de alimentos
 # artes | Artes visuais e história da arte | arte pintura desenho museu artista | exposição arte museu
 @ art
-Arte moderna e contemporânea: Cubismo; Surrealismo; Arte abstrata; Pop art; Performance e instalação
+@ mod
 Arte brasileira: Arte indígena; Arte afro-brasileira; Missão Artística Francesa; Arte concreta e neoconcreta; Arte urbana
 Desenho e pintura: Luz e sombra; Perspectiva; Teoria das cores; Figura humana; Aquarela; Tinta acrílica
 # musica | Música | violao piano canto teclado musico | música educação musical
@@ -53,7 +53,7 @@ Aprendizado de máquina: Treino e teste; Regressão; Classificação; Agrupament
 # redes | TI: suporte, redes e segurança | informatica infraestrutura linux windows ti seguranca cloud nuvem | tecnologia segurança da informação | lab
 @ ti
 Suporte: Hardware; Windows; Impressoras; Active Directory; Atendimento ao usuário
-Redes na prática: Endereço IP e sub-redes; Switches e VLAN; Roteamento; Wi-Fi; Diagnóstico de falhas
+@ rdp
 # fisica | Física | fisico mecanica optica quantica | física ciência pesquisa
 Mecânica: Cinemática; Leis de Newton; Energia e trabalho; Quantidade de movimento; Gravitação; Rotação
 Calor, ondas e luz: Temperatura e calor; Leis da termodinâmica; Ondas; Som; Óptica

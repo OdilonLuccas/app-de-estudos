@@ -119,3 +119,123 @@ E Corrigir um erro sem mexer na versão principal. :: git switch -c corrige-logi
 ! Nunca grave senhas no repositório. Mesmo apagadas depois, elas continuam no histórico.
 ~ Git; GitHub; controle de versão; branch
 Q Qual comando mostra o que mudou e o que está preparado? | git status | git push | git clone | git init :: Use sempre antes do commit.
+## urg-1
+= Reconhecer :: Veja se o lugar é seguro. Chame a pessoa e toque nos ombros. Se <b>não responde e não respira normalmente</b>, trate como parada. Respiração em suspiros soltos não é respiração normal.
+= Pedir ajuda :: Ligue <b>192</b> no viva-voz e peça um <b>DEA</b>, o aparelho que analisa o ritmo e orienta o choque.
+= Comprimir :: Mãos no centro do peito, braços esticados. <b>100 a 120 por minuto</b>, com 5 a 6 cm. Deixe o peito voltar todo e pare o mínimo possível.
+E Duas pessoas atendem um adulto em parada, com bolsa-válvula-máscara e DEA. Como organizar? :: Uma comprime 30 vezes | A outra faz 2 ventilações | Liga-se o DEA assim que ele chega | A cada 2 minutos trocam de lugar | Resposta: ciclos de 30 por 2, com troca a cada 2 minutos para não cansar
+! Quem não tem treino ou proteção pode fazer só compressões até o socorro chegar. Criança e bebê têm técnica própria.
+~ suporte básico de vida; parada cardiorrespiratória; reanimação; DEA
+Q Por que trocar quem comprime a cada 2 minutos? | Porque o cansaço piora as compressões | Porque o DEA exige outra pessoa | Porque a mão esfria | Porque muda a relação para 15 por 1 :: A qualidade cai antes de a pessoa perceber que cansou.
+## urg-2
+= Para que serve :: Quem corre mais risco passa na frente. O enfermeiro ouve a queixa, mede sinais e segue um <b>protocolo</b>.
+= As cores :: <b>Vermelho</b> imediato, <b>laranja</b> 10 minutos, <b>amarelo</b> 60, <b>verde</b> 120 e <b>azul</b> 240. São tempos-alvo do protocolo de Manchester.
+= Não termina na cor :: Quem espera precisa ser <b>reavaliado</b>. Piorou, muda de cor.
+E Três chegam juntos: dor no peito com suor frio, torção leve no pé, receita vencida. Quem vai primeiro? :: Dor no peito com suor pode ser infarto: muito urgente | Torção leve pode esperar: pouco urgente | Receita não é urgência | Resposta: dor no peito, depois torção, depois receita
+! Ordem de chegada só desempata quem tem a mesma prioridade.
+~ classificação de risco; acolhimento; protocolo de Manchester; triagem
+Q A classificação de risco define: | a prioridade do atendimento | o diagnóstico médico | o remédio que será usado | a data da alta :: Ela organiza a fila. O diagnóstico vem depois, na avaliação.
+## urg-3
+= O que acontece :: O tecido recebe menos oxigênio do que precisa. O corpo reage: o coração acelera e a pele fecha os vasos. Por isso a <b>pressão pode demorar a cair</b>.
+= Os quatro tipos :: <b>Hipovolêmico</b>: perda de sangue ou líquido. <b>Cardiogênico</b>: infarto grave. <b>Distributivo</b>: sepse e anafilaxia. <b>Obstrutivo</b>: tamponamento, embolia.
+= Sinais para vigiar :: Pulso rápido, respiração rápida, <b>confusão</b>, pouca urina, enchimento capilar acima de 3 segundos e pele fria, que na sepse inicial pode estar quente.
+E Pós-operatório: pulso 128, pressão 110 por 70, pele fria, ansioso, curativo encharcado de sangue. O que pensar? :: Pulso alto e pele fria: o corpo está compensando | Curativo encharcado: há perda de sangue | A pressão ainda não caiu | Resposta: suspeitar de choque hipovolêmico e comunicar na hora
+! Pressão normal não afasta choque. Esperar a queda para agir é perder tempo.
+~ choque circulatório; hipovolemia; sepse; perfusão
+Q Qual sinal costuma aparecer antes da queda de pressão na perda de sangue? | Pulso acelerado | Pulso muito lento | Pele quente e seca | Aumento da urina :: O coração acelera para compensar o volume perdido.
+## urg-4
+= Uma ordem fixa :: <b>X</b> hemorragia grave, <b>A</b> via aérea com cuidado na cervical, <b>B</b> respiração, <b>C</b> circulação, <b>D</b> estado neurológico, <b>E</b> exposição e aquecimento.
+= Achou, resolveu :: Encontrou um problema que ameaça a vida, trate <b>antes</b> de ir para a próxima letra.
+= Glasgow :: Soma abertura dos olhos (até 4), fala (até 5) e movimento (até 6). O máximo é <b>15</b> e o mínimo é <b>3</b>.
+E A vítima abre os olhos quando chamada (3), fala confusa (4) e obedece ordens (6). Qual o Glasgow? :: Olhos: 3 | Fala: 4 | Movimento: 6 | 3 + 4 + 6 | Resposta: 13
+! Fratura feia chama atenção, mas não passa na frente de via aérea e respiração.
+~ trauma; XABCDE; atendimento pré-hospitalar; escala de coma de Glasgow
+Q Glasgow com olhos 4, fala 5 e movimento 6 dá: | 15 | 14 | 13 | 10 :: 4 + 5 + 6 = 15, o valor máximo.
+## urg-5
+= Infarto :: Uma artéria do coração entope. A dor aperta o peito e pode ir para braço, costas ou queixo, com suor e enjoo. Idosos, mulheres e pessoas com diabetes podem ter sinais <b>menos típicos</b>.
+= AVC :: Falta sangue em uma parte do cérebro (isquêmico) ou um vaso se rompe (hemorrágico). Peça para <b>sorrir, levantar os braços e repetir uma frase</b>.
+= O relógio :: Infarto: <b>eletrocardiograma em até 10 minutos</b>. AVC: hora em que foi visto bem, glicemia e <b>tomografia</b> rápida.
+E Às 9h, a pessoa acorda com a boca torta. Foi dormir bem às 23h. Qual hora anotar? :: Ninguém viu quando começou | Vale a última vez em que foi vista bem | Ela estava bem às 23h | Resposta: 23h, e não 9h
+! Sintoma de AVC que some sozinho também é urgência: pode ser aviso de outro maior.
+~ infarto agudo do miocárdio; acidente vascular cerebral; dor torácica; AVC
+Q Por que fazer tomografia antes do remédio que dissolve coágulo no AVC? | Para descartar sangramento | Para medir a altura | Para tratar a dor | Para ver o coração :: Se houver sangramento, o remédio pode piorar muito o quadro.
+## rdp-1
+= Duas partes :: Em <b>192.168.1.20/24</b>, os 24 primeiros bits são a rede (192.168.1) e o resto é o aparelho (20).
+= Fazer a conta :: O IP tem 32 bits. Tire a máscara: em /26 sobram <b>6 bits</b>. 2 elevado a 6 é 64. Menos 2, cabem <b>62</b> aparelhos.
+= Achar a rede :: Em /26 os blocos andam de <b>64 em 64</b>: 0, 64, 128 e 192. O aparelho fica no bloco em que o número dele cai.
+E O IP é 192.168.1.100/26. Qual é a rede e o broadcast? :: Em /26, os blocos começam em 0, 64, 128 e 192 | 100 fica entre 64 e 127 | A rede é o começo do bloco e o broadcast é o fim | Resposta: rede 192.168.1.64 e broadcast 192.168.1.127
+! O endereço da rede e o de broadcast não podem ser dados a um computador.
+~ endereço IP; sub-rede; máscara de rede; CIDR
+Q 192.168.1.130/26 está em qual rede? | 192.168.1.128 | 192.168.1.64 | 192.168.1.130 | 192.168.1.192 :: 130 fica no bloco que vai de 128 a 191.
+## rdp-2
+= O que o switch faz :: Ele aprende qual <b>endereço MAC</b> está em cada porta e entrega só para quem precisa. Se não conhece o destino, manda para todas as portas da mesma VLAN.
+= Por que dividir :: Uma VLAN para visitantes, outra para o financeiro. Cada VLAN é <b>uma rede separada</b>, mesmo no mesmo switch.
+= Acesso e trunk :: Porta de <b>acesso</b> atende um aparelho em uma VLAN. Porta <b>trunk</b> leva várias, com a etiqueta 802.1Q.
+E Dois switches têm as VLANs 10 e 20, ligados por um cabo. Só a VLAN 10 passa. O que conferir? :: O cabo funciona, porque a 10 passa | As duas VLANs precisam ir pelo mesmo cabo | Isso pede porta trunk nos dois lados, com 10 e 20 permitidas | Resposta: liberar a VLAN 20 no trunk
+! Mesma VLAN dos dois lados não basta: o trunk também precisa deixar aquela VLAN passar.
+~ switch; VLAN; trunk; 802.1Q; endereço MAC
+Q A porta ligada ao computador de um usuário costuma ser: | de acesso, em uma VLAN | trunk, com todas as VLANs | sem VLAN nenhuma | de console :: O computador comum trabalha em uma rede só e não precisa ver as etiquetas.
+## rdp-3
+= Dentro ou fora :: O aparelho compara o destino com a própria rede. Se é de dentro, entrega direto. Se é de fora, manda ao <b>gateway padrão</b>.
+= A tabela :: O roteador procura a rota que combina com o destino. Entre várias, vale a <b>mais específica</b>, com a máscara maior.
+= Estática ou dinâmica :: Rota <b>estática</b> é escrita à mão, boa para rede pequena. Na <b>dinâmica</b>, os roteadores trocam rotas, com protocolos como OSPF e BGP.
+E A tabela tem 172.16.0.0/16 pela porta A, 172.16.5.0/24 pela porta B e 0.0.0.0/0 pela porta C. Por onde vai 172.16.9.7? :: 172.16.5.0/24 não serve, porque o destino é 172.16.9 | 172.16.0.0/16 serve | 0.0.0.0/0 serve para tudo, mas é menos específica | Resposta: porta A
+! O caminho de volta também precisa de rota. Muita falha de "vai e não responde" está na volta.
+~ roteamento; roteador; gateway padrão; rota estática; OSPF
+Q Para que serve a rota 0.0.0.0/0? | Levar o que não tem rota mais específica | Bloquear todo o tráfego | Dar IP aos computadores | Traduzir nomes de sites :: É a rota padrão, usada quando nada mais combina.
+## rdp-4
+= Duas faixas :: <b>2,4 GHz</b> vai longe e sofre com vizinhos, micro-ondas e Bluetooth. <b>5 GHz</b> é rápida, com mais canais, e perde força nas paredes.
+= Canal :: Em 2,4 GHz, vizinhos no mesmo canal dividem o ar. Escolha <b>1, 6 ou 11</b>, o menos usado no local.
+= Segurança :: Use <b>WPA3</b> ou <b>WPA2 com AES</b>, senha longa e rede separada para visitantes. Esconder o nome da rede não protege.
+E No quarto, o 5 GHz cai e o 2,4 GHz fica firme, mas lento. O que propor? :: 5 GHz perde força nas paredes | 2,4 GHz chega, mas divide o ar com vizinhos | Falta sinal bom perto do quarto | Resposta: levar um ponto de acesso por cabo para perto do quarto
+! Repetidor posto onde o sinal já é ruim só repete sinal ruim.
+~ Wi-Fi; rede sem fio; WPA2; canal; ponto de acesso
+Q Perto do roteador a internet é rápida, e longe é lenta. A causa provável é: | sinal fraco | DNS errado | falta de memória no site | teclado com defeito :: Se perto funciona bem, o problema está no alcance do sinal.
+## rdp-5
+= Comece perguntando :: É só um aparelho ou todos? Começou quando? O que mudou? Isso já corta <b>metade</b> das possibilidades.
+= Teste em ordem :: Veja o IP com <b>ipconfig</b> (Windows) ou <b>ip a</b> (Linux). Depois faça ping no gateway, em um IP de fora e em um nome.
+= Leia o resultado :: Falhou o gateway: problema <b>local</b>. Falhou só o IP de fora: roteador ou <b>provedor</b>. Falhou só o nome: <b>DNS</b>.
+E Um computador está sem internet. O IP é 192.168.0.15, o gateway responde e 8.8.8.8 não. Os outros também estão sem. Onde está o problema? :: IP certo: o DHCP funcionou | O gateway responde: rede local boa | IP de fora não responde, e é com todos | Resposta: do roteador para fora, no link ou no provedor
+! Alguns servidores não respondem ping de propósito. Teste mais de um antes de concluir.
+~ diagnóstico de rede; ping; traceroute; DNS; DHCP
+Q Só um computador da sala está sem rede. O primeiro lugar para olhar é: | cabo, Wi-Fi e IP desse computador | o provedor de internet | o servidor DNS da empresa | o roteador principal :: Se os outros funcionam, o que é comum a todos está bom.
+## mod-1
+= O problema :: Desde o Renascimento, o quadro mostrava a cena de <b>um só lugar</b>. O Cubismo junta frente, lado e costas na mesma imagem.
+= Fase analítica :: Por volta de 1909 a 1912. O objeto vira muitos <b>pedacinhos</b>, em marrom e cinza. Fica difícil reconhecer.
+= Fase sintética :: A partir de 1912. Menos pedaços, mais cor e <b>colagem</b> de jornal, papel e tecido.
+E Uma pintura mostra um violão em muitos pedaços, quase só em marrom e cinza. Qual fase? :: Muitos planos quebrados | Cores apagadas | Sem colagem nem cores fortes | Resposta: Cubismo analítico
+! Rosto deformado não é sempre Cubismo. No Expressionismo, a deformação serve à emoção, e não aos vários ângulos.
+~ Cubismo; Pablo Picasso; Georges Braque; arte moderna
+Q O objetivo de quebrar o objeto em planos era: | mostrar vários ângulos juntos | esconder erros de desenho | imitar uma fotografia | economizar tinta :: O quadro mostra o que se sabe do objeto, e não só o que se vê de um lugar.
+## mod-2
+= De onde vem :: Depois da Primeira Guerra, artistas desconfiam da razão. Em <b>1924</b>, André Breton publica o Manifesto Surrealista.
+= Dois jeitos :: Uns pintam <b>sonhos com detalhe realista</b>, como Dalí e Magritte. Outros deixam a mão livre, no <b>automatismo</b>, como Miró e Masson.
+= Como reconhecer :: Coisas comuns em lugar ou tamanho <b>impossível</b>, clima de sonho, encontros sem lógica.
+E O quadro tem paisagem calma, bem desenhada, com relógios derretendo. Que movimento é e por quê? :: O desenho é realista | A situação é impossível | Lembra um sonho | Resposta: Surrealismo, no caminho de Dalí
+! Frida Kahlo costuma ser ligada ao movimento, mas dizia pintar a própria realidade, e não sonhos.
+~ Surrealismo; Salvador Dalí; René Magritte; Joan Miró
+Q Deixar a mão desenhar sem planejar chama-se: | automatismo | perspectiva | afresco | pontilhismo :: A ideia era escapar do controle da razão.
+## mod-3
+= A mudança :: Por volta de 1910, alguns artistas deixam de representar coisas. O assunto passa a ser <b>cor, forma, linha e ritmo</b>.
+= Lírica :: <b>Kandinsky</b> queria agir na emoção, como a música. Formas soltas, muito movimento.
+= Geométrica :: <b>Mondrian</b> busca equilíbrio com retas e cores primárias. <b>Malevich</b> chega à forma mais simples, com o Quadrado preto.
+E Como descrever uma obra abstrata em uma prova? :: Diga o que vê: linhas, cores e tamanhos | Diga como se organiza: solta ou em grade | Diga o efeito: agitação, calma, equilíbrio | Resposta: descrição, organização e efeito, sem procurar um objeto escondido
+! Abstrato não é o mesmo que deformado. Se ainda dá para reconhecer a figura, a obra é figurativa.
+~ arte abstrata; Wassily Kandinsky; Piet Mondrian; Kazimir Malevich
+Q Uma obra só com manchas soltas e coloridas, cheias de movimento, está mais perto de: | Kandinsky | Mondrian | Leonardo da Vinci | Rafael :: É a abstração lírica, ligada à emoção.
+## mod-4
+= O contexto :: Depois da Segunda Guerra, crescem a TV, a propaganda e o supermercado. A arte passa a usar <b>essas imagens</b>.
+= Os nomes :: <b>Richard Hamilton</b>, na Inglaterra, com colagens. <b>Warhol</b>, com serigrafias. <b>Lichtenstein</b>, com quadrinhos ampliados.
+= Elogio ou crítica? :: Fica no meio. A obra mostra o brilho do consumo e, ao repetir, deixa ver o <b>vazio</b> dele.
+E Uma obra repete 50 vezes o rosto de uma atriz famosa, com cores que vão sumindo. Como ler? :: O rosto vem da mídia: é tema do consumo | A repetição lembra produto em série | As cores somem: fama e pessoa se apagam | Resposta: Pop art, com reflexão sobre celebridade e consumo
+! No Brasil, artistas dos anos 1960 usaram essa linguagem com crítica política, em plena ditadura.
+~ Pop art; Andy Warhol; Roy Lichtenstein; cultura de massa
+Q Quadrinho ampliado, contorno preto e pontinhos de impressão lembram: | Roy Lichtenstein | Salvador Dalí | Claude Monet | Kazimir Malevich :: Ele imitava à mão o visual da impressão barata.
+## mod-5
+= A pergunta de Duchamp :: Em 1917, <b>Duchamp</b> enviou um urinol a uma exposição e chamou de A fonte. A ideia passou a valer mais que a habilidade manual.
+= Performance :: A obra é uma <b>ação</b>, em um tempo e lugar. Marina Abramović, por exemplo, usa o próprio corpo e a presença.
+= Instalação e participação :: O espaço vira obra. No Brasil, <b>Hélio Oiticica</b> e <b>Lygia Clark</b> convidam o público a entrar, vestir e mexer.
+E O museu tem uma sala com areia no chão, plantas e sons, e o público anda descalço. O que é? :: A obra ocupa a sala toda | O visitante entra nela | Usa mais sentidos que a visão | Resposta: instalação, com participação do público
+! Teatro tem personagem e texto. Na performance, o artista costuma agir como ele mesmo, e o acaso pode entrar.
+~ performance; instalação artística; Marcel Duchamp; Hélio Oiticica; Lygia Clark
+Q Um objeto comum escolhido e apresentado como arte chama-se: | ready-made | afresco | xilogravura | mosaico :: O termo é de Marcel Duchamp.

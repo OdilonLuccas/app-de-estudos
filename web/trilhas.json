@@ -3114,5 +3114,523 @@
     }
    }
   ]
+ },
+ {
+  "id": "urg",
+  "nome": "Urgência e emergência",
+  "area": "Enfermagem",
+  "topicos": [
+   {
+    "id": "urg-1",
+    "nome": "Suporte básico de vida",
+    "guia": {
+     "ideia": "Quando o coração para, apertar o peito com força e rapidez mantém sangue chegando ao cérebro até o socorro.",
+     "macete": "Adulto: <b>100 a 120</b> compressões por minuto, com <b>5 a 6 cm</b> de profundidade, deixando o peito voltar.",
+     "passos": [
+      {
+       "t": "Reconhecer",
+       "x": "Veja se o lugar é seguro. Chame a pessoa e toque nos ombros. Se <b>não responde e não respira normalmente</b>, trate como parada. Respiração em suspiros soltos não é respiração normal."
+      },
+      {
+       "t": "Pedir ajuda",
+       "x": "Ligue <b>192</b> no viva-voz e peça um <b>DEA</b>, o aparelho que analisa o ritmo e orienta o choque."
+      },
+      {
+       "t": "Comprimir",
+       "x": "Mãos no centro do peito, braços esticados. <b>100 a 120 por minuto</b>, com 5 a 6 cm. Deixe o peito voltar todo e pare o mínimo possível."
+      }
+     ],
+     "exemplo": {
+      "p": "Duas pessoas atendem um adulto em parada, com bolsa-válvula-máscara e DEA. Como organizar?",
+      "passos": [
+       "Uma comprime 30 vezes",
+       "A outra faz 2 ventilações",
+       "Liga-se o DEA assim que ele chega",
+       "A cada 2 minutos trocam de lugar",
+       "Resposta: ciclos de 30 por 2, com troca a cada 2 minutos para não cansar"
+      ]
+     },
+     "cuidado": "Quem não tem treino ou proteção pode fazer só compressões até o socorro chegar. Criança e bebê têm técnica própria.",
+     "termos": "suporte básico de vida; parada cardiorrespiratória; reanimação; DEA"
+    }
+   },
+   {
+    "id": "urg-2",
+    "nome": "Classificação de risco",
+    "guia": {
+     "ideia": "A fila da urgência segue a gravidade, e não a ordem de chegada.",
+     "macete": "No protocolo de Manchester: <b>vermelho</b> imediato, <b>laranja</b> até 10 min, <b>amarelo</b> até 60, <b>verde</b> até 120, <b>azul</b> até 240.",
+     "passos": [
+      {
+       "t": "Para que serve",
+       "x": "Quem corre mais risco passa na frente. O enfermeiro ouve a queixa, mede sinais e segue um <b>protocolo</b>."
+      },
+      {
+       "t": "As cores",
+       "x": "<b>Vermelho</b> imediato, <b>laranja</b> 10 minutos, <b>amarelo</b> 60, <b>verde</b> 120 e <b>azul</b> 240. São tempos-alvo do protocolo de Manchester."
+      },
+      {
+       "t": "Não termina na cor",
+       "x": "Quem espera precisa ser <b>reavaliado</b>. Piorou, muda de cor."
+      }
+     ],
+     "exemplo": {
+      "p": "Três chegam juntos: dor no peito com suor frio, torção leve no pé, receita vencida. Quem vai primeiro?",
+      "passos": [
+       "Dor no peito com suor pode ser infarto: muito urgente",
+       "Torção leve pode esperar: pouco urgente",
+       "Receita não é urgência",
+       "Resposta: dor no peito, depois torção, depois receita"
+      ]
+     },
+     "cuidado": "Ordem de chegada só desempata quem tem a mesma prioridade.",
+     "termos": "classificação de risco; acolhimento; protocolo de Manchester; triagem"
+    }
+   },
+   {
+    "id": "urg-3",
+    "nome": "Choque",
+    "guia": {
+     "ideia": "Choque é falta de sangue ou oxigênio suficiente chegando aos tecidos, mesmo que a pressão ainda pareça normal.",
+     "macete": "Quatro tipos: <b>hipovolêmico</b> (falta volume), <b>cardiogênico</b> (falha a bomba), <b>distributivo</b> (vasos dilatados) e <b>obstrutivo</b> (algo bloqueia).",
+     "passos": [
+      {
+       "t": "O que acontece",
+       "x": "O tecido recebe menos oxigênio do que precisa. O corpo reage: o coração acelera e a pele fecha os vasos. Por isso a <b>pressão pode demorar a cair</b>."
+      },
+      {
+       "t": "Os quatro tipos",
+       "x": "<b>Hipovolêmico</b>: perda de sangue ou líquido. <b>Cardiogênico</b>: infarto grave. <b>Distributivo</b>: sepse e anafilaxia. <b>Obstrutivo</b>: tamponamento, embolia."
+      },
+      {
+       "t": "Sinais para vigiar",
+       "x": "Pulso rápido, respiração rápida, <b>confusão</b>, pouca urina, enchimento capilar acima de 3 segundos e pele fria, que na sepse inicial pode estar quente."
+      }
+     ],
+     "exemplo": {
+      "p": "Pós-operatório: pulso 128, pressão 110 por 70, pele fria, ansioso, curativo encharcado de sangue. O que pensar?",
+      "passos": [
+       "Pulso alto e pele fria: o corpo está compensando",
+       "Curativo encharcado: há perda de sangue",
+       "A pressão ainda não caiu",
+       "Resposta: suspeitar de choque hipovolêmico e comunicar na hora"
+      ]
+     },
+     "cuidado": "Pressão normal não afasta choque. Esperar a queda para agir é perder tempo.",
+     "termos": "choque circulatório; hipovolemia; sepse; perfusão"
+    }
+   },
+   {
+    "id": "urg-4",
+    "nome": "Trauma",
+    "guia": {
+     "ideia": "No trauma, trate primeiro o que mata primeiro, sempre na mesma ordem.",
+     "macete": "Ordem <b>XABCDE</b>: X hemorragia grave, A via aérea e coluna cervical, B respiração, C circulação, D neurológico, E exposição e frio.",
+     "passos": [
+      {
+       "t": "Uma ordem fixa",
+       "x": "<b>X</b> hemorragia grave, <b>A</b> via aérea com cuidado na cervical, <b>B</b> respiração, <b>C</b> circulação, <b>D</b> estado neurológico, <b>E</b> exposição e aquecimento."
+      },
+      {
+       "t": "Achou, resolveu",
+       "x": "Encontrou um problema que ameaça a vida, trate <b>antes</b> de ir para a próxima letra."
+      },
+      {
+       "t": "Glasgow",
+       "x": "Soma abertura dos olhos (até 4), fala (até 5) e movimento (até 6). O máximo é <b>15</b> e o mínimo é <b>3</b>."
+      }
+     ],
+     "exemplo": {
+      "p": "A vítima abre os olhos quando chamada (3), fala confusa (4) e obedece ordens (6). Qual o Glasgow?",
+      "passos": [
+       "Olhos: 3",
+       "Fala: 4",
+       "Movimento: 6",
+       "3 + 4 + 6",
+       "Resposta: 13"
+      ]
+     },
+     "cuidado": "Fratura feia chama atenção, mas não passa na frente de via aérea e respiração.",
+     "termos": "trauma; XABCDE; atendimento pré-hospitalar; escala de coma de Glasgow"
+    }
+   },
+   {
+    "id": "urg-5",
+    "nome": "Infarto e AVC",
+    "guia": {
+     "ideia": "Nos dois casos, cada minuto conta: tempo perdido é músculo ou cérebro perdido.",
+     "macete": "Dor no peito suspeita: <b>eletrocardiograma em até 10 minutos</b>. Suspeita de AVC: anote a <b>hora em que a pessoa foi vista bem</b> pela última vez.",
+     "passos": [
+      {
+       "t": "Infarto",
+       "x": "Uma artéria do coração entope. A dor aperta o peito e pode ir para braço, costas ou queixo, com suor e enjoo. Idosos, mulheres e pessoas com diabetes podem ter sinais <b>menos típicos</b>."
+      },
+      {
+       "t": "AVC",
+       "x": "Falta sangue em uma parte do cérebro (isquêmico) ou um vaso se rompe (hemorrágico). Peça para <b>sorrir, levantar os braços e repetir uma frase</b>."
+      },
+      {
+       "t": "O relógio",
+       "x": "Infarto: <b>eletrocardiograma em até 10 minutos</b>. AVC: hora em que foi visto bem, glicemia e <b>tomografia</b> rápida."
+      }
+     ],
+     "exemplo": {
+      "p": "Às 9h, a pessoa acorda com a boca torta. Foi dormir bem às 23h. Qual hora anotar?",
+      "passos": [
+       "Ninguém viu quando começou",
+       "Vale a última vez em que foi vista bem",
+       "Ela estava bem às 23h",
+       "Resposta: 23h, e não 9h"
+      ]
+     },
+     "cuidado": "Sintoma de AVC que some sozinho também é urgência: pode ser aviso de outro maior.",
+     "termos": "infarto agudo do miocárdio; acidente vascular cerebral; dor torácica; AVC"
+    }
+   }
+  ]
+ },
+ {
+  "id": "rdp",
+  "nome": "Redes na prática",
+  "area": "Tecnologia",
+  "topicos": [
+   {
+    "id": "rdp-1",
+    "nome": "Endereço IP e sub-redes",
+    "guia": {
+     "ideia": "O IP diz em que rede o aparelho está. A máscara mostra qual parte é a rede e qual parte é o aparelho.",
+     "macete": "Quantos aparelhos cabem: <b>2 elevado aos bits livres, menos 2</b>. Em /24 sobram 8 bits: 256 - 2 = <b>254</b>.",
+     "passos": [
+      {
+       "t": "Duas partes",
+       "x": "Em <b>192.168.1.20/24</b>, os 24 primeiros bits são a rede (192.168.1) e o resto é o aparelho (20)."
+      },
+      {
+       "t": "Fazer a conta",
+       "x": "O IP tem 32 bits. Tire a máscara: em /26 sobram <b>6 bits</b>. 2 elevado a 6 é 64. Menos 2, cabem <b>62</b> aparelhos."
+      },
+      {
+       "t": "Achar a rede",
+       "x": "Em /26 os blocos andam de <b>64 em 64</b>: 0, 64, 128 e 192. O aparelho fica no bloco em que o número dele cai."
+      }
+     ],
+     "exemplo": {
+      "p": "O IP é 192.168.1.100/26. Qual é a rede e o broadcast?",
+      "passos": [
+       "Em /26, os blocos começam em 0, 64, 128 e 192",
+       "100 fica entre 64 e 127",
+       "A rede é o começo do bloco e o broadcast é o fim",
+       "Resposta: rede 192.168.1.64 e broadcast 192.168.1.127"
+      ]
+     },
+     "cuidado": "O endereço da rede e o de broadcast não podem ser dados a um computador.",
+     "termos": "endereço IP; sub-rede; máscara de rede; CIDR"
+    }
+   },
+   {
+    "id": "rdp-2",
+    "nome": "Switches e VLAN",
+    "guia": {
+     "ideia": "O switch liga os aparelhos da rede local. A VLAN divide um switch em redes separadas, sem comprar outro.",
+     "macete": "Porta de <b>acesso</b>: uma VLAN, para o computador. Porta <b>trunk</b>: várias VLANs, entre switches, com etiqueta <b>802.1Q</b>.",
+     "passos": [
+      {
+       "t": "O que o switch faz",
+       "x": "Ele aprende qual <b>endereço MAC</b> está em cada porta e entrega só para quem precisa. Se não conhece o destino, manda para todas as portas da mesma VLAN."
+      },
+      {
+       "t": "Por que dividir",
+       "x": "Uma VLAN para visitantes, outra para o financeiro. Cada VLAN é <b>uma rede separada</b>, mesmo no mesmo switch."
+      },
+      {
+       "t": "Acesso e trunk",
+       "x": "Porta de <b>acesso</b> atende um aparelho em uma VLAN. Porta <b>trunk</b> leva várias, com a etiqueta 802.1Q."
+      }
+     ],
+     "exemplo": {
+      "p": "Dois switches têm as VLANs 10 e 20, ligados por um cabo. Só a VLAN 10 passa. O que conferir?",
+      "passos": [
+       "O cabo funciona, porque a 10 passa",
+       "As duas VLANs precisam ir pelo mesmo cabo",
+       "Isso pede porta trunk nos dois lados, com 10 e 20 permitidas",
+       "Resposta: liberar a VLAN 20 no trunk"
+      ]
+     },
+     "cuidado": "Mesma VLAN dos dois lados não basta: o trunk também precisa deixar aquela VLAN passar.",
+     "termos": "switch; VLAN; trunk; 802.1Q; endereço MAC"
+    }
+   },
+   {
+    "id": "rdp-3",
+    "nome": "Roteamento",
+    "guia": {
+     "ideia": "O roteador lê o endereço de destino e escolhe o caminho para outra rede.",
+     "macete": "Se há mais de uma rota possível, ganha a <b>mais específica</b>: /24 vence /16, e a rota padrão <b>0.0.0.0/0</b> fica por último.",
+     "passos": [
+      {
+       "t": "Dentro ou fora",
+       "x": "O aparelho compara o destino com a própria rede. Se é de dentro, entrega direto. Se é de fora, manda ao <b>gateway padrão</b>."
+      },
+      {
+       "t": "A tabela",
+       "x": "O roteador procura a rota que combina com o destino. Entre várias, vale a <b>mais específica</b>, com a máscara maior."
+      },
+      {
+       "t": "Estática ou dinâmica",
+       "x": "Rota <b>estática</b> é escrita à mão, boa para rede pequena. Na <b>dinâmica</b>, os roteadores trocam rotas, com protocolos como OSPF e BGP."
+      }
+     ],
+     "exemplo": {
+      "p": "A tabela tem 172.16.0.0/16 pela porta A, 172.16.5.0/24 pela porta B e 0.0.0.0/0 pela porta C. Por onde vai 172.16.9.7?",
+      "passos": [
+       "172.16.5.0/24 não serve, porque o destino é 172.16.9",
+       "172.16.0.0/16 serve",
+       "0.0.0.0/0 serve para tudo, mas é menos específica",
+       "Resposta: porta A"
+      ]
+     },
+     "cuidado": "O caminho de volta também precisa de rota. Muita falha de \"vai e não responde\" está na volta.",
+     "termos": "roteamento; roteador; gateway padrão; rota estática; OSPF"
+    }
+   },
+   {
+    "id": "rdp-4",
+    "nome": "Wi-Fi",
+    "guia": {
+     "ideia": "O ar é dividido por todos: sinal fraco e canal lotado deixam a rede lenta, mesmo com internet boa.",
+     "macete": "Em <b>2,4 GHz</b>, use os canais <b>1, 6 ou 11</b>, que não se misturam. <b>5 GHz</b> é mais rápido, mas alcança menos.",
+     "passos": [
+      {
+       "t": "Duas faixas",
+       "x": "<b>2,4 GHz</b> vai longe e sofre com vizinhos, micro-ondas e Bluetooth. <b>5 GHz</b> é rápida, com mais canais, e perde força nas paredes."
+      },
+      {
+       "t": "Canal",
+       "x": "Em 2,4 GHz, vizinhos no mesmo canal dividem o ar. Escolha <b>1, 6 ou 11</b>, o menos usado no local."
+      },
+      {
+       "t": "Segurança",
+       "x": "Use <b>WPA3</b> ou <b>WPA2 com AES</b>, senha longa e rede separada para visitantes. Esconder o nome da rede não protege."
+      }
+     ],
+     "exemplo": {
+      "p": "No quarto, o 5 GHz cai e o 2,4 GHz fica firme, mas lento. O que propor?",
+      "passos": [
+       "5 GHz perde força nas paredes",
+       "2,4 GHz chega, mas divide o ar com vizinhos",
+       "Falta sinal bom perto do quarto",
+       "Resposta: levar um ponto de acesso por cabo para perto do quarto"
+      ]
+     },
+     "cuidado": "Repetidor posto onde o sinal já é ruim só repete sinal ruim.",
+     "termos": "Wi-Fi; rede sem fio; WPA2; canal; ponto de acesso"
+    }
+   },
+   {
+    "id": "rdp-5",
+    "nome": "Diagnóstico de falhas",
+    "guia": {
+     "ideia": "Teste do perto para o longe. O primeiro passo que falha mostra onde está o problema.",
+     "macete": "Ordem: <b>cabo ou Wi-Fi → IP → gateway → IP de fora → nome</b>. Se o IP de fora responde e o nome não, o problema é o <b>DNS</b>.",
+     "passos": [
+      {
+       "t": "Comece perguntando",
+       "x": "É só um aparelho ou todos? Começou quando? O que mudou? Isso já corta <b>metade</b> das possibilidades."
+      },
+      {
+       "t": "Teste em ordem",
+       "x": "Veja o IP com <b>ipconfig</b> (Windows) ou <b>ip a</b> (Linux). Depois faça ping no gateway, em um IP de fora e em um nome."
+      },
+      {
+       "t": "Leia o resultado",
+       "x": "Falhou o gateway: problema <b>local</b>. Falhou só o IP de fora: roteador ou <b>provedor</b>. Falhou só o nome: <b>DNS</b>."
+      }
+     ],
+     "exemplo": {
+      "p": "Um computador está sem internet. O IP é 192.168.0.15, o gateway responde e 8.8.8.8 não. Os outros também estão sem. Onde está o problema?",
+      "passos": [
+       "IP certo: o DHCP funcionou",
+       "O gateway responde: rede local boa",
+       "IP de fora não responde, e é com todos",
+       "Resposta: do roteador para fora, no link ou no provedor"
+      ]
+     },
+     "cuidado": "Alguns servidores não respondem ping de propósito. Teste mais de um antes de concluir.",
+     "termos": "diagnóstico de rede; ping; traceroute; DNS; DHCP"
+    }
+   }
+  ]
+ },
+ {
+  "id": "mod",
+  "nome": "Arte moderna",
+  "area": "Artes",
+  "topicos": [
+   {
+    "id": "mod-1",
+    "nome": "Cubismo",
+    "guia": {
+     "ideia": "O artista mostra vários lados do mesmo objeto de uma vez, em formas geométricas.",
+     "macete": "<b>Analítico</b>: objeto quebrado em pedaços, cores apagadas. <b>Sintético</b>: formas maiores, cores e <b>colagem</b>.",
+     "passos": [
+      {
+       "t": "O problema",
+       "x": "Desde o Renascimento, o quadro mostrava a cena de <b>um só lugar</b>. O Cubismo junta frente, lado e costas na mesma imagem."
+      },
+      {
+       "t": "Fase analítica",
+       "x": "Por volta de 1909 a 1912. O objeto vira muitos <b>pedacinhos</b>, em marrom e cinza. Fica difícil reconhecer."
+      },
+      {
+       "t": "Fase sintética",
+       "x": "A partir de 1912. Menos pedaços, mais cor e <b>colagem</b> de jornal, papel e tecido."
+      }
+     ],
+     "exemplo": {
+      "p": "Uma pintura mostra um violão em muitos pedaços, quase só em marrom e cinza. Qual fase?",
+      "passos": [
+       "Muitos planos quebrados",
+       "Cores apagadas",
+       "Sem colagem nem cores fortes",
+       "Resposta: Cubismo analítico"
+      ]
+     },
+     "cuidado": "Rosto deformado não é sempre Cubismo. No Expressionismo, a deformação serve à emoção, e não aos vários ângulos.",
+     "termos": "Cubismo; Pablo Picasso; Georges Braque; arte moderna"
+    }
+   },
+   {
+    "id": "mod-2",
+    "nome": "Surrealismo",
+    "guia": {
+     "ideia": "A arte procura o sonho e o inconsciente, com cenas impossíveis ou desenho sem controle da razão.",
+     "macete": "Começa com o <b>Manifesto de 1924</b>, de André Breton, e bebe das ideias de <b>Freud</b> sobre o inconsciente.",
+     "passos": [
+      {
+       "t": "De onde vem",
+       "x": "Depois da Primeira Guerra, artistas desconfiam da razão. Em <b>1924</b>, André Breton publica o Manifesto Surrealista."
+      },
+      {
+       "t": "Dois jeitos",
+       "x": "Uns pintam <b>sonhos com detalhe realista</b>, como Dalí e Magritte. Outros deixam a mão livre, no <b>automatismo</b>, como Miró e Masson."
+      },
+      {
+       "t": "Como reconhecer",
+       "x": "Coisas comuns em lugar ou tamanho <b>impossível</b>, clima de sonho, encontros sem lógica."
+      }
+     ],
+     "exemplo": {
+      "p": "O quadro tem paisagem calma, bem desenhada, com relógios derretendo. Que movimento é e por quê?",
+      "passos": [
+       "O desenho é realista",
+       "A situação é impossível",
+       "Lembra um sonho",
+       "Resposta: Surrealismo, no caminho de Dalí"
+      ]
+     },
+     "cuidado": "Frida Kahlo costuma ser ligada ao movimento, mas dizia pintar a própria realidade, e não sonhos.",
+     "termos": "Surrealismo; Salvador Dalí; René Magritte; Joan Miró"
+    }
+   },
+   {
+    "id": "mod-3",
+    "nome": "Arte abstrata",
+    "guia": {
+     "ideia": "A obra não precisa mostrar algo do mundo: cor, linha e forma já dizem alguma coisa.",
+     "macete": "Dois caminhos: <b>lírico</b>, solto e emotivo, como <b>Kandinsky</b>; e <b>geométrico</b>, com ordem e medida, como <b>Mondrian</b>.",
+     "passos": [
+      {
+       "t": "A mudança",
+       "x": "Por volta de 1910, alguns artistas deixam de representar coisas. O assunto passa a ser <b>cor, forma, linha e ritmo</b>."
+      },
+      {
+       "t": "Lírica",
+       "x": "<b>Kandinsky</b> queria agir na emoção, como a música. Formas soltas, muito movimento."
+      },
+      {
+       "t": "Geométrica",
+       "x": "<b>Mondrian</b> busca equilíbrio com retas e cores primárias. <b>Malevich</b> chega à forma mais simples, com o Quadrado preto."
+      }
+     ],
+     "exemplo": {
+      "p": "Como descrever uma obra abstrata em uma prova?",
+      "passos": [
+       "Diga o que vê: linhas, cores e tamanhos",
+       "Diga como se organiza: solta ou em grade",
+       "Diga o efeito: agitação, calma, equilíbrio",
+       "Resposta: descrição, organização e efeito, sem procurar um objeto escondido"
+      ]
+     },
+     "cuidado": "Abstrato não é o mesmo que deformado. Se ainda dá para reconhecer a figura, a obra é figurativa.",
+     "termos": "arte abstrata; Wassily Kandinsky; Piet Mondrian; Kazimir Malevich"
+    }
+   },
+   {
+    "id": "mod-4",
+    "nome": "Pop art",
+    "guia": {
+     "ideia": "A arte traz para o museu as imagens do consumo: propaganda, quadrinhos, embalagens e celebridades.",
+     "macete": "Nasce na <b>Inglaterra</b>, nos anos 1950, e fica famosa nos <b>Estados Unidos</b>, nos anos 1960.",
+     "passos": [
+      {
+       "t": "O contexto",
+       "x": "Depois da Segunda Guerra, crescem a TV, a propaganda e o supermercado. A arte passa a usar <b>essas imagens</b>."
+      },
+      {
+       "t": "Os nomes",
+       "x": "<b>Richard Hamilton</b>, na Inglaterra, com colagens. <b>Warhol</b>, com serigrafias. <b>Lichtenstein</b>, com quadrinhos ampliados."
+      },
+      {
+       "t": "Elogio ou crítica?",
+       "x": "Fica no meio. A obra mostra o brilho do consumo e, ao repetir, deixa ver o <b>vazio</b> dele."
+      }
+     ],
+     "exemplo": {
+      "p": "Uma obra repete 50 vezes o rosto de uma atriz famosa, com cores que vão sumindo. Como ler?",
+      "passos": [
+       "O rosto vem da mídia: é tema do consumo",
+       "A repetição lembra produto em série",
+       "As cores somem: fama e pessoa se apagam",
+       "Resposta: Pop art, com reflexão sobre celebridade e consumo"
+      ]
+     },
+     "cuidado": "No Brasil, artistas dos anos 1960 usaram essa linguagem com crítica política, em plena ditadura.",
+     "termos": "Pop art; Andy Warhol; Roy Lichtenstein; cultura de massa"
+    }
+   },
+   {
+    "id": "mod-5",
+    "nome": "Performance e instalação",
+    "guia": {
+     "ideia": "Na performance, a ação do artista é a obra. Na instalação, a obra é o espaço por onde você passa.",
+     "macete": "Antes delas, <b>Duchamp</b> já perguntava o que é arte com o <b>ready-made</b>: um objeto comum apresentado como obra, como A fonte, de 1917.",
+     "passos": [
+      {
+       "t": "A pergunta de Duchamp",
+       "x": "Em 1917, <b>Duchamp</b> enviou um urinol a uma exposição e chamou de A fonte. A ideia passou a valer mais que a habilidade manual."
+      },
+      {
+       "t": "Performance",
+       "x": "A obra é uma <b>ação</b>, em um tempo e lugar. Marina Abramović, por exemplo, usa o próprio corpo e a presença."
+      },
+      {
+       "t": "Instalação e participação",
+       "x": "O espaço vira obra. No Brasil, <b>Hélio Oiticica</b> e <b>Lygia Clark</b> convidam o público a entrar, vestir e mexer."
+      }
+     ],
+     "exemplo": {
+      "p": "O museu tem uma sala com areia no chão, plantas e sons, e o público anda descalço. O que é?",
+      "passos": [
+       "A obra ocupa a sala toda",
+       "O visitante entra nela",
+       "Usa mais sentidos que a visão",
+       "Resposta: instalação, com participação do público"
+      ]
+     },
+     "cuidado": "Teatro tem personagem e texto. Na performance, o artista costuma agir como ele mesmo, e o acaso pode entrar.",
+     "termos": "performance; instalação artística; Marcel Duchamp; Hélio Oiticica; Lygia Clark"
+    }
+   }
+  ]
  }
 ]

@@ -68,7 +68,7 @@ export function criar({ porta = 8095, dados = process.platform === 'win32' ? pat
     const [rec, id, sub] = partes, m = req.method;
     if (rec === 'versao' && m === 'GET') return { versao: VERSAO, sistema: `${{ win32: 'Windows', linux: 'Linux' }[process.platform] || process.platform} ${os.release()}`, nova: id === 'nova' ? await novidade() : null };
     if (rec === 'noticias' && m === 'GET') return noticias(id, sub);
-    if (rec === 'achar' && m === 'GET') { if (id !== 'video' && id !== 'pagina' && !Object.hasOwn(MATERIAL, id)) throw erro(404, 'Fonte desconhecida'); try { return await responder(id, sub); } catch { throw erro(502, 'Sem conexão com esta fonte agora'); } }
+    if (rec === 'achar' && m === 'GET') { if (!['video', 'pagina', 'termos'].includes(id) && !Object.hasOwn(MATERIAL, id)) throw erro(404, 'Fonte desconhecida'); try { return await responder(id, sub); } catch { throw erro(502, 'Sem conexão com esta fonte agora'); } }
     if (rec === 'perfis' && m === 'GET') return fs.readdirSync(pasta).filter((n) => /^[a-f0-9]{12}\.json$/.test(n)).flatMap((n) => { try { const x = ler(n.slice(0, -5)); return [{ id: x.id, nome: x.nome, temSenha: !!x.senha }]; } catch { return []; } }).sort((a, b) => a.nome.localeCompare(b.nome));
     if (rec === 'perfis' && m === 'POST') { const { senha, temSenha, ...x } = await corpo(req); conferir(x); x.id = randomBytes(6).toString('hex'); x.versao = 1; gravar(x); return { chave: abrir(x.id), perfil: publico(x) }; }
     if (rec === 'entrar' && m === 'POST') {

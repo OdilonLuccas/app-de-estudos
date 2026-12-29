@@ -30,5 +30,11 @@ export async function pagina(site, titulo) {
   const j = await pegar(`https://pt.${site}.org/w/api.php?action=query&format=json&origin=*&prop=extracts%7Clinks%7Cinfo&inprop=url&explaintext=1&exsectionformat=wiki&plnamespace=0&pllimit=500&redirects=1&titles=${e(t)}`), p = Object.values(j.query?.pages || {})[0];
   if (!p?.extract) throw new Error('sem texto'); const n = { t: p.title, texto: p.extract.slice(0, 200000), links: (p.links || []).map((x) => x.title), u: p.fullurl, autor: site === 'wikipedia' ? 'Wikipédia' : 'Wikilivros', site, em: Date.now() }; guardado.set(k, n); return n;
 }
+// O começo do verbete de até 20 termos, em um pedido só. Vira as definições das questões. Páginas de "outros significados" ficam de fora.
+export async function termos(lista) {
+  const l = [...new Set(String(lista || '').split('|').map((x) => x.trim().slice(0, 80)).filter(Boolean))].slice(0, 20), k = 'termos:' + l.join('|'), g = guardado.get(k); if (g) return g; if (!l.length) return { itens: [] };
+  const j = await pegar(`https://pt.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=extracts%7Cpageprops&ppprop=disambiguation&exintro=1&explaintext=1&exlimit=20&redirects=1&titles=${e(l.join('|'))}`);
+  const n = { itens: Object.values(j.query?.pages || {}).filter((p) => p.extract && !p.pageprops).map((p) => ({ t: p.title, x: p.extract.slice(0, 900) })), em: Date.now() }; guardado.set(k, n); return n;
+}
 // As respostas de api/achar, iguais no servidor e na versão do navegador.
-export const responder = (id, sub) => { if (id === 'video') return video(sub); if (id === 'pagina') { const [s, ...t] = String(sub).split(':'); return pagina(s, t.join(':')); } return achar(id, sub); };
+export const responder = (id, sub) => { if (id === 'video') return video(sub); if (id === 'termos') return termos(sub); if (id === 'pagina') { const [s, ...t] = String(sub).split(':'); return pagina(s, t.join(':')); } return achar(id, sub); };

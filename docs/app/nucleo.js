@@ -430,7 +430,9 @@ export function serveDireto(pagina, assunto, contexto = '') {
   const { a } = partes(assunto), p = palavras(a).map(raiz), t = palavras(pagina.t), x = palavras(pagina.texto.slice(0, 6000)), c = [...new Set(palavras(contexto).filter((y) => !GENERICAS.has(y)).map(raiz))].filter((y) => !p.includes(y));
   if (!p.length || /desambigua|pode referir-se a|pode se referir a/i.test(pagina.texto.slice(0, 400)) || !p.some((y) => [...t, ...x.slice(0, 60)].some((z) => z.startsWith(y)))) return false;
   // Nome próprio do assunto, sem outros significados: "Bioquímica" e "Processo penal" servem mesmo sem citar o contexto.
-  if (t.map(raiz).join() === p.join() && (p.length > 1 || a.length >= 8) && !/outros significados/i.test(pagina.texto.slice(0, 300))) return true;
+  // Nome de uma palavra só precisa ao menos citar a área em algum lugar: "Agrupamento" de dados não é o militar.
+  const cita = () => !c.length || palavras(pagina.texto).some((z) => c.some((y) => z.startsWith(y)));
+  if (t.map(raiz).join() === p.join() && (p.length > 1 || (a.length >= 8 && cita())) && !/outros significados/i.test(pagina.texto.slice(0, 300))) return true;
   return !c.length || c.some((y) => x.filter((z) => z.startsWith(y)).length >= 2);
 }
 // O texto achado pela pesquisa é da mesma área? "Classificação de risco" de enfermagem não é a de crédito.

@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { indice, dentro, enviar, MIDIA, duracao } from './biblioteca.mjs';
 import { abrirCelular } from './celular.mjs';
 import { abrirTextos } from './textos.mjs';
-import { achar, video, FONTES as MATERIAL } from './achar.mjs';
+import { responder, FONTES as MATERIAL } from './web/fontes.js';
 import { juntar } from './web/nucleo.js';
 const scrypt = promisify(sc), AQUI = path.dirname(fileURLToPath(import.meta.url));
 const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.webp': 'image/webp', '.mjs': 'text/javascript; charset=utf-8', '.bcmap': 'application/octet-stream', '.pfb': 'application/octet-stream', '.ttf': 'font/ttf' };
@@ -68,7 +68,7 @@ export function criar({ porta = 8095, dados = process.platform === 'win32' ? pat
     const [rec, id, sub] = partes, m = req.method;
     if (rec === 'versao' && m === 'GET') return { versao: VERSAO, sistema: `${{ win32: 'Windows', linux: 'Linux' }[process.platform] || process.platform} ${os.release()}`, nova: id === 'nova' ? await novidade() : null };
     if (rec === 'noticias' && m === 'GET') return noticias(id, sub);
-    if (rec === 'achar' && m === 'GET') { if (id !== 'video' && !Object.hasOwn(MATERIAL, id)) throw erro(404, 'Fonte desconhecida'); try { return await (id === 'video' ? video(sub) : achar(id, sub)); } catch { throw erro(502, 'Sem conexão com esta fonte agora'); } }
+    if (rec === 'achar' && m === 'GET') { if (id !== 'video' && id !== 'pagina' && !Object.hasOwn(MATERIAL, id)) throw erro(404, 'Fonte desconhecida'); try { return await responder(id, sub); } catch { throw erro(502, 'Sem conexão com esta fonte agora'); } }
     if (rec === 'perfis' && m === 'GET') return fs.readdirSync(pasta).filter((n) => /^[a-f0-9]{12}\.json$/.test(n)).flatMap((n) => { try { const x = ler(n.slice(0, -5)); return [{ id: x.id, nome: x.nome, temSenha: !!x.senha }]; } catch { return []; } }).sort((a, b) => a.nome.localeCompare(b.nome));
     if (rec === 'perfis' && m === 'POST') { const { senha, temSenha, ...x } = await corpo(req); conferir(x); x.id = randomBytes(6).toString('hex'); x.versao = 1; gravar(x); return { chave: abrir(x.id), perfil: publico(x) }; }
     if (rec === 'entrar' && m === 'POST') {

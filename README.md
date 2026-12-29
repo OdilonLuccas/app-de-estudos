@@ -1,6 +1,7 @@
 <p align="center"><img src="docs/midia/capa.png" alt="App de estudos: abra, veja uma tarefa e comece" width="100%"></p>
 
 <p align="center">
+<a href="https://odilonluccas.github.io/app-de-estudos/app/"><b>Usar agora no navegador</b></a> ·
 <a href="https://odilonluccas.github.io/app-de-estudos/"><b>Ver a apresentação</b></a> ·
 <a href="https://github.com/OdilonLuccas/app-de-estudos/releases/latest"><b>Baixar</b></a> ·
 <a href="#como-instalar"><b>Instalar</b></a> ·
@@ -11,7 +12,8 @@
 
 Foi feito para quem trabalha, faz plantão, chega cansado ou se perde em listas enormes. Se um dia não deu, o plano se refaz sozinho e nada vira dívida.
 
-- **Funciona sem internet.** Só as notícias, a busca de materiais e o aviso de versão nova usam a rede.
+- **Abre em qualquer aparelho.** Celular, tablet ou computador, direto no navegador e sem instalar.
+- **Funciona sem internet.** A rede só entra para montar aulas novas, achar materiais, ver notícias e avisar de versão nova.
 - **Sem conta, sem anúncio e sem mensalidade.** Os dados ficam no seu computador.
 - **Serve para qualquer área.** Concurso, ENEM, faculdade, enfermagem, arte, programação, violão ou o que você escrever.
 
@@ -32,6 +34,14 @@ Cada aula relembra o que você viu antes, explica em passos curtos, resolve um e
 ![Aula guiada, do aquecimento às questões](docs/midia/aula-guiada.gif)
 
 São **83 aulas guiadas**, com 467 questões e 147 cartões de revisão.
+
+## Não tem aula pronta? Ele monta
+
+Escreva qualquer assunto. O app busca um texto aberto na Wikipédia ou no Wikilivros e o transforma em **lista de assuntos, aula guiada, questões e cartões**. Você lê antes de usar, e depois tudo funciona sem internet.
+
+![Astronomia vira uma lista de assuntos e uma aula com questões](docs/midia/montar-aula.gif)
+
+Ele usa só frases do próprio texto, com a fonte sempre indicada. Não usa inteligência artificial, então nada é inventado, mas ninguém revisa: confira antes de usar em prova ou trabalho.
 
 ## Encontre vídeos, áudios e textos
 
@@ -75,6 +85,8 @@ O domínio vem das suas respostas, e não do que foi marcado como lido.
 
 ## Como instalar
 
+**Sem instalar:** abra [o app no navegador](https://odilonluccas.github.io/app-de-estudos/app/). No celular, use a opção **Adicionar à tela inicial**. Os dados ficam só naquele navegador, então guarde uma cópia de vez em quando em Perfil. Esta versão não tem a Biblioteca de PDFs nem as notícias.
+
 **Linux** (precisa de [Node.js](https://nodejs.org) 20 ou mais novo e de Chrome, Chromium ou Edge):
 
 ```bash
@@ -100,7 +112,7 @@ Abra `http://localhost:8095`. Na Biblioteca, os seus arquivos aparecem em `/mate
 | Linux | Testado e em uso (Debian 13) |
 | Windows | Instalador testado do começo ao fim em Windows, a cada mudança |
 | Docker | Testado no Linux |
-| Android | Versão antiga no código, ainda não publicada |
+| Navegador | Testado no Chrome, no tamanho de celular e de computador. Em iPhone, ainda não |
 
 ## Antes de confiar no conteúdo
 

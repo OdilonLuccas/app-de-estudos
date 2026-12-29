@@ -1,0 +1,3118 @@
+[
+ {
+  "id": "mat",
+  "nome": "Matemática básica",
+  "area": "Base para tudo",
+  "topicos": [
+   {
+    "id": "mat-1",
+    "nome": "As 4 operações e a ordem das contas",
+    "guia": {
+     "ideia": "As 4 operações são somar, subtrair, multiplicar e dividir. Quando aparecem juntas, existe uma ordem certa. Fora da ordem, o resultado sai errado.",
+     "macete": "<b>Par-Mult-Soma:</b> 1º Parênteses → 2º Multiplicação e divisão (da esquerda para a direita) → 3º Soma e subtração.",
+     "ex": "<b>5 + 2 × (8 − 3)</b><br>1. Parênteses: 8 − 3 = 5 → 5 + 2 × 5<br>2. Multiplicação: 2 × 5 = 10 → 5 + 10<br>3. Soma: <b>15</b>",
+     "exs": [
+      "10 + 4 × 2",
+      "(6 + 2) × 3",
+      "20 − 15 ÷ 3"
+     ],
+     "resp": [
+      "<b>18</b> (4 × 2 = 8; 10 + 8)",
+      "<b>24</b> (6 + 2 = 8; 8 × 3)",
+      "<b>15</b> (15 ÷ 3 = 5; 20 − 5)"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "As 4 operações são somar, subtrair, multiplicar e dividir. Quando aparecem juntas, existe uma ordem certa. Fora da ordem, o resultado sai errado."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Par-Mult-Soma:</b> 1º Parênteses → 2º Multiplicação e divisão (da esquerda para a direita) → 3º Soma e subtração."
+      }
+     ],
+     "exemplo": {
+      "p": "<b>5 + 2 × (8 − 3)</b>",
+      "passos": [
+       "1. Parênteses: 8 − 3 = 5 → 5 + 2 × 5",
+       "2. Multiplicação: 2 × 5 = 10 → 5 + 10",
+       "3. Soma: <b>15</b>"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-2",
+    "nome": "Frações",
+    "guia": {
+     "ideia": "Fração é um inteiro dividido em partes iguais. O número de <b>baixo</b> diz em quantas partes foi dividido. O de <b>cima</b> diz quantas partes você pegou.",
+     "macete": "<b>Vezes:</b> multiplica reto (cima com cima, baixo com baixo). <b>Dividir:</b> mantém a primeira, vira a segunda de cabeça para baixo e multiplica.",
+     "ex": "<b>2/5 × 3/4</b><br>1. Cima: 2 × 3 = 6<br>2. Baixo: 5 × 4 = 20<br>3. 6/20, simplificando por 2: <b>3/10</b>",
+     "exs": [
+      "Uma pizza tem 8 fatias. Você comeu 3. Que fração comeu?",
+      "1/7 + 4/7",
+      "1/3 × 2/5"
+     ],
+     "resp": [
+      "<b>3/8</b>",
+      "<b>5/7</b> (baixo igual: soma só os de cima)",
+      "<b>2/15</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Fração é um inteiro dividido em partes iguais. O número de <b>baixo</b> diz em quantas partes foi dividido. O de <b>cima</b> diz quantas partes você pegou."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Vezes:</b> multiplica reto (cima com cima, baixo com baixo). <b>Dividir:</b> mantém a primeira, vira a segunda de cabeça para baixo e multiplica."
+      }
+     ],
+     "exemplo": {
+      "p": "<b>2/5 × 3/4</b>",
+      "passos": [
+       "1. Cima: 2 × 3 = 6",
+       "2. Baixo: 5 × 4 = 20",
+       "3. 6/20, simplificando por 2: <b>3/10</b>"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-3",
+    "nome": "Números decimais",
+    "guia": {
+     "ideia": "Decimal é o número com vírgula, como no dinheiro: reais e centavos. Para somar ou subtrair, a vírgula fica embaixo da vírgula.",
+     "macete": "<b>Caixa do mercado:</b> pense em dinheiro e alinhe vírgula embaixo de vírgula.",
+     "ex": "<b>12,50 + 3,45</b><br>1. Arme com as vírgulas alinhadas<br>2. Centavos: 50 + 45 = 95; reais: 12 + 3 = 15<br>3. <b>15,95</b>",
+     "exs": [
+      "5,20 + 2,30",
+      "10,00 − 4,50",
+      "Escreva 5/100 com vírgula"
+     ],
+     "resp": [
+      "<b>7,50</b>",
+      "<b>5,50</b>",
+      "<b>0,05</b> (dividir por 100 anda a vírgula 2 casas para a esquerda)"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Decimal é o número com vírgula, como no dinheiro: reais e centavos. Para somar ou subtrair, a vírgula fica embaixo da vírgula."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Caixa do mercado:</b> pense em dinheiro e alinhe vírgula embaixo de vírgula."
+      }
+     ],
+     "exemplo": {
+      "p": "<b>12,50 + 3,45</b>",
+      "passos": [
+       "1. Arme com as vírgulas alinhadas",
+       "2. Centavos: 50 + 45 = 95; reais: 12 + 3 = 15",
+       "3. <b>15,95</b>"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-4",
+    "nome": "Porcentagem",
+    "guia": {
+     "ideia": "Porcentagem é uma parte de 100. 30% quer dizer 30 de cada 100. Para calcular, transforme em decimal e multiplique.",
+     "macete": "30% = 0,30 e multiplica. <b>Atalhos:</b> 10% = divide por 10 · 50% = metade · 25% = divide por 4 · 5% = metade dos 10%.",
+     "ex": "<b>30% de 90</b><br>1. 30% = 0,3<br>2. 0,3 × 90<br>3. <b>27</b>",
+     "exs": [
+      "10% de 50",
+      "50% de 80",
+      "Produto de R$ 100 com 20% de desconto: quanto é o desconto?"
+     ],
+     "resp": [
+      "<b>5</b>",
+      "<b>40</b>",
+      "<b>R$ 20</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Porcentagem é uma parte de 100. 30% quer dizer 30 de cada 100. Para calcular, transforme em decimal e multiplique."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "30% = 0,30 e multiplica. <b>Atalhos:</b> 10% = divide por 10 · 50% = metade · 25% = divide por 4 · 5% = metade dos 10%."
+      }
+     ],
+     "exemplo": {
+      "p": "<b>30% de 90</b>",
+      "passos": [
+       "1. 30% = 0,3",
+       "2. 0,3 × 90",
+       "3. <b>27</b>"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-5",
+    "nome": "Razão, proporção e regra de três simples",
+    "guia": {
+     "ideia": "Razão é comparar dois números dividindo um pelo outro. Proporção é quando duas razões são iguais. A regra de três acha um quarto valor a partir de três conhecidos.",
+     "macete": "Um aumenta e o outro também? <b>Direta</b>: multiplique em X. Um aumenta e o outro diminui? <b>Inversa</b>: cuidado!",
+     "ex": "<b>1 bolo usa 300 g de chocolate. E 5 bolos?</b><br>1. Bolos 1 → 5 · Chocolate 300 → x<br>2. Direta: 1 × x = 5 × 300<br>3. <b>1.500 g</b>",
+     "exs": [
+      "Razão entre 40 e 20",
+      "2 canetas custam R$ 6. Quanto custam 4?",
+      "Viagem de 3 h a 80 km/h. A 120 km/h, o tempo aumenta ou diminui?"
+     ],
+     "resp": [
+      "<b>2</b>",
+      "<b>R$ 12</b>",
+      "<b>Diminui</b> (inversa)"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Razão é comparar dois números dividindo um pelo outro. Proporção é quando duas razões são iguais. A regra de três acha um quarto valor a partir de três conhecidos."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "Um aumenta e o outro também? <b>Direta</b>: multiplique em X. Um aumenta e o outro diminui? <b>Inversa</b>: cuidado!"
+      }
+     ],
+     "exemplo": {
+      "p": "<b>1 bolo usa 300 g de chocolate. E 5 bolos?</b>",
+      "passos": [
+       "1. Bolos 1 → 5 · Chocolate 300 → x",
+       "2. Direta: 1 × x = 5 × 300",
+       "3. <b>1.500 g</b>"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-6",
+    "nome": "Equação do 1º grau e problemas",
+    "guia": {
+     "ideia": "Equação é uma igualdade com um número escondido, o x. Resolver é descobrir o x. Para isso, deixe o x sozinho de um lado.",
+     "macete": "<b>Trocou de lado, troca a conta:</b> somando passa subtraindo; subtraindo passa somando; multiplicando passa dividindo.",
+     "ex": "<b>8x − 3 = 5</b><br>1. −3 passa somando: 8x = 8<br>2. 8 passa dividindo: x = 8 ÷ 8<br>3. <b>x = 1</b>",
+     "exs": [
+      "x − 3 = 9",
+      "2x = 10",
+      "Natália tem o triplo da idade de Ana (3x) e tem 12 anos. Idade de Ana?"
+     ],
+     "resp": [
+      "<b>x = 12</b>",
+      "<b>x = 5</b>",
+      "<b>4 anos</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Equação é uma igualdade com um número escondido, o x. Resolver é descobrir o x. Para isso, deixe o x sozinho de um lado."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Trocou de lado, troca a conta:</b> somando passa subtraindo; subtraindo passa somando; multiplicando passa dividindo."
+      }
+     ],
+     "exemplo": {
+      "p": "<b>8x − 3 = 5</b>",
+      "passos": [
+       "1. −3 passa somando: 8x = 8",
+       "2. 8 passa dividindo: x = 8 ÷ 8",
+       "3. <b>x = 1</b>"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-7",
+    "nome": "MMC e MDC",
+    "guia": {
+     "ideia": "MMC é o <b>menor</b> número que está na tabuada dos dois. MDC é o <b>maior</b> número que divide os dois sem sobrar. Dá para achar os dois juntos dividindo por primos (2, 3, 5, 7...).",
+     "macete": "MMC = multiplica <b>todos</b> os primos usados. MDC = só os que dividiram <b>os dois ao mesmo tempo</b>.",
+     "ex": "<b>10 e 20</b><br>10, 20 ÷ <b>2</b> → 5, 10<br>5, 10 ÷ 2 → 5, 5<br>5, 5 ÷ <b>5</b> → 1, 1<br>MMC = 2×2×5 = <b>20</b> · MDC = 2×5 = <b>10</b>",
+     "exs": [
+      "MMC de 2 e 4",
+      "MDC de 10 e 15",
+      "Multiplicando todos os primos de 40 e 60 deu 120. É MMC ou MDC?"
+     ],
+     "resp": [
+      "<b>4</b>",
+      "<b>5</b>",
+      "<b>MMC</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "MMC é o <b>menor</b> número que está na tabuada dos dois. MDC é o <b>maior</b> número que divide os dois sem sobrar. Dá para achar os dois juntos dividindo por primos (2, 3, 5, 7...)."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "MMC = multiplica <b>todos</b> os primos usados. MDC = só os que dividiram <b>os dois ao mesmo tempo</b>."
+      }
+     ],
+     "exemplo": {
+      "p": "<b>10 e 20</b>",
+      "passos": [
+       "10, 20 ÷ <b>2</b> → 5, 10",
+       "5, 10 ÷ 2 → 5, 5",
+       "5, 5 ÷ <b>5</b> → 1, 1",
+       "MMC = 2×2×5 = <b>20</b> · MDC = 2×5 = <b>10</b>"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-8",
+    "nome": "Regra de três composta e unidades de medida",
+    "guia": {
+     "ideia": "Regra de três composta é a mesma ideia com 3 ou mais coisas. Antes da conta, veja se cada uma é direta ou inversa. A inversa você vira de cabeça para baixo.",
+     "macete": "<b>Decore:</b> 1 h = 60 min · 1 min = 60 s · 1 kg = 1.000 g · 1 km = 1.000 m · 1 L = 1.000 mL.",
+     "ex": "<b>6 h/dia leio 8 livros em 7 dias. Em 4 dias, quantas h/dia?</b><br>1. Horas 6 → x · Dias 7 → 4<br>2. Menos dias, mais horas: inversa → 6/x = 4/7<br>3. 4x = 42 → <b>10,5 h</b>",
+     "exs": [
+      "Minutos em 2 horas",
+      "Gramas em 1 kg",
+      "Menos dias para o mesmo trabalho: horas por dia aumentam ou diminuem?"
+     ],
+     "resp": [
+      "<b>120</b>",
+      "<b>1.000</b>",
+      "<b>Aumentam</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Regra de três composta é a mesma ideia com 3 ou mais coisas. Antes da conta, veja se cada uma é direta ou inversa. A inversa você vira de cabeça para baixo."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Decore:</b> 1 h = 60 min · 1 min = 60 s · 1 kg = 1.000 g · 1 km = 1.000 m · 1 L = 1.000 mL."
+      }
+     ],
+     "exemplo": {
+      "p": "<b>6 h/dia leio 8 livros em 7 dias. Em 4 dias, quantas h/dia?</b>",
+      "passos": [
+       "1. Horas 6 → x · Dias 7 → 4",
+       "2. Menos dias, mais horas: inversa → 6/x = 4/7",
+       "3. 4x = 42 → <b>10,5 h</b>"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-9",
+    "nome": "Juros simples",
+    "guia": {
+     "ideia": "Juros é o valor a mais sobre um dinheiro. Capital (C) é o valor inicial, taxa (i) a porcentagem, tempo (t) a duração. Montante é capital + juros.",
+     "macete": "<b>JCIT:</b> J = C × i × t. Taxa em decimal (4% = 0,04) e tempo na mesma unidade da taxa.",
+     "ex": "<b>R$ 500 a 4% ao mês por 3 meses</b><br>1. C = 500 · i = 0,04 · t = 3<br>2. J = 500 × 0,04 × 3<br>3. <b>R$ 60</b> (montante R$ 560)",
+     "exs": [
+      "Investi R$ 100 e ganhei R$ 10. Montante?",
+      "5% em decimal",
+      "Juros de R$ 200 a 2% ao mês por 1 mês"
+     ],
+     "resp": [
+      "<b>R$ 110</b>",
+      "<b>0,05</b>",
+      "<b>R$ 4</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Juros é o valor a mais sobre um dinheiro. Capital (C) é o valor inicial, taxa (i) a porcentagem, tempo (t) a duração. Montante é capital + juros."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>JCIT:</b> J = C × i × t. Taxa em decimal (4% = 0,04) e tempo na mesma unidade da taxa."
+      }
+     ],
+     "exemplo": {
+      "p": "<b>R$ 500 a 4% ao mês por 3 meses</b>",
+      "passos": [
+       "1. C = 500 · i = 0,04 · t = 3",
+       "2. J = 500 × 0,04 × 3",
+       "3. <b>R$ 60</b> (montante R$ 560)"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-10",
+    "nome": "Lógica: \"e\", \"ou\", \"se... então\"",
+    "guia": {
+     "ideia": "Proposição é uma frase que só pode ser verdadeira (V) ou falsa (F). Frases se juntam com \"e\", \"ou\" e \"se... então\". O resultado depende de cada parte.",
+     "macete": "<b>E</b>: só V se tudo for V. <b>OU</b>: V se pelo menos uma for V. <b>SE... ENTÃO</b>: só F quando 1ª V e 2ª F (\"Vera Fischer\").",
+     "ex": "<b>\"O Brasil está na América do Sul e a Terra é plana\"</b><br>1ª: V · 2ª: F<br>\"E\" precisa de tudo V → <b>Falsa</b>",
+     "exs": [
+      "\"O Brasil está na América do Sul OU a Terra é plana\": V ou F?",
+      "Para uma frase com \"e\" ser V, quantas partes precisam ser V?",
+      "\"Se P, então Q\" só é falsa quando P é ___ e Q é ___"
+     ],
+     "resp": [
+      "<b>Verdadeira</b>",
+      "<b>Todas</b>",
+      "<b>V</b> e <b>F</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Proposição é uma frase que só pode ser verdadeira (V) ou falsa (F). Frases se juntam com \"e\", \"ou\" e \"se... então\". O resultado depende de cada parte."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>E</b>: só V se tudo for V. <b>OU</b>: V se pelo menos uma for V. <b>SE... ENTÃO</b>: só F quando 1ª V e 2ª F (\"Vera Fischer\")."
+      }
+     ],
+     "exemplo": {
+      "p": "<b>\"O Brasil está na América do Sul e a Terra é plana\"</b>",
+      "passos": [
+       "1ª: V · 2ª: F",
+       "\"E\" precisa de tudo V → <b>Falsa</b>"
+      ]
+     }
+    }
+   },
+   {
+    "id": "mat-11",
+    "nome": "Revisão: questões misturadas",
+    "guia": null
+   },
+   {
+    "id": "mat-12",
+    "nome": "Mini-simulado de 20 questões",
+    "guia": null
+   }
+  ]
+ },
+ {
+  "id": "por",
+  "nome": "Português e leitura",
+  "area": "Base para tudo",
+  "topicos": [
+   {
+    "id": "por-1",
+    "nome": "Ideia principal de um parágrafo",
+    "guia": {
+     "ideia": "A ideia principal é a mensagem mais importante do parágrafo. Em prova, quase sempre está na primeira frase. As outras frases explicam ou dão exemplos.",
+     "macete": "<b>Primeira frase:</b> leia, pare um segundo e pergunte \"este trecho fala sobre o quê?\".",
+     "ex": "❌ Achar que um detalhe do meio é o assunto principal.<br>✅ Achar o assunto que resume e liga todas as frases.",
+     "exs": [
+      "\"A prática regular de atividades físicas melhora a saúde do coração e reduz o estresse. Além disso, quem se exercita dorme melhor. Médicos recomendam 30 min de caminhada.\" Ideia principal: (a) caminhada é a única atividade; (b) exercício regular traz vários benefícios; (c) o sono é o mais importante",
+      "Onde costuma ficar a ideia principal? (a) 1ª frase; (b) última palavra; (c) nos exemplos",
+      "Para achar a ideia principal: (a) decorar números; (b) dizer em 1 frase sobre o que fala; (c) ler só o final"
+     ],
+     "resp": [
+      "<b>B</b>",
+      "<b>A</b>",
+      "<b>B</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "A ideia principal é a mensagem mais importante do parágrafo. Em prova, quase sempre está na primeira frase. As outras frases explicam ou dão exemplos."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Primeira frase:</b> leia, pare um segundo e pergunte \"este trecho fala sobre o quê?\"."
+      }
+     ],
+     "exemplo": {
+      "p": "❌ Achar que um detalhe do meio é o assunto principal.",
+      "passos": [
+       "✅ Achar o assunto que resume e liga todas as frases."
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-2",
+    "nome": "Substantivo, adjetivo e verbo",
+    "guia": {
+     "ideia": "Substantivo dá nome (pessoa, coisa, lugar, sentimento). Adjetivo dá uma característica ao substantivo. Verbo indica ação ou estado.",
+     "macete": "O quê/quem? → <b>substantivo</b> (o aluno). Como é? → <b>adjetivo</b> (atento). O que faz? → <b>verbo</b> (estuda).",
+     "ex": "❌ Em \"O candidato rápido correu\", dizer que \"correu\" é adjetivo.<br>✅ candidato = substantivo · rápido = adjetivo · correu = verbo.",
+     "exs": [
+      "Em \"O guarda atencioso ajudou o pedestre\", \"guarda\" é: (a) verbo; (b) substantivo; (c) adjetivo",
+      "Onde a palavra em destaque é adjetivo? (a) O aluno ESTUDOU; (b) O livro ANTIGO; (c) A CIDADE recebeu",
+      "Qual indica ação? (a) felicidade; (b) azul; (c) escrever"
+     ],
+     "resp": [
+      "<b>B</b>",
+      "<b>B</b>",
+      "<b>C</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Substantivo dá nome (pessoa, coisa, lugar, sentimento). Adjetivo dá uma característica ao substantivo. Verbo indica ação ou estado."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "O quê/quem? → <b>substantivo</b> (o aluno). Como é? → <b>adjetivo</b> (atento). O que faz? → <b>verbo</b> (estuda)."
+      }
+     ],
+     "exemplo": {
+      "p": "❌ Em \"O candidato rápido correu\", dizer que \"correu\" é adjetivo.",
+      "passos": [
+       "✅ candidato = substantivo · rápido = adjetivo · correu = verbo."
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-3",
+    "nome": "O que o texto diz × o que eu acho",
+    "guia": {
+     "ideia": "Compreender é achar o que está escrito. Interpretar é tirar uma conclusão a partir do texto. Nunca marque pela sua opinião ou pelo que sabe de fora.",
+     "macete": "\"Segundo o texto\" = está escrito. \"Conclui-se\" = dedução, mas precisa de uma frase do texto que prove.",
+     "ex": "❌ Marcar porque é verdade na vida real, sem o texto falar disso.<br>✅ Marcar a alternativa que tem um trecho do texto provando.",
+     "exs": [
+      "\"De acordo com o texto\" pede: (a) sua opinião; (b) informação escrita no texto; (c) o que viu no jornal",
+      "\"O atendimento funciona das 8h às 14h.\" Entende-se: (a) trabalham mal à tarde; (b) não há atendimento às 15h; (c) o público prefere ir cedo",
+      "Erro mais comum: (a) usar opinião que não está no texto; (b) ler a pergunta antes; (c) sublinhar palavras"
+     ],
+     "resp": [
+      "<b>B</b>",
+      "<b>B</b>",
+      "<b>A</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Compreender é achar o que está escrito. Interpretar é tirar uma conclusão a partir do texto. Nunca marque pela sua opinião ou pelo que sabe de fora."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "\"Segundo o texto\" = está escrito. \"Conclui-se\" = dedução, mas precisa de uma frase do texto que prove."
+      }
+     ],
+     "exemplo": {
+      "p": "❌ Marcar porque é verdade na vida real, sem o texto falar disso.",
+      "passos": [
+       "✅ Marcar a alternativa que tem um trecho do texto provando."
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-4",
+    "nome": "Ortografia, acentuação e os porquês",
+    "guia": {
+     "ideia": "Ortografia são as regras de escrita. Toda palavra com a sílaba forte na antepenúltima tem acento (lâmpada, médico). Cada porquê tem seu lugar.",
+     "macete": "<b>Por que</b> = pergunta · <b>Porque</b> = resposta (pois) · <b>Por quê</b> = fim de pergunta · <b>O porquê</b> = o motivo.",
+     "ex": "❌ \"Porque você faltou?\"<br>✅ \"Por que você faltou?\" / \"Faltei porque estava doente.\"",
+     "exs": [
+      "Qual sempre leva acento? (a) lâmpada; (b) café; (c) caju",
+      "Qual está certa? (a) Não fui porque choveu; (b) Porque você não atendeu?; (c) Está sério porque?",
+      "\"Quero entender o ___ da confusão\": (a) por que; (b) porquê; (c) por quê"
+     ],
+     "resp": [
+      "<b>A</b>",
+      "<b>A</b>",
+      "<b>B</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Ortografia são as regras de escrita. Toda palavra com a sílaba forte na antepenúltima tem acento (lâmpada, médico). Cada porquê tem seu lugar."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Por que</b> = pergunta · <b>Porque</b> = resposta (pois) · <b>Por quê</b> = fim de pergunta · <b>O porquê</b> = o motivo."
+      }
+     ],
+     "exemplo": {
+      "p": "❌ \"Porque você faltou?\"",
+      "passos": [
+       "✅ \"Por que você faltou?\" / \"Faltei porque estava doente.\""
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-5",
+    "nome": "Vírgula",
+    "guia": {
+     "ideia": "A vírgula separa partes da frase. Nunca separe quem faz a ação (sujeito) da ação (verbo). Use em listas, explicações e quando chama alguém.",
+     "macete": "<b>Quem faz a ação não fica separado da ação.</b>",
+     "ex": "❌ \"O fiscal do concurso, entregou os cadernos.\"<br>✅ \"O fiscal do concurso entregou os cadernos.\" / \"João, o fiscal, entregou.\"",
+     "exs": [
+      "Qual está certa? (a) O funcionário público, assinou; (b) O funcionário público assinou; (c) O funcionário, público assinou",
+      "Onde a vírgula isola um chamado? (a) Maria, venha cá; (b) caneta, lápis e borracha; (c) Brasília, capital do Brasil, é...",
+      "É proibido separar com vírgula: (a) itens de lista; (b) sujeito e verbo; (c) local e data"
+     ],
+     "resp": [
+      "<b>B</b>",
+      "<b>A</b>",
+      "<b>B</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "A vírgula separa partes da frase. Nunca separe quem faz a ação (sujeito) da ação (verbo). Use em listas, explicações e quando chama alguém."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Quem faz a ação não fica separado da ação.</b>"
+      }
+     ],
+     "exemplo": {
+      "p": "❌ \"O fiscal do concurso, entregou os cadernos.\"",
+      "passos": [
+       "✅ \"O fiscal do concurso entregou os cadernos.\" / \"João, o fiscal, entregou.\""
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-6",
+    "nome": "Concordância verbal",
+    "guia": {
+     "ideia": "O verbo acompanha o sujeito: singular com singular, plural com plural. \"Haver\" (existir) e \"fazer\" (tempo) ficam sempre no singular.",
+     "macete": "<b>Houve</b> acertos · <b>Faz</b> três anos. Sem plural!",
+     "ex": "❌ \"Houveram aprovados.\" / \"Fazem dois anos.\"<br>✅ \"Houve aprovados.\" / \"Faz dois anos.\"",
+     "exs": [
+      "(a) Os candidatos fez; (b) Os candidatos fizeram; (c) O candidato fizeram",
+      "\"___ muitos recursos\": (a) Houve; (b) Houveram; (c) Haviam",
+      "(a) Fazem cinco meses; (b) Faz cinco meses; (c) Fizeram cinco meses"
+     ],
+     "resp": [
+      "<b>B</b>",
+      "<b>A</b>",
+      "<b>B</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "O verbo acompanha o sujeito: singular com singular, plural com plural. \"Haver\" (existir) e \"fazer\" (tempo) ficam sempre no singular."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Houve</b> acertos · <b>Faz</b> três anos. Sem plural!"
+      }
+     ],
+     "exemplo": {
+      "p": "❌ \"Houveram aprovados.\" / \"Fazem dois anos.\"",
+      "passos": [
+       "✅ \"Houve aprovados.\" / \"Faz dois anos.\""
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-7",
+    "nome": "Concordância nominal",
+    "guia": {
+     "ideia": "As palavras que acompanham o substantivo concordam com ele (masculino/feminino, singular/plural). \"Menos\" nunca muda. \"Anexo\" muda.",
+     "macete": "\"Menas\" não existe. \"Meio\" = um pouco não muda (meio cansada); = metade muda (meia xícara).",
+     "ex": "❌ \"Menas preocupada.\" / \"Meia ansiosa.\"<br>✅ \"Menos preocupada.\" / \"Meio ansiosa.\" / \"Meia garrafa.\"",
+     "exs": [
+      "(a) menas pessoas; (b) menos pessoas; (c) menos pessoas na salas",
+      "\"Segue ___ a folha e ___ os documentos\": (a) anexa – anexos; (b) anexo – anexa; (c) anexas – anexo",
+      "(a) meia cansada; (b) meio cansada; (c) meios cansada"
+     ],
+     "resp": [
+      "<b>B</b>",
+      "<b>A</b>",
+      "<b>B</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "As palavras que acompanham o substantivo concordam com ele (masculino/feminino, singular/plural). \"Menos\" nunca muda. \"Anexo\" muda."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "\"Menas\" não existe. \"Meio\" = um pouco não muda (meio cansada); = metade muda (meia xícara)."
+      }
+     ],
+     "exemplo": {
+      "p": "❌ \"Menas preocupada.\" / \"Meia ansiosa.\"",
+      "passos": [
+       "✅ \"Menos preocupada.\" / \"Meio ansiosa.\" / \"Meia garrafa.\""
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-8",
+    "nome": "Crase",
+    "guia": {
+     "ideia": "Crase é o \"a\" com acento para trás (à). Só antes de palavra feminina. Nunca antes de masculino, verbo ou \"ele/ela\".",
+     "macete": "<b>Teste do masculino:</b> troque por palavra masculina. Apareceu \"<b>ao</b>\"? Tem crase. Vou à escola → vou ao colégio.",
+     "ex": "❌ \"Foi à pé e começou à estudar.\"<br>✅ \"Foi a pé.\" / \"Foi à escola.\"",
+     "exs": [
+      "(a) Foi à biblioteca; (b) Começou à fazer; (c) Entregue à ele",
+      "Proibido crase antes de: (a) nome feminino; (b) verbo; (c) hora exata",
+      "\"Refiro-me ___ candidata\": (a) a; (b) à; (c) há"
+     ],
+     "resp": [
+      "<b>A</b>",
+      "<b>B</b>",
+      "<b>B</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Crase é o \"a\" com acento para trás (à). Só antes de palavra feminina. Nunca antes de masculino, verbo ou \"ele/ela\"."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "<b>Teste do masculino:</b> troque por palavra masculina. Apareceu \"<b>ao</b>\"? Tem crase. Vou à escola → vou ao colégio."
+      }
+     ],
+     "exemplo": {
+      "p": "❌ \"Foi à pé e começou à estudar.\"",
+      "passos": [
+       "✅ \"Foi a pé.\" / \"Foi à escola.\""
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-9",
+    "nome": "Regência",
+    "guia": {
+     "ideia": "Regência é como a palavra se liga ao complemento, com ou sem preposição (a, de, em, com). A preposição pode mudar o sentido.",
+     "macete": "Assistir (ver) pede \"a\": assisti <b>ao</b> filme. Preferir: prefiro ler <b>a</b> ver TV (nunca \"do que\"). Namorar sem \"com\".",
+     "ex": "❌ \"Prefiro mais presencial do que online.\"<br>✅ \"Prefiro a aula presencial à online.\"",
+     "exs": [
+      "(a) Assistiu o filme; (b) Assistiu ao filme; (c) Assistiu no filme",
+      "(a) Prefiro ler do que ver TV; (b) Prefiro mais ler; (c) Prefiro ler a ver TV",
+      "(a) namora com a vizinha; (b) namora a vizinha; (c) namora de vizinha"
+     ],
+     "resp": [
+      "<b>B</b>",
+      "<b>C</b>",
+      "<b>B</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Regência é como a palavra se liga ao complemento, com ou sem preposição (a, de, em, com). A preposição pode mudar o sentido."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "Assistir (ver) pede \"a\": assisti <b>ao</b> filme. Preferir: prefiro ler <b>a</b> ver TV (nunca \"do que\"). Namorar sem \"com\"."
+      }
+     ],
+     "exemplo": {
+      "p": "❌ \"Prefiro mais presencial do que online.\"",
+      "passos": [
+       "✅ \"Prefiro a aula presencial à online.\""
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-10",
+    "nome": "Pronomes e conectivos",
+    "guia": {
+     "ideia": "Coesão é a ligação entre as partes do texto. Pronomes retomam o que já foi dito. Conectivos mostram a relação entre as ideias.",
+     "macete": "mas, porém, contudo = <b>oposição</b> · porque, já que = <b>causa</b> · portanto, logo = <b>conclusão</b>.",
+     "ex": "❌ \"Estudou muito, portanto não passou.\"<br>✅ \"Estudou muito, porém não passou.\"",
+     "exs": [
+      "\"Estudou, CONTUDO não passou\": (a) adição; (b) oposição; (c) causa",
+      "Indica conclusão: (a) portanto; (b) embora; (c) se",
+      "\"Comprei o livro. Lerei o livro amanhã.\" Melhor: (a) lerei ele; (b) o lerei; (c) lerei o mesmo"
+     ],
+     "resp": [
+      "<b>B</b>",
+      "<b>A</b>",
+      "<b>B</b>"
+     ],
+     "passos": [
+      {
+       "t": "A ideia",
+       "x": "Coesão é a ligação entre as partes do texto. Pronomes retomam o que já foi dito. Conectivos mostram a relação entre as ideias."
+      },
+      {
+       "t": "Para lembrar",
+       "x": "mas, porém, contudo = <b>oposição</b> · porque, já que = <b>causa</b> · portanto, logo = <b>conclusão</b>."
+      }
+     ],
+     "exemplo": {
+      "p": "❌ \"Estudou muito, portanto não passou.\"",
+      "passos": [
+       "✅ \"Estudou muito, porém não passou.\""
+      ]
+     }
+    }
+   },
+   {
+    "id": "por-11",
+    "nome": "Revisão: interpretação",
+    "guia": null
+   },
+   {
+    "id": "por-12",
+    "nome": "Mini-simulado de 20 questões",
+    "guia": null
+   }
+  ]
+ },
+ {
+  "id": "con",
+  "nome": "Direito Constitucional",
+  "area": "Concurso",
+  "topicos": [
+   {
+    "id": "con-1",
+    "nome": "Princípios fundamentais",
+    "guia": {
+     "ideia": "Os primeiros artigos da Constituição dizem em que o Brasil se apoia (fundamentos), aonde quer chegar (objetivos) e como age com outros países.",
+     "macete": "<b>So-Ci-Di-Va-Plu</b>: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político. Já os <b>objetivos</b> começam com verbo: construir, garantir, erradicar, promover.",
+     "passos": [
+      {
+       "t": "Os fundamentos (art. 1º)",
+       "x": "São a base da República: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. São <b>cinco substantivos</b>."
+      },
+      {
+       "t": "Os objetivos (art. 3º)",
+       "x": "São as metas do país: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e reduzir as desigualdades; promover o bem de todos. São <b>quatro verbos</b>."
+      },
+      {
+       "t": "As relações com outros países (art. 4º)",
+       "x": "O Brasil segue princípios como independência nacional, defesa da paz, não intervenção, prevalência dos direitos humanos e concessão de asilo político."
+      },
+      {
+       "t": "Os Poderes (art. 2º)",
+       "x": "Legislativo, Executivo e Judiciário são <b>independentes e harmônicos</b>. Cada um tem sua função principal e controla os outros."
+      }
+     ],
+     "fonte": {
+      "n": "Constituição Federal",
+      "link": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "A prova diz: \"Reduzir as desigualdades sociais e regionais é fundamento da República\". Certo ou errado?",
+      "passos": [
+       "Procure o verbo: \"reduzir\"",
+       "Verbo indica objetivo, do art. 3º",
+       "Fundamento seria um nome, como cidadania",
+       "Resposta: errado"
+      ]
+     },
+     "cuidado": "A banca troca as listas de lugar. \"Defesa da paz\" não é fundamento nem objetivo: é princípio das relações internacionais.",
+     "termos": "princípios fundamentais constituição"
+    }
+   },
+   {
+    "id": "con-2",
+    "nome": "Direitos e garantias individuais",
+    "guia": {
+     "ideia": "O artigo 5º protege a pessoa contra abusos: igualdade, liberdade de expressão, domicílio, propriedade e direito de defesa.",
+     "macete": "A casa só pode ser invadida em <b>flagrante, desastre ou socorro</b> (a qualquer hora) ou por <b>ordem judicial, só de dia</b>.",
+     "passos": [
+      {
+       "t": "Quem é protegido",
+       "x": "O art. 5º fala em brasileiros e estrangeiros residentes, mas o STF estende a proteção também a quem está de passagem."
+      },
+      {
+       "t": "Igualdade",
+       "x": "Todos são iguais perante a lei. Igualdade real é tratar de forma diferente quem está em situação diferente, na medida da diferença."
+      },
+      {
+       "t": "Liberdades",
+       "x": "Pensamento, crença, profissão, reunião e associação são livres. Quase sempre há um limite junto, como a proibição do anonimato."
+      },
+      {
+       "t": "Limites a quem investiga",
+       "x": "Casa, correspondência e comunicações são invioláveis. A interceptação telefônica exige <b>ordem judicial</b> e só vale para investigação criminal ou processo penal."
+      }
+     ],
+     "fonte": {
+      "n": "Constituição Federal",
+      "link": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "A polícia tem ordem do juiz e chega à casa às 23h, sem flagrante. Pode entrar?",
+      "passos": [
+       "Há flagrante, desastre ou socorro? Não",
+       "Então depende de ordem judicial",
+       "Ordem judicial só vale durante o dia",
+       "Resposta: precisa esperar o dia, salvo se o morador consentir"
+      ]
+     },
+     "cuidado": "Delegado não autoriza entrada em casa nem interceptação. Só o juiz.",
+     "termos": "direitos garantias fundamentais"
+    }
+   },
+   {
+    "id": "con-3",
+    "nome": "Remédios constitucionais",
+    "guia": {
+     "ideia": "São ações que protegem direitos quando alguém abusa do poder ou deixa de agir.",
+     "macete": "<b>Locomoção</b> = habeas corpus. <b>Informação sobre mim</b> = habeas data. <b>Falta de norma</b> = mandado de injunção. <b>Direito líquido e certo</b> = mandado de segurança. <b>Patrimônio público</b> = ação popular.",
+     "passos": [
+      {
+       "t": "Habeas corpus",
+       "x": "Protege o direito de <b>ir e vir</b>. É gratuito, qualquer pessoa pode pedir, e não precisa de advogado."
+      },
+      {
+       "t": "Mandado de segurança",
+       "x": "Protege <b>direito líquido e certo</b>, provado na hora com documento, quando não cabe habeas corpus nem habeas data. O prazo é de 120 dias."
+      },
+      {
+       "t": "Habeas data e mandado de injunção",
+       "x": "Habeas data: conhecer ou corrigir <b>dados sobre você</b>. Injunção: <b>falta uma norma</b> e isso impede um direito constitucional."
+      },
+      {
+       "t": "Ação popular",
+       "x": "Qualquer <b>cidadão</b> pode usar para anular ato que prejudique o patrimônio público, a moralidade, o meio ambiente ou o patrimônio histórico."
+      }
+     ],
+     "fonte": {
+      "n": "Constituição Federal",
+      "link": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "João passou em 1º lugar, dentro das vagas, e a validade do concurso acabou sem nomeação. Qual ação ele pode usar?",
+      "passos": [
+       "É liberdade de ir e vir? Não",
+       "É dado pessoal ou falta de norma? Não",
+       "Há documento que prova tudo: edital e resultado",
+       "Resposta: mandado de segurança"
+      ]
+     },
+     "cuidado": "Pessoa jurídica não pode propor ação popular. E habeas data serve para dados da própria pessoa, não de outras.",
+     "termos": "habeas corpus mandado de segurança"
+    }
+   },
+   {
+    "id": "con-4",
+    "nome": "Administração Pública (art. 37)",
+    "guia": {
+     "ideia": "A administração segue cinco princípios. A entrada em cargo efetivo é por concurso público.",
+     "macete": "<b>LIMPE</b>: legalidade, impessoalidade, moralidade, publicidade, eficiência.",
+     "passos": [
+      {
+       "t": "Os cinco princípios",
+       "x": "Legalidade, impessoalidade, moralidade, publicidade e eficiência. Valem para os três Poderes e para União, estados, DF e municípios, na administração direta e indireta."
+      },
+      {
+       "t": "Entrada no serviço público",
+       "x": "Cargo efetivo e emprego público exigem <b>concurso</b>. Cargo em comissão é de livre nomeação e serve só para direção, chefia e assessoramento."
+      },
+      {
+       "t": "Acumular cargos",
+       "x": "A regra é não poder. Exceções, com horários compatíveis: dois cargos de professor; um de professor com outro <b>de qualquer natureza</b>, regra nova da Emenda 138, de 2025; dois de profissionais de saúde com profissão regulamentada."
+      },
+      {
+       "t": "Responsabilidade",
+       "x": "O Estado responde pelo dano que seus agentes causam, <b>mesmo sem culpa</b>. Depois, pode cobrar do agente, se ele agiu com dolo ou culpa."
+      }
+     ],
+     "fonte": {
+      "n": "Constituição Federal",
+      "link": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "Uma ambulância pública bate em um carro parado. O dono precisa provar que o motorista errou?",
+      "passos": [
+       "Há dano e um agente público em serviço",
+       "A responsabilidade do Estado é objetiva",
+       "Basta mostrar o fato, o dano e a ligação entre eles",
+       "Resposta: não precisa provar culpa"
+      ]
+     },
+     "cuidado": "Função de confiança é só para servidor efetivo. Cargo em comissão pode ter gente de fora.",
+     "termos": "administração pública princípios"
+    }
+   },
+   {
+    "id": "con-5",
+    "nome": "Servidores e estabilidade (art. 41)",
+    "guia": {
+     "ideia": "O servidor efetivo, aprovado em concurso, fica estável depois de 3 anos e de avaliação especial.",
+     "macete": "<b>3 anos</b> para a estabilidade. <b>2 anos</b> é a validade do concurso. Não troque.",
+     "passos": [
+      {
+       "t": "Caminho até a estabilidade",
+       "x": "Concurso, nomeação, posse, exercício. Depois vêm <b>3 anos</b> de efetivo exercício e uma avaliação especial por comissão."
+      },
+      {
+       "t": "Como o estável perde o cargo",
+       "x": "Sentença judicial definitiva, processo administrativo com ampla defesa ou avaliação periódica de desempenho, na forma de lei complementar."
+      },
+      {
+       "t": "Cargo extinto",
+       "x": "O estável fica em <b>disponibilidade</b>, com remuneração proporcional ao tempo de serviço, até ser aproveitado em outro cargo."
+      },
+      {
+       "t": "Emprego público",
+       "x": "Quem trabalha pela CLT em empresa pública, como a EBSERH, faz concurso, mas não tem a estabilidade do art. 41."
+      }
+     ],
+     "fonte": {
+      "n": "Constituição Federal",
+      "link": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "Um servidor estável foi demitido e a Justiça anulou a demissão. O que acontece?",
+      "passos": [
+       "A demissão foi inválida",
+       "Ele volta ao cargo que tinha",
+       "Isso se chama reintegração",
+       "Resposta: ele é reintegrado, e quem estava na vaga sai ou é realocado"
+      ]
+     },
+     "cuidado": "Reintegração é volta de quem foi demitido de forma ilegal. Reversão é volta de aposentado. Não troque.",
+     "termos": "servidores públicos estabilidade"
+    }
+   }
+  ]
+ },
+ {
+  "id": "adm",
+  "nome": "Direito Administrativo",
+  "area": "Concurso",
+  "topicos": [
+   {
+    "id": "adm-1",
+    "nome": "Atos administrativos",
+    "guia": {
+     "ideia": "É a decisão da Administração que produz efeitos. Tem cinco elementos e pode ser anulada ou revogada.",
+     "macete": "<b>Co-Fi-Fo-M-Ob</b>: competência, finalidade, forma, motivo, objeto. <b>Anula</b> o ilegal. <b>Revoga</b> o que não convém mais.",
+     "passos": [
+      {
+       "t": "O que é",
+       "x": "Declaração do Estado, sob regras de direito público, que cria, muda ou extingue direitos. Está abaixo da lei."
+      },
+      {
+       "t": "Atributos",
+       "x": "<b>P-A-T-I</b>: presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade. Nem todo ato tem todos: a multa não é cobrada à força sem a Justiça."
+      },
+      {
+       "t": "Vinculado ou discricionário",
+       "x": "No vinculado, a lei já decidiu tudo. No discricionário, sobra escolha de conveniência no <b>motivo</b> e no <b>objeto</b>."
+      },
+      {
+       "t": "Como acaba",
+       "x": "Anulação para ilegal. Revogação para inconveniente. Cassação quando o beneficiário descumpre as condições."
+      }
+     ],
+     "exemplo": {
+      "p": "Um servidor pede licença que a lei garante a quem cumpre três requisitos. Ele cumpre. O chefe pode negar por falta de pessoal?",
+      "passos": [
+       "A lei fixou todos os requisitos",
+       "Então o ato é vinculado",
+       "Não sobra escolha para o chefe",
+       "Resposta: não pode negar"
+      ]
+     },
+     "cuidado": "A Administração anula e revoga. O Judiciário só anula, quando julga ato de outro Poder.",
+     "termos": "atos administrativos atributos"
+    }
+   },
+   {
+    "id": "adm-2",
+    "nome": "Poderes da Administração",
+    "guia": {
+     "ideia": "São as ferramentas que a Administração usa para trabalhar.",
+     "macete": "<b>Hierárquico</b>: dá ordens dentro do órgão. <b>Disciplinar</b>: pune quem tem vínculo. <b>Polícia</b>: limita o particular. <b>Regulamentar</b>: detalha a lei.",
+     "passos": [
+      {
+       "t": "Hierárquico",
+       "x": "Dar ordens, fiscalizar, delegar e trazer para si tarefas de subordinados. Só existe dentro da mesma pessoa jurídica."
+      },
+      {
+       "t": "Disciplinar",
+       "x": "Punir servidor e também particular <b>com vínculo especial</b>, como a empresa contratada."
+      },
+      {
+       "t": "De polícia",
+       "x": "Limitar direitos do particular em geral, pelo interesse de todos. Exemplos: vigilância sanitária e trânsito."
+      },
+      {
+       "t": "Regulamentar",
+       "x": "O chefe do Executivo edita decretos para a lei ser cumprida. Decreto não cria obrigação nova."
+      }
+     ],
+     "exemplo": {
+      "p": "A prefeitura multa uma empresa contratada que atrasou a obra. Que poder usou?",
+      "passos": [
+       "Quem foi punido? Uma empresa particular",
+       "Ela tem contrato, um vínculo especial",
+       "Polícia é para particulares em geral",
+       "Resposta: poder disciplinar"
+      ]
+     },
+     "cuidado": "Entre a União e uma autarquia não há hierarquia. Há vinculação, o chamado controle finalístico.",
+     "termos": "poderes administrativos polícia disciplinar"
+    }
+   },
+   {
+    "id": "adm-3",
+    "nome": "Licitações (Lei 14.133/2021)",
+    "guia": {
+     "ideia": "Licitação é a seleção da melhor proposta para contratar com o governo, com igualdade entre os participantes.",
+     "macete": "5 modalidades: <b>pregão, concorrência, concurso, leilão e diálogo competitivo</b>. Convite e tomada de preços não existem mais nessa lei.",
+     "passos": [
+      {
+       "t": "Para que serve",
+       "x": "Escolher a proposta mais vantajosa, com tratamento igual, competição justa e incentivo à inovação e ao desenvolvimento sustentável."
+      },
+      {
+       "t": "As fases",
+       "x": "Preparação, edital, propostas e lances, julgamento, habilitação, recursos e homologação. Na regra atual, <b>julga antes e habilita depois</b>."
+      },
+      {
+       "t": "Modalidades",
+       "x": "Pregão para bens e serviços comuns. Concorrência para bens e serviços especiais e obras. Concurso para trabalho técnico, científico ou artístico. Leilão para vender. Diálogo competitivo para soluções complexas."
+      },
+      {
+       "t": "Contratar sem licitar",
+       "x": "<b>Inexigível</b>: não há como competir. <b>Dispensável</b>: daria, mas a lei autoriza, como em emergência e em valores baixos."
+      }
+     ],
+     "fonte": {
+      "n": "Lei 14.133/2021",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "O hospital precisa comprar 200 computadores comuns. Qual modalidade?",
+      "passos": [
+       "O item tem especificação usual de mercado? Sim",
+       "Então é bem comum",
+       "Bem comum se compra por pregão",
+       "Resposta: pregão, com menor preço ou maior desconto"
+      ]
+     },
+     "cuidado": "A escolha da modalidade depende do tipo de objeto, não do valor. O valor importa para a dispensa.",
+     "termos": "licitação lei 14.133"
+    }
+   },
+   {
+    "id": "adm-4",
+    "nome": "Improbidade administrativa (Lei 8.429/1992)",
+    "guia": {
+     "ideia": "Pune o agente que age com desonestidade. Desde 2021, só existe improbidade com intenção, ou seja, com dolo.",
+     "macete": "Três tipos: <b>enriquece</b> (ganha para si), <b>prejudica o erário</b> (causa perda) e <b>fere princípios</b>.",
+     "passos": [
+      {
+       "t": "Quem pode responder",
+       "x": "Agentes públicos, servidores ou não, e o particular que induza ou participe com dolo."
+      },
+      {
+       "t": "Os três tipos",
+       "x": "Art. 9º: enriquecimento ilícito. Art. 10: prejuízo ao erário. Art. 11: ofensa a princípios, em <b>lista fechada</b> desde 2021."
+      },
+      {
+       "t": "As punições",
+       "x": "Perda dos bens ganhos de forma ilícita, perda da função, suspensão dos direitos políticos, multa e proibição de contratar com o poder público."
+      },
+      {
+       "t": "Prazo",
+       "x": "A ação prescreve em <b>8 anos</b>, contados do fato ou do fim da infração permanente."
+      }
+     ],
+     "fonte": {
+      "n": "Lei 8.429/1992",
+      "link": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "Um servidor esqueceu de publicar um aviso, por descuido. É improbidade?",
+      "passos": [
+       "Houve intenção? Não, foi descuido",
+       "Improbidade exige dolo",
+       "Pode haver punição disciplinar",
+       "Resposta: não é improbidade"
+      ]
+     },
+     "cuidado": "Improbidade não é crime. É ilícito civil, mas o mesmo fato pode gerar também processo penal.",
+     "termos": "improbidade administrativa"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sus",
+  "nome": "SUS e legislação da saúde",
+  "area": "Concurso",
+  "topicos": [
+   {
+    "id": "sus-1",
+    "nome": "A saúde na Constituição",
+    "guia": {
+     "ideia": "Saúde é direito de todos e dever do Estado (art. 196). O SUS é uma rede pública regionalizada e hierarquizada.",
+     "macete": "A iniciativa privada pode participar do SUS de forma <b>complementar</b>. Entidades <b>filantrópicas e sem fins lucrativos</b> têm preferência.",
+     "passos": [
+      {
+       "t": "Direito de todos (art. 196)",
+       "x": "A saúde é garantida por políticas sociais e econômicas que reduzam o risco de doença, com acesso <b>universal e igualitário</b>."
+      },
+      {
+       "t": "Relevância pública (art. 197)",
+       "x": "O poder público regula, fiscaliza e controla. A execução pode ser direta ou por terceiros."
+      },
+      {
+       "t": "Diretrizes (art. 198)",
+       "x": "<b>DAP</b>: descentralização, atendimento integral com prioridade para prevenção, participação da comunidade."
+      },
+      {
+       "t": "Iniciativa privada (art. 199)",
+       "x": "É livre. Pode participar do SUS de forma complementar, por contrato de direito público ou convênio."
+      }
+     ],
+     "fonte": {
+      "n": "Constituição Federal",
+      "link": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "\"O atendimento integral prioriza os serviços assistenciais, sem prejuízo das ações preventivas.\" Certo ou errado?",
+      "passos": [
+       "Lembre a diretriz do art. 198",
+       "A prioridade é da prevenção",
+       "A frase trocou as duas palavras",
+       "Resposta: errado"
+      ]
+     },
+     "cuidado": "É proibido destinar recurso público para auxílio ou subvenção a instituição privada <b>com</b> fins lucrativos.",
+     "termos": "saúde constituição SUS"
+    }
+   },
+   {
+    "id": "sus-2",
+    "nome": "Princípios do SUS (Lei 8.080/1990)",
+    "guia": {
+     "ideia": "A Lei 8.080 organiza o SUS: quem faz o quê e com quais princípios.",
+     "macete": "<b>Universalidade</b>: para todos. <b>Integralidade</b>: cuidado completo. <b>Equidade</b>: mais para quem precisa mais.",
+     "passos": [
+      {
+       "t": "O que é o SUS",
+       "x": "Conjunto de ações e serviços de saúde prestados por órgãos públicos federais, estaduais e municipais e por fundações mantidas pelo poder público."
+      },
+      {
+       "t": "Mais que hospital",
+       "x": "Entram também vigilância sanitária, epidemiológica, saúde do trabalhador e assistência farmacêutica."
+      },
+      {
+       "t": "Quem faz o quê",
+       "x": "União define normas gerais e coordena. Estado apoia e age de forma complementar. <b>Município executa</b> os serviços."
+      },
+      {
+       "t": "Direção única",
+       "x": "Em cada esfera há um só comando: Ministério da Saúde, secretaria estadual e secretaria municipal."
+      }
+     ],
+     "fonte": {
+      "n": "Lei 8.080/1990",
+      "link": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "Inspecionar a cozinha de um restaurante e investigar um surto de dengue são o mesmo tipo de vigilância?",
+      "passos": [
+       "Restaurante: risco em produto e serviço",
+       "Isso é vigilância sanitária",
+       "Dengue: acompanhar doença na população",
+       "Resposta: não, a segunda é epidemiológica"
+      ]
+     },
+     "cuidado": "Igualdade: sem preconceito ou privilégio. Equidade: cuidar mais de quem precisa mais. A lei escreve igualdade.",
+     "termos": "lei 8.080 princípios SUS"
+    }
+   },
+   {
+    "id": "sus-3",
+    "nome": "Participação social (Lei 8.142/1990)",
+    "guia": {
+     "ideia": "A população participa do SUS por meio de conferências e conselhos.",
+     "macete": "<b>Conferência</b>: a cada 4 anos, propõe. <b>Conselho</b>: permanente, delibera. Usuários são metade.",
+     "passos": [
+      {
+       "t": "Conferência de Saúde",
+       "x": "Reúne vários segmentos <b>a cada 4 anos</b> para avaliar a situação e propor diretrizes. É convocada pelo Executivo ou, em casos extraordinários, por ela mesma ou pelo Conselho."
+      },
+      {
+       "t": "Conselho de Saúde",
+       "x": "Permanente e deliberativo. Tem governo, prestadores, profissionais e usuários. Controla também o dinheiro."
+      },
+      {
+       "t": "Dinheiro",
+       "x": "Para receber repasse, o município precisa de Fundo, Conselho, plano de saúde, relatório de gestão, contrapartida e comissão para plano de carreira."
+      },
+      {
+       "t": "Paridade",
+       "x": "Usuários são metade do total. A outra metade se divide entre os demais."
+      }
+     ],
+     "fonte": {
+      "n": "Lei 8.142/1990",
+      "link": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "Um conselho tem 20 membros. Quantos representam os usuários?",
+      "passos": [
+       "Usuários são paritários com o resto somado",
+       "Metade de 20",
+       "20 dividido por 2",
+       "Resposta: 10"
+      ]
+     },
+     "cuidado": "Conferência propõe e conselho delibera. A banca troca os dois.",
+     "termos": "lei 8.142 conselho saúde"
+    }
+   },
+   {
+    "id": "sus-4",
+    "nome": "EBSERH (Lei 12.550/2011)",
+    "guia": {
+     "ideia": "A lei autorizou a criação da empresa que administra hospitais universitários federais.",
+     "macete": "Empresa <b>pública</b>, capital <b>todo da União</b>, ligada ao <b>MEC</b>, pessoal pela <b>CLT</b>, por concurso.",
+     "passos": [
+      {
+       "t": "O que é",
+       "x": "Empresa pública de direito privado, vinculada ao Ministério da Educação, com capital integralmente da União."
+      },
+      {
+       "t": "Para que existe",
+       "x": "Prestar assistência médico-hospitalar gratuita pelo SUS e apoiar ensino, pesquisa e formação de profissionais nos hospitais universitários federais."
+      },
+      {
+       "t": "Contrato com as universidades",
+       "x": "A universidade continua autônoma. A gestão do hospital passa por contrato, com metas, indicadores e prazos."
+      },
+      {
+       "t": "As pessoas",
+       "x": "Contratação pela <b>CLT</b>, com concurso público de provas ou de provas e títulos."
+      }
+     ],
+     "fonte": {
+      "n": "Lei 12.550/2011",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12550.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "\"A EBSERH é uma autarquia ligada ao Ministério da Saúde.\" O que está errado?",
+      "passos": [
+       "Natureza: é empresa pública, não autarquia",
+       "Vínculo: é com o Ministério da Educação",
+       "São dois erros",
+       "Resposta: empresa pública vinculada ao MEC"
+      ]
+     },
+     "cuidado": "Ela atende só pelo SUS, mas o ministério supervisor é o da Educação.",
+     "termos": "EBSERH hospitais universitários"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ti",
+  "nome": "Tecnologia da Informação",
+  "area": "Concurso",
+  "topicos": [
+   {
+    "id": "ti-1",
+    "nome": "Redes: modelo OSI e TCP/IP",
+    "guia": {
+     "ideia": "Redes são explicadas em camadas. Cada camada faz uma parte do trabalho e entrega para a próxima.",
+     "macete": "OSI, de baixo para cima: <b>física, enlace, rede, transporte, sessão, apresentação, aplicação</b>. IP é da rede (3). TCP e UDP são do transporte (4).",
+     "passos": [
+      {
+       "t": "Por que camadas",
+       "x": "Dividir facilita: cada camada conversa com a de cima e a de baixo. Trocar o cabo não muda o site."
+      },
+      {
+       "t": "O caminho do dado",
+       "x": "Ao enviar, cada camada põe um cabeçalho. Isso é <b>encapsulamento</b>. Na chegada, cada uma tira o seu."
+      },
+      {
+       "t": "Nomes do pacote",
+       "x": "Transporte: segmento. Rede: pacote. Enlace: quadro. Física: bits."
+      },
+      {
+       "t": "Do OSI ao TCP/IP",
+       "x": "No TCP/IP de 4 camadas, aplicação junta as três de cima do OSI. Acesso à rede junta enlace e física."
+      }
+     ],
+     "exemplo": {
+      "p": "O computador tem cabo e IP certo, abre 8.8.8.8, mas não abre site pelo nome. Em que camada está o problema?",
+      "passos": [
+       "O cabo funciona: física e enlace certas",
+       "Chega a um IP: rede certa",
+       "Falta trocar nome por IP: DNS",
+       "Resposta: aplicação, no serviço DNS"
+      ]
+     },
+     "cuidado": "Switch comum é camada 2. Roteador é camada 3. Hub é camada 1. Existe switch de camada 3, e a prova avisa.",
+     "termos": "modelo OSI camadas"
+    }
+   },
+   {
+    "id": "ti-2",
+    "nome": "Redes: serviços e portas",
+    "guia": {
+     "ideia": "Cada serviço de rede costuma usar uma porta conhecida.",
+     "macete": "<b>22</b> SSH, <b>25</b> SMTP, <b>53</b> DNS, <b>80</b> HTTP, <b>443</b> HTTPS, <b>3389</b> área de trabalho remota.",
+     "passos": [
+      {
+       "t": "O básico para navegar",
+       "x": "O computador precisa de IP, máscara, gateway e DNS. O <b>DHCP</b> entrega tudo isso sozinho."
+      },
+      {
+       "t": "Máscara",
+       "x": "Diz qual parte do IP é a rede. Em 192.168.1.10/24, a rede é 192.168.1 e sobram 8 bits para aparelhos."
+      },
+      {
+       "t": "Quantos cabem",
+       "x": "2 elevado aos bits de aparelho, menos 2: o endereço da rede e o de broadcast não são usados."
+      },
+      {
+       "t": "E-mail",
+       "x": "<b>SMTP</b> envia. <b>IMAP</b> lê e mantém no servidor. <b>POP3</b> baixa para o computador."
+      }
+     ],
+     "exemplo": {
+      "p": "Quantos computadores cabem em uma rede /26?",
+      "passos": [
+       "Um IPv4 tem 32 bits",
+       "32 menos 26 = 6 bits para aparelhos",
+       "2 elevado a 6 = 64",
+       "Resposta: 64 menos 2 = 62"
+      ]
+     },
+     "cuidado": "NAT não é firewall. Ele troca endereços privados por um público. A proteção vem das regras do firewall.",
+     "termos": "DNS DHCP protocolos portas"
+    }
+   },
+   {
+    "id": "ti-3",
+    "nome": "Segurança da informação: conceitos",
+    "guia": {
+     "ideia": "Segurança protege a informação contra vazamento, alteração e indisponibilidade.",
+     "macete": "<b>CID</b>: confidencialidade (só quem pode vê), integridade (não foi alterada), disponibilidade (está no ar).",
+     "passos": [
+      {
+       "t": "Três letras",
+       "x": "<b>Confidencialidade</b>: só quem pode vê. <b>Integridade</b>: está correto e completo. <b>Disponibilidade</b>: funciona quando preciso."
+      },
+      {
+       "t": "Mais duas",
+       "x": "<b>Autenticidade</b>: é mesmo de quem diz ser. <b>Irretratabilidade</b>: o autor não consegue negar depois."
+      },
+      {
+       "t": "Risco",
+       "x": "Une três coisas: um ativo, uma vulnerabilidade e uma ameaça. O tamanho vem da chance e do impacto."
+      },
+      {
+       "t": "O que fazer com o risco",
+       "x": "Reduzir com controles, evitar a atividade, transferir, como em um seguro, ou aceitar de forma consciente."
+      }
+     ],
+     "exemplo": {
+      "p": "Um notebook sem senha é furtado com dados de pacientes. Separe os conceitos.",
+      "passos": [
+       "Ativo: os dados e o notebook",
+       "Vulnerabilidade: falta de senha e de criptografia",
+       "Ameaça: o furto",
+       "Resposta: a confidencialidade e a disponibilidade foram atingidas"
+      ]
+     },
+     "cuidado": "ISO 27001 traz <b>requisitos</b> e pode certificar a empresa. ISO 27002 traz <b>orientações</b> de controles.",
+     "termos": "confidencialidade integridade disponibilidade"
+    }
+   },
+   {
+    "id": "ti-4",
+    "nome": "Criptografia e assinatura digital",
+    "guia": {
+     "ideia": "Criptografia embaralha a informação. Na simétrica há uma chave só. Na assimétrica há um par: pública e privada.",
+     "macete": "Para <b>sigilo</b>: cifra com a <b>pública do destinatário</b>. Para <b>assinar</b>: usa a <b>privada do autor</b>.",
+     "passos": [
+      {
+       "t": "Simétrica",
+       "x": "A mesma chave fecha e abre. É rápida, boa para muitos dados. O problema é entregar a chave com segurança. Exemplo: AES."
+      },
+      {
+       "t": "Assimétrica",
+       "x": "Um par de chaves. O que uma fecha, só a outra abre. É mais lenta. Exemplos: RSA e curvas elípticas."
+      },
+      {
+       "t": "Hash",
+       "x": "Gera um resumo de tamanho fixo. Mudou uma vírgula, muda tudo. Não dá para voltar ao original."
+      },
+      {
+       "t": "Assinatura digital",
+       "x": "Faz o hash do documento e assina com a <b>chave privada do autor</b>. Garante autoria, integridade e irretratabilidade, mas <b>não sigilo</b>."
+      }
+     ],
+     "exemplo": {
+      "p": "Ana quer mandar um arquivo assinado e secreto para Beto. Que chaves usar?",
+      "passos": [
+       "Assinar: chave privada da Ana",
+       "Secreto: chave pública do Beto",
+       "Beto abre com a privada dele",
+       "Resposta: ele confere a assinatura com a pública da Ana"
+      ]
+     },
+     "cuidado": "O HTTPS usa as duas: assimétrica para combinar a chave e simétrica para a conversa.",
+     "termos": "criptografia assimétrica chave pública"
+    }
+   },
+   {
+    "id": "ti-5",
+    "nome": "Ameaças, backup e proteção",
+    "guia": {
+     "ideia": "Conhecer os golpes e ter cópias é a base da defesa.",
+     "macete": "<b>Incremental</b>: copia o que mudou desde o último backup de qualquer tipo. <b>Diferencial</b>: o que mudou desde o último <b>completo</b>.",
+     "passos": [
+      {
+       "t": "Programas maliciosos",
+       "x": "<b>Vírus</b> precisa de um arquivo. <b>Worm</b> se espalha sozinho. <b>Trojan</b> finge ser útil. <b>Ransomware</b> sequestra dados. <b>Spyware</b> espiona."
+      },
+      {
+       "t": "Golpes em pessoas",
+       "x": "Phishing por e-mail, smishing por SMS, vishing por voz. Todos usam pressa, medo ou prêmio."
+      },
+      {
+       "t": "Backup",
+       "x": "<b>Completo</b> copia tudo. <b>Incremental</b> só o que mudou desde o último backup. <b>Diferencial</b> o que mudou desde o último completo."
+      },
+      {
+       "t": "Regra 3-2-1",
+       "x": "Três cópias, em dois tipos de mídia, uma fora do local. Contra ransomware, uma delas desconectada. E teste a restauração."
+      }
+     ],
+     "exemplo": {
+      "p": "Completo no domingo e incremental de segunda a quinta. O disco quebra na sexta cedo. O que restaurar?",
+      "passos": [
+       "Primeiro o completo de domingo",
+       "Depois cada incremental, na ordem",
+       "Segunda, terça, quarta e quinta",
+       "Resposta: 5 cópias. Com diferencial seriam só 2"
+      ]
+     },
+     "cuidado": "IDS <b>detecta</b> e avisa. IPS detecta e <b>bloqueia</b>. RAID não é backup.",
+     "termos": "malware ransomware backup"
+    }
+   },
+   {
+    "id": "ti-6",
+    "nome": "Linux",
+    "guia": {
+     "ideia": "No Linux tudo fica a partir da raiz, representada por uma barra. Cada arquivo tem permissões para dono, grupo e outros.",
+     "macete": "Permissões: <b>r = 4, w = 2, x = 1</b>. Assim, 7 é tudo, 5 é ler e executar, 4 é só ler.",
+     "passos": [
+      {
+       "t": "Tudo a partir da raiz",
+       "x": "<b>/etc</b> configurações, <b>/home</b> usuários, <b>/var/log</b> registros, <b>/tmp</b> temporários, <b>/root</b> casa do administrador."
+      },
+      {
+       "t": "Comandos do dia a dia",
+       "x": "ls lista, cd entra, cp copia, mv move ou renomeia, rm apaga, cat mostra, grep procura."
+      },
+      {
+       "t": "Permissões",
+       "x": "Três grupos: dono, grupo e outros. Some r = 4, w = 2, x = 1. O chmod muda permissão e o <b>chown</b> muda o dono."
+      },
+      {
+       "t": "Juntar comandos",
+       "x": "A barra vertical passa a saída de um para o outro. O sinal > grava em arquivo e apaga o que havia. O >> acrescenta no fim."
+      }
+     ],
+     "exemplo": {
+      "p": "Um script deve ser usado e alterado pelo dono, lido e executado pelo grupo e fechado para os outros. Qual número?",
+      "passos": [
+       "Dono: 4 + 2 + 1 = 7",
+       "Grupo: 4 + 1 = 5",
+       "Outros: 0",
+       "Resposta: chmod 750"
+      ]
+     },
+     "cuidado": "O sinal > sozinho apaga o conteúdo antigo do arquivo. Para manter, use >>.",
+     "termos": "linux comandos permissões"
+    }
+   },
+   {
+    "id": "ti-7",
+    "nome": "Banco de dados e SQL",
+    "guia": {
+     "ideia": "Dados ficam em tabelas ligadas por chaves. SQL é a linguagem para consultar e alterar.",
+     "macete": "<b>DDL</b> muda a estrutura: CREATE, ALTER, DROP. <b>DML</b> mexe nos dados: INSERT, UPDATE, DELETE. <b>WHERE</b> filtra linhas; <b>HAVING</b> filtra grupos.",
+     "passos": [
+      {
+       "t": "Tabelas e chaves",
+       "x": "<b>Chave primária</b> identifica a linha: não repete e não fica vazia. <b>Chave estrangeira</b> aponta para outra tabela."
+      },
+      {
+       "t": "A ordem da consulta",
+       "x": "Escrevemos SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY. O banco começa pelo FROM e o WHERE."
+      },
+      {
+       "t": "Junções",
+       "x": "INNER traz só os pares. LEFT traz todos da esquerda. Sem par, vem nulo."
+      },
+      {
+       "t": "Normalização",
+       "x": "<b>1FN</b>: um valor por campo. <b>2FN</b>: tudo depende da chave inteira. <b>3FN</b>: nada depende de campo que não é chave."
+      }
+     ],
+     "exemplo": {
+      "p": "Mostrar os setores com mais de 5 funcionários. Como montar?",
+      "passos": [
+       "SELECT setor, COUNT(*) FROM funcionario",
+       "Junte por setor: GROUP BY setor",
+       "O filtro é sobre o grupo, então HAVING",
+       "Resposta: HAVING COUNT(*) > 5"
+      ]
+     },
+     "cuidado": "DELETE sem WHERE apaga todas as linhas. TRUNCATE esvazia a tabela. DROP apaga a tabela inteira.",
+     "termos": "banco de dados SQL normalização"
+    }
+   },
+   {
+    "id": "ti-8",
+    "nome": "Computação em nuvem",
+    "guia": {
+     "ideia": "Nuvem é usar computador, armazenamento e programas pela rede, pagando ou medindo pelo uso.",
+     "macete": "<b>IaaS</b>: recebo a máquina virtual. <b>PaaS</b>: recebo a plataforma para publicar meu código. <b>SaaS</b>: recebo o programa pronto.",
+     "passos": [
+      {
+       "t": "Cinco características (NIST)",
+       "x": "Autosserviço sob demanda, acesso amplo pela rede, recursos compartilhados, elasticidade rápida e serviço medido."
+      },
+      {
+       "t": "Modelos de serviço",
+       "x": "Pense em uma pizza. <b>IaaS</b>: ingredientes e forno alugado. <b>PaaS</b>: a massa pronta, você põe o recheio. <b>SaaS</b>: a pizza na mesa."
+      },
+      {
+       "t": "Modelos de implantação",
+       "x": "Pública, privada, comunitária e híbrida. Privada pode ficar dentro ou fora da empresa."
+      },
+      {
+       "t": "Quem cuida do quê",
+       "x": "O provedor cuida da segurança <b>da</b> nuvem. O cliente cuida da segurança <b>na</b> nuvem: dados, acessos e configurações."
+      }
+     ],
+     "exemplo": {
+      "p": "A equipe quer publicar um sistema sem cuidar de servidor nem de sistema operacional. Qual modelo?",
+      "passos": [
+       "Quer controlar o código? Sim",
+       "Quer cuidar do sistema operacional? Não",
+       "IaaS exigiria isso, e SaaS não aceita seu código",
+       "Resposta: PaaS"
+      ]
+     },
+     "cuidado": "Escalar na vertical é aumentar a máquina. Na horizontal é pôr mais máquinas.",
+     "termos": "computação em nuvem IaaS PaaS SaaS"
+    }
+   },
+   {
+    "id": "ti-9",
+    "nome": "Serviços de TI (ITIL)",
+    "guia": {
+     "ideia": "A ITIL reúne boas práticas para entregar valor por meio de serviços de TI.",
+     "macete": "<b>Incidente</b>: parou ou piorou, restaure logo. <b>Problema</b>: a causa por trás dos incidentes. <b>Mudança</b>: altera o ambiente com risco controlado.",
+     "passos": [
+      {
+       "t": "Valor é criado junto",
+       "x": "Na ITIL 4, provedor e cliente criam valor em conjunto. O centro é o Sistema de Valor de Serviço."
+      },
+      {
+       "t": "Quatro dimensões",
+       "x": "Organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos."
+      },
+      {
+       "t": "Práticas mais cobradas",
+       "x": "Incidente, problema, <b>habilitação de mudança</b>, central de serviço, requisição e nível de serviço."
+      },
+      {
+       "t": "Os sete princípios",
+       "x": "Foque no valor. Comece de onde está. Progrida aos poucos com feedback. Colabore. Pense no todo. Mantenha simples. Otimize e automatize."
+      }
+     ],
+     "exemplo": {
+      "p": "A impressora do setor para toda semana. Reiniciar resolve na hora. Que práticas aparecem?",
+      "passos": [
+       "Parou: é incidente",
+       "Reiniciar é solução de contorno",
+       "Descobrir por que repete é tratar o problema",
+       "Resposta: incidente toda semana e um problema aberto"
+      ]
+     },
+     "cuidado": "Pedir um mouse novo não é incidente. É requisição de serviço.",
+     "termos": "ITIL gerenciamento serviços incidente"
+    }
+   },
+   {
+    "id": "ti-10",
+    "nome": "Scrum e desenvolvimento",
+    "guia": {
+     "ideia": "Scrum entrega o produto em ciclos curtos, com revisão constante.",
+     "macete": "Responsabilidades: <b>Product Owner</b> (valor), <b>Scrum Master</b> (processo), <b>Developers</b> (fazem). Sprint: <b>até 1 mês</b>. Daily: <b>15 minutos</b>.",
+     "passos": [
+      {
+       "t": "Três pilares",
+       "x": "Transparência, inspeção e adaptação. O Scrum aprende com o que já foi feito."
+      },
+      {
+       "t": "Cinco eventos",
+       "x": "Sprint, que contém os outros; Planning; Daily; Review; Retrospective."
+      },
+      {
+       "t": "Artefatos e compromissos",
+       "x": "Product Backlog com a Meta do Produto. Sprint Backlog com a Meta da Sprint. Incremento com a Definição de Pronto."
+      },
+      {
+       "t": "Tempos para Sprint de um mês",
+       "x": "Planning até 8 horas, Review até 4, Retrospective até 3. Daily sempre 15 minutos."
+      }
+     ],
+     "exemplo": {
+      "p": "No meio da Sprint, o cliente pede uma função nova que ameaça a meta. O que fazer?",
+      "passos": [
+       "A Meta da Sprint não deve ser posta em risco",
+       "O pedido vai para o Product Backlog",
+       "O Product Owner define a prioridade",
+       "Resposta: entra em uma próxima Sprint"
+      ]
+     },
+     "cuidado": "O Scrum Master não é chefe do time e não distribui tarefas. Só o Product Owner pode cancelar a Sprint.",
+     "termos": "Scrum ágil sprint"
+    }
+   },
+   {
+    "id": "ti-11",
+    "nome": "LGPD (Lei 13.709/2018)",
+    "guia": {
+     "ideia": "A LGPD define como empresas e governo podem tratar dados pessoais.",
+     "macete": "<b>Controlador</b> decide. <b>Operador</b> executa em nome dele. <b>Encarregado</b> é o canal com o titular e com a ANPD.",
+     "passos": [
+      {
+       "t": "A quem se aplica",
+       "x": "A quem trata dados de pessoas no Brasil, em papel ou digital, empresa ou governo. Não vale para uso particular sem fim econômico nem para fins só jornalísticos ou artísticos."
+      },
+      {
+       "t": "Bases legais",
+       "x": "Consentimento é só <b>uma</b> delas. Há também obrigação legal, políticas públicas, contrato, proteção da vida, tutela da saúde e legítimo interesse."
+      },
+      {
+       "t": "Direitos do titular",
+       "x": "Saber se há tratamento, acessar, corrigir, pedir portabilidade, apagar dados tratados com consentimento e retirar o consentimento."
+      },
+      {
+       "t": "Punições",
+       "x": "De advertência a multa de até <b>2% do faturamento</b>, com teto de <b>R$ 50 milhões por infração</b>. Quem aplica é a ANPD, hoje Agência Nacional de Proteção de Dados."
+      }
+     ],
+     "fonte": {
+      "n": "Lei 13.709/2018",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "dia": "28/12/2026"
+     },
+     "exemplo": {
+      "p": "O hospital precisa atender um paciente desacordado. Pode tratar os dados dele sem consentimento?",
+      "passos": [
+       "Ele não pode consentir agora",
+       "Existe outra base legal? Sim",
+       "Proteção da vida e tutela da saúde",
+       "Resposta: pode, só com o necessário"
+      ]
+     },
+     "cuidado": "Dado anonimizado não é dado pessoal, a menos que dê para reverter com esforço razoável.",
+     "termos": "LGPD dados pessoais"
+    }
+   }
+  ]
+ },
+ {
+  "id": "mtm",
+  "nome": "Matemática do ensino médio",
+  "area": "Ensino médio e ENEM",
+  "topicos": [
+   {
+    "id": "mtm-1",
+    "nome": "Funções do 1º grau",
+    "guia": {
+     "ideia": "Uma função do 1º grau tem a forma f(x) = ax + b. O gráfico é uma reta.",
+     "macete": "<b>a</b> é quanto sobe a cada passo. <b>b</b> é o valor de partida, quando x = 0.",
+     "passos": [
+      {
+       "t": "Pense em uma conta de luz",
+       "x": "Existe um valor fixo e um valor que cresce com o uso. Toda situação assim é função do 1º grau: <b>f(x) = ax + b</b>."
+      },
+      {
+       "t": "O que cada letra faz",
+       "x": "<b>b</b> é o começo, quando x é zero. <b>a</b> é quanto muda a cada passo. Se a é positivo, a reta sobe. Se é negativo, desce."
+      },
+      {
+       "t": "Achar a e b com dois pontos",
+       "x": "a é a mudança em y dividida pela mudança em x. Depois troque um ponto na conta e ache b."
+      }
+     ],
+     "exemplo": {
+      "p": "Com 2 kg de encomenda paga-se R$ 16. Com 5 kg, R$ 25. Quanto custa 10 kg?",
+      "passos": [
+       "a = (25 − 16) ÷ (5 − 2) = 3",
+       "b = 16 − 3 × 2 = 10",
+       "f(x) = 3x + 10",
+       "Resposta: 3 × 10 + 10 = R$ 40"
+      ]
+     },
+     "cuidado": "Dobrar x não dobra o preço quando existe valor fixo. Regra de três só funciona se b é zero."
+    }
+   },
+   {
+    "id": "mtm-2",
+    "nome": "Funções do 2º grau",
+    "guia": {
+     "ideia": "A função f(x) = ax² + bx + c tem gráfico em forma de parábola.",
+     "macete": "<b>a positivo</b>: boca para cima, tem mínimo. <b>a negativo</b>: boca para baixo, tem máximo. O vértice fica em x = −b/2a.",
+     "passos": [
+      {
+       "t": "A forma",
+       "x": "O caminho de uma bola jogada para cima é uma parábola. A fórmula é <b>f(x) = ax² + bx + c</b>, com a diferente de zero."
+      },
+      {
+       "t": "Raízes",
+       "x": "São os pontos onde ela toca o chão, f(x) = 0. Use delta = b² − 4ac e x = (−b ± √delta) ÷ 2a."
+      },
+      {
+       "t": "Vértice",
+       "x": "É o ponto mais alto ou mais baixo. O x do vértice fica <b>no meio das raízes</b>, em −b ÷ 2a."
+      }
+     ],
+     "exemplo": {
+      "p": "O lucro é L(x) = −x² + 10x − 16. Quantas vendas dão o maior lucro, e qual é ele?",
+      "passos": [
+       "x do vértice = −10 ÷ −2 = 5",
+       "L(5) = −25 + 50 − 16",
+       "Resposta: 5 vendas, com lucro de 9"
+      ]
+     },
+     "cuidado": "Pergunta \"para qual valor\" pede o x. Pergunta \"qual o máximo\" pede o y. Leia de novo antes de marcar."
+    }
+   },
+   {
+    "id": "mtm-3",
+    "nome": "Geometria: áreas e volumes",
+    "guia": {
+     "ideia": "Área mede superfície. Volume mede o espaço dentro.",
+     "macete": "Triângulo: base × altura ÷ 2. Círculo: π × r². Prisma e cilindro: área da base × altura.",
+     "passos": [
+      {
+       "t": "Área é cobrir",
+       "x": "Retângulo: base × altura. Triângulo é metade disso. Trapézio: soma das bases × altura ÷ 2. Círculo: π × r²."
+      },
+      {
+       "t": "Volume é encher",
+       "x": "Prisma e cilindro: área da base × altura. Pirâmide e cone: o mesmo, dividido por 3."
+      },
+      {
+       "t": "Unidades",
+       "x": "1 m = 100 cm, mas 1 m² = <b>10.000</b> cm² e 1 m³ = 1.000 litros. 1 litro = 1.000 cm³."
+      },
+      {
+       "t": "Escala",
+       "x": "Se o lado dobra, a área fica 4 vezes maior e o volume, 8 vezes."
+      }
+     ],
+     "exemplo": {
+      "p": "Uma piscina redonda tem 4 m de diâmetro e 1 m de altura. Quantos litros cabem? Use π = 3.",
+      "passos": [
+       "O raio é metade: 2 m",
+       "Área da base = 3 × 2² = 12 m²",
+       "Volume = 12 × 1 = 12 m³",
+       "Resposta: 12.000 litros"
+      ]
+     },
+     "cuidado": "A questão costuma dar o diâmetro. O raio é a metade."
+    }
+   },
+   {
+    "id": "mtm-4",
+    "nome": "Estatística e probabilidade",
+    "guia": {
+     "ideia": "Média, mediana e moda resumem dados. Probabilidade compara o que se quer com tudo o que pode acontecer.",
+     "macete": "<b>Mediana</b>: ponha em ordem e pegue o do meio. <b>Moda</b>: o que mais aparece.",
+     "passos": [
+      {
+       "t": "Três medidas do centro",
+       "x": "Média: soma tudo e divide. Mediana: o do meio, em ordem. Moda: o que mais repete."
+      },
+      {
+       "t": "Quando a média engana",
+       "x": "Um valor muito alto puxa a média. Em salários, a mediana costuma mostrar melhor a situação."
+      },
+      {
+       "t": "Média ponderada",
+       "x": "Multiplique cada nota pelo peso, some e divida pela soma dos <b>pesos</b>."
+      },
+      {
+       "t": "Probabilidade",
+       "x": "\"E\", em eventos independentes, multiplica. \"Ou\", em eventos que não ocorrem juntos, soma."
+      }
+     ],
+     "exemplo": {
+      "p": "Notas 6 (peso 2) e 9 (peso 3). Qual é a média?",
+      "passos": [
+       "6 × 2 = 12",
+       "9 × 3 = 27",
+       "12 + 27 = 39 e pesos 2 + 3 = 5",
+       "Resposta: 39 ÷ 5 = 7,8"
+      ]
+     },
+     "cuidado": "Com quantidade par de números, a mediana é a média dos dois do meio."
+    }
+   }
+  ]
+ },
+ {
+  "id": "nat",
+  "nome": "Ciências da Natureza",
+  "area": "Ensino médio e ENEM",
+  "topicos": [
+   {
+    "id": "nat-1",
+    "nome": "Biologia: células",
+    "guia": {
+     "ideia": "A célula é a menor unidade da vida. Cada parte dela tem uma função.",
+     "macete": "<b>Mitocôndria</b> produz energia. <b>Ribossomo</b> produz proteína. <b>Cloroplasto</b> faz fotossíntese.",
+     "passos": [
+      {
+       "t": "Dois tipos de célula",
+       "x": "<b>Procarionte</b>: sem núcleo separado, como a bactéria. <b>Eucarionte</b>: com núcleo, como em animais, plantas e fungos."
+      },
+      {
+       "t": "Quem faz o quê",
+       "x": "Núcleo guarda o DNA. Mitocôndria libera energia. Ribossomo monta proteína. Complexo golgiense empacota. Lisossomo digere."
+      },
+      {
+       "t": "Membrana",
+       "x": "Escolhe o que entra. Na <b>osmose</b>, a água vai para onde há mais soluto. No transporte ativo, a célula gasta energia."
+      }
+     ],
+     "exemplo": {
+      "p": "Por que a salada murcha quando recebe sal?",
+      "passos": [
+       "Fora da folha há mais sal",
+       "A água vai para onde há mais soluto",
+       "A água sai das células",
+       "Resposta: por osmose"
+      ]
+     },
+     "cuidado": "Vírus não tem célula. Antibiótico age em bactéria, não em vírus."
+    }
+   },
+   {
+    "id": "nat-2",
+    "nome": "Biologia: ecologia",
+    "guia": {
+     "ideia": "Estuda como os seres vivos se relacionam entre si e com o ambiente.",
+     "macete": "A energia <b>diminui</b> a cada nível da cadeia. Venenos que não se degradam <b>aumentam</b>: é a magnificação trófica.",
+     "passos": [
+      {
+       "t": "Níveis",
+       "x": "População é um grupo da mesma espécie. Comunidade reúne as populações. Ecossistema soma os seres e o ambiente."
+      },
+      {
+       "t": "Cadeia alimentar",
+       "x": "Produtor, consumidores e decompositores. A cada nível, só cerca de <b>10%</b> da energia passa adiante."
+      },
+      {
+       "t": "Ciclo do carbono",
+       "x": "Fotossíntese tira CO₂ do ar. Respiração, decomposição e queima devolvem. Queimar combustível fóssil devolve carbono guardado por milhões de anos."
+      },
+      {
+       "t": "Relações",
+       "x": "Mutualismo: os dois ganham. Comensalismo: um ganha e o outro fica igual. Parasitismo: um ganha e o outro perde."
+      }
+     ],
+     "exemplo": {
+      "p": "Um rio tem mercúrio. Quem terá mais: a alga, o peixe pequeno ou o peixe grande?",
+      "passos": [
+       "O mercúrio não sai fácil do corpo",
+       "O peixe pequeno come muita alga",
+       "O grande come muitos pequenos",
+       "Resposta: o peixe grande, no topo da cadeia"
+      ]
+     },
+     "cuidado": "Efeito estufa é natural e necessário. O problema é o aumento causado pelas emissões."
+    }
+   },
+   {
+    "id": "nat-3",
+    "nome": "Biologia: genética",
+    "guia": {
+     "ideia": "Os genes passam características dos pais para os filhos.",
+     "macete": "Letra <b>maiúscula</b> é dominante e aparece com uma só cópia. A <b>recessiva</b> só aparece em dose dupla: aa.",
+     "passos": [
+      {
+       "t": "Palavras-chave",
+       "x": "Gene é um trecho de DNA. Alelos são versões do gene. Genótipo é a combinação. Fenótipo é o que aparece."
+      },
+      {
+       "t": "O quadro de cruzamento",
+       "x": "Coloque os alelos de um pai em cima e os do outro ao lado. Preencha e conte."
+      },
+      {
+       "t": "Sangue",
+       "x": "Tipos A e B são dominantes sobre O e aparecem juntos em AB. O negativo doa hemácias para todos. AB positivo recebe de todos."
+      }
+     ],
+     "exemplo": {
+      "p": "Pai AO e mãe BO. Quais tipos os filhos podem ter?",
+      "passos": [
+       "Pai manda A ou O",
+       "Mãe manda B ou O",
+       "Combinações: AB, AO, BO, OO",
+       "Resposta: AB, A, B ou O, com 25% cada"
+      ]
+     },
+     "cuidado": "A chance de cada filho é sempre a mesma. Ter três meninas não aumenta a chance de vir menino."
+    }
+   },
+   {
+    "id": "nat-4",
+    "nome": "Física: movimento e forças",
+    "guia": {
+     "ideia": "Velocidade diz quanto se anda por tempo. Força muda o movimento.",
+     "macete": "<b>km/h para m/s</b>: divida por 3,6. <b>Força</b> = massa × aceleração.",
+     "passos": [
+      {
+       "t": "Velocidade média",
+       "x": "Distância total dividida pelo tempo total. Pare para o lanche e o tempo continua contando."
+      },
+      {
+       "t": "Aceleração",
+       "x": "É quanto a velocidade muda por segundo. Na queda livre, cresce cerca de 10 m/s a cada segundo."
+      },
+      {
+       "t": "As três leis de Newton",
+       "x": "1ª: sem força resultante, tudo segue como está. 2ª: F = m × a. 3ª: toda ação tem reação, em corpos diferentes."
+      },
+      {
+       "t": "Massa e peso",
+       "x": "Massa não muda, em kg. Peso é força, em newtons: P = m × g."
+      }
+     ],
+     "exemplo": {
+      "p": "Um carro a 20 m/s freia e para em 4 s. Qual foi a aceleração?",
+      "passos": [
+       "Mudança na velocidade: 0 − 20 = −20",
+       "Divida pelo tempo: −20 ÷ 4",
+       "Resposta: −5 m/s², ou seja, perdeu 5 m/s por segundo"
+      ]
+     },
+     "cuidado": "No ônibus que freia, nada empurra você para a frente. Seu corpo só continua o movimento, por inércia."
+    }
+   },
+   {
+    "id": "nat-5",
+    "nome": "Física: energia e eletricidade",
+    "guia": {
+     "ideia": "A energia não some: ela muda de forma. A conta de luz mede energia em kWh.",
+     "macete": "<b>Energia = potência × tempo</b>. Para kWh, use kW e horas.",
+     "passos": [
+      {
+       "t": "Energia muda de forma",
+       "x": "Potencial no alto, cinética no movimento, térmica no calor, química no alimento, elétrica na tomada."
+      },
+      {
+       "t": "Potência",
+       "x": "É a rapidez com que se usa energia. Chuveiro tem potência alta: gasta muito em pouco tempo."
+      },
+      {
+       "t": "Lei de Ohm",
+       "x": "V = R × i. Potência elétrica: P = V × i."
+      },
+      {
+       "t": "Ligações na casa",
+       "x": "Em paralelo, cada aparelho recebe a mesma tensão e funciona sozinho. Em série, se um queima, todos param."
+      }
+     ],
+     "exemplo": {
+      "p": "Chuveiro de 5.500 W, 20 min por dia, 30 dias, a R$ 1 o kWh. Qual o custo?",
+      "passos": [
+       "5.500 W = 5,5 kW",
+       "20 min × 30 = 600 min = 10 h",
+       "5,5 × 10 = 55 kWh",
+       "Resposta: R$ 55"
+      ]
+     },
+     "cuidado": "Transforme antes de multiplicar: watt em quilowatt e minuto em hora."
+    }
+   },
+   {
+    "id": "nat-6",
+    "nome": "Química: átomos e ligações",
+    "guia": {
+     "ideia": "A matéria é feita de átomos, que se ligam para ficar estáveis.",
+     "macete": "<b>Iônica</b>: um doa e outro recebe elétrons (metal com ametal). <b>Covalente</b>: compartilham.",
+     "passos": [
+      {
+       "t": "O átomo",
+       "x": "Prótons (+) e nêutrons no núcleo. Elétrons (−) em volta. Número de massa = prótons + nêutrons."
+      },
+      {
+       "t": "Tabela periódica",
+       "x": "Cada coluna é uma família, com comportamento parecido. Gases nobres já são estáveis."
+      },
+      {
+       "t": "Ligações",
+       "x": "Iônica: metal com ametal, um doa e outro recebe. Covalente: ametais compartilham. Metálica: elétrons livres, por isso o metal conduz."
+      },
+      {
+       "t": "Balancear",
+       "x": "Nada some na reação. O número de átomos de cada tipo tem de ser igual nos dois lados."
+      }
+     ],
+     "exemplo": {
+      "p": "Balanceie H₂ + O₂ → H₂O.",
+      "passos": [
+       "À direita há 1 oxigênio, à esquerda 2",
+       "Coloque 2 na água: 2 H₂O",
+       "Agora há 4 hidrogênios à direita",
+       "Resposta: 2 H₂ + O₂ → 2 H₂O"
+      ]
+     },
+     "cuidado": "Isótopos têm o mesmo número de prótons e massas diferentes. Continuam sendo o mesmo elemento."
+    }
+   },
+   {
+    "id": "nat-7",
+    "nome": "Química: pH e meio ambiente",
+    "guia": {
+     "ideia": "O pH mede se algo é ácido, neutro ou básico. A escala usual vai de 0 a 14, a 25 °C.",
+     "macete": "<b>Abaixo de 7</b> é ácido. <b>7</b> é neutro. <b>Acima de 7</b> é básico. Cada ponto vale 10 vezes.",
+     "passos": [
+      {
+       "t": "Ácidos e bases",
+       "x": "Ácidos liberam H⁺ na água. Bases liberam OH⁻. Juntos, se neutralizam e formam sal e água."
+      },
+      {
+       "t": "A escala",
+       "x": "De 0 a 14. Cada ponto muda 10 vezes. pH 4 é 10 vezes mais ácido que pH 5."
+      },
+      {
+       "t": "Chuva ácida",
+       "x": "Óxidos de enxofre e de nitrogênio, das queimas, reagem com a água da atmosfera e formam ácidos."
+      },
+      {
+       "t": "Tratar a água",
+       "x": "Coagulação e floculação juntam a sujeira. Decantação deposita. Filtração retém. O cloro mata os microrganismos."
+      }
+     ],
+     "exemplo": {
+      "p": "Um lago foi de pH 7 para pH 5. Quantas vezes ficou mais ácido?",
+      "passos": [
+       "A diferença é de 2 pontos",
+       "Cada ponto vale 10 vezes",
+       "10 × 10",
+       "Resposta: 100 vezes"
+      ]
+     },
+     "cuidado": "pH menor significa mais ácido. O número engana."
+    }
+   }
+  ]
+ },
+ {
+  "id": "hum",
+  "nome": "Ciências Humanas",
+  "area": "Ensino médio e ENEM",
+  "topicos": [
+   {
+    "id": "hum-1",
+    "nome": "Brasil Colônia e Império",
+    "guia": {
+     "ideia": "A colônia produzia para Portugal, com grandes fazendas e trabalho escravizado. O Império foi de 1822 a 1889.",
+     "macete": "<b>Plantation</b>: grande propriedade, um só produto, exportação e escravização. <b>1888</b>: Lei Áurea. <b>1889</b>: República.",
+     "passos": [
+      {
+       "t": "Antes de 1500",
+       "x": "Milhões de indígenas, de muitos povos e línguas, já viviam aqui. \"Descobrimento\" é o olhar do europeu."
+      },
+      {
+       "t": "Economia colonial",
+       "x": "Pau-brasil, açúcar no Nordeste, ouro em Minas. Portugal controlava o comércio: a colônia só vendia para ele."
+      },
+      {
+       "t": "Escravização e resistência",
+       "x": "Milhões de africanos foram trazidos à força. Houve resistência sempre: fugas, revoltas e quilombos, como Palmares."
+      },
+      {
+       "t": "Império",
+       "x": "Independência em 1822, feita pela elite e com a escravidão mantida. Café, Guerra do Paraguai e a Lei Áurea, em 1888."
+      }
+     ],
+     "exemplo": {
+      "p": "Por que a independência não mudou a vida da maioria?",
+      "passos": [
+       "Quem conduziu? A elite agrária e o príncipe",
+       "O que ela queria manter? Terra e trabalho escravizado",
+       "A estrutura social ficou igual",
+       "Resposta: foi ruptura política, não social"
+      ]
+     },
+     "cuidado": "A Lei de Terras, de 1850, exigiu compra para ter terra. Isso excluiu pobres e libertos."
+    }
+   },
+   {
+    "id": "hum-2",
+    "nome": "Brasil República",
+    "guia": {
+     "ideia": "A República passou por coronelismo, Era Vargas, democracia, ditadura militar e redemocratização.",
+     "macete": "<b>1930</b> Vargas chega ao poder. <b>1937</b> Estado Novo. <b>1964</b> golpe militar. <b>1985</b> volta do governo civil. <b>1988</b> Constituição.",
+     "passos": [
+      {
+       "t": "Primeira República (1889 a 1930)",
+       "x": "Poder das oligarquias, coronéis, voto aberto e fraude. Café com leite: São Paulo e Minas."
+      },
+      {
+       "t": "Era Vargas (1930 a 1945)",
+       "x": "Leis trabalhistas, indústria de base, propaganda e, no Estado Novo, ditadura com censura."
+      },
+      {
+       "t": "Democracia e golpe (1946 a 1964)",
+       "x": "Juscelino e Brasília, com crescimento e dívida. Em 1964, militares derrubam João Goulart."
+      },
+      {
+       "t": "Ditadura e volta (1964 a 1988)",
+       "x": "Censura, tortura e AI-5. \"Milagre\" com desigualdade. Anistia em 1979, Diretas Já em 1984, Constituição em 1988."
+      }
+     ],
+     "exemplo": {
+      "p": "Vargas deu direitos ao trabalhador e controlou os sindicatos. Isso é contradição?",
+      "passos": [
+       "Direitos traziam apoio popular",
+       "Sindicato dependia do Estado",
+       "O governo ganhava apoio e evitava greve",
+       "Resposta: era parte do mesmo projeto, o trabalhismo"
+      ]
+     },
+     "cuidado": "As Diretas Já não venceram: a emenda caiu em 1984, e Tancredo foi eleito de forma indireta."
+    }
+   },
+   {
+    "id": "hum-3",
+    "nome": "Geografia: cidade e ambiente",
+    "guia": {
+     "ideia": "O Brasil ficou urbano muito rápido, no século XX, e as cidades cresceram com desigualdade.",
+     "macete": "<b>Conurbação</b>: cidades que se encostam. <b>Gentrificação</b>: a área valoriza e expulsa os mais pobres. <b>Ilha de calor</b>: centro mais quente.",
+     "passos": [
+      {
+       "t": "Cidade",
+       "x": "A indústria e a mecanização do campo atraíram e empurraram pessoas para a cidade. Faltou moradia, e surgiram periferias."
+      },
+      {
+       "t": "Clima e relevo",
+       "x": "Biomas: Amazônia, Cerrado, Caatinga, Mata Atlântica, Pampa e Pantanal. O Cerrado guarda nascentes de grandes rios."
+      },
+      {
+       "t": "Globalização",
+       "x": "Produção espalhada pelo mundo, em busca de menor custo. Informação rápida e desigualdade entre países."
+      },
+      {
+       "t": "População",
+       "x": "O Brasil envelhece: nascem menos pessoas e vive-se mais. Isso muda saúde, trabalho e previdência."
+      }
+     ],
+     "exemplo": {
+      "p": "Por que asfaltar toda a cidade piora as enchentes?",
+      "passos": [
+       "O solo coberto não absorve água",
+       "A água corre mais rápido para os rios",
+       "O rio recebe tudo de uma vez",
+       "Resposta: por impermeabilização do solo"
+      ]
+     },
+     "cuidado": "Caatinga não é bioma \"pobre\". É exclusiva do Brasil e tem grande variedade de espécies."
+    }
+   },
+   {
+    "id": "hum-4",
+    "nome": "Filosofia e sociologia",
+    "guia": {
+     "ideia": "A filosofia pergunta o porquê das coisas. A sociologia estuda como a sociedade funciona.",
+     "macete": "<b>Marx</b>: luta de classes. <b>Weber</b>: ação social. <b>Durkheim</b>: fato social, que vem de fora e pressiona.",
+     "passos": [
+      {
+       "t": "Gregos",
+       "x": "Sócrates pergunta. Platão separa o mundo sensível do mundo das ideias. Aristóteles valoriza a experiência e a virtude no meio-termo."
+      },
+      {
+       "t": "Poder e contrato",
+       "x": "Hobbes: sem Estado há guerra. Locke: o Estado protege vida, liberdade e propriedade. Rousseau: a vontade geral."
+      },
+      {
+       "t": "Moral",
+       "x": "Kant: aja como se sua regra pudesse valer para todos. Utilitaristas: busque o maior bem para o maior número."
+      },
+      {
+       "t": "Sociedade",
+       "x": "Durkheim: fato social. Weber: ação social e dominação. Marx: classes e exploração do trabalho."
+      }
+     ],
+     "exemplo": {
+      "p": "\"Não minto, mesmo que a mentira me ajude, pois todos mentirem destruiria a confiança.\" Quem pensa assim?",
+      "passos": [
+       "Ele olha a consequência? Não é o principal",
+       "Ele testa se a regra vale para todos",
+       "Isso é o imperativo categórico",
+       "Resposta: Kant"
+      ]
+     },
+     "cuidado": "Hobbes defende um poder forte. Locke admite resistir ao governo que viola direitos."
+    }
+   }
+  ]
+ },
+ {
+  "id": "lin",
+  "nome": "Linguagens",
+  "area": "Ensino médio e ENEM",
+  "topicos": [
+   {
+    "id": "lin-1",
+    "nome": "Funções da linguagem",
+    "guia": {
+     "ideia": "Todo texto tem uma intenção principal. É ela que define a função da linguagem.",
+     "macete": "<b>Emotiva</b>: eu sinto. <b>Conativa</b>: convence você. <b>Referencial</b>: informa. <b>Metalinguística</b>: fala da própria língua. <b>Fática</b>: testa o canal. <b>Poética</b>: capricha na forma.",
+     "passos": [
+      {
+       "t": "Seis peças",
+       "x": "Emissor, receptor, mensagem, canal, código e assunto. Cada função põe o foco em uma."
+      },
+      {
+       "t": "Foco em pessoas",
+       "x": "Emotiva: no emissor, com \"eu\". Conativa: no receptor, com \"você\" e imperativo."
+      },
+      {
+       "t": "Foco no resto",
+       "x": "Referencial: assunto. Fática: canal. Metalinguística: código. Poética: a própria mensagem."
+      }
+     ],
+     "exemplo": {
+      "p": "Um poema que fala sobre como escrever poemas. Qual função se destaca?",
+      "passos": [
+       "Trabalha a forma: há função poética",
+       "Mas o assunto é a própria escrita",
+       "A linguagem fala dela mesma",
+       "Resposta: metalinguística, junto com a poética"
+      ]
+     },
+     "cuidado": "Um texto mistura várias funções. A pergunta quer a que <b>predomina</b>."
+    }
+   },
+   {
+    "id": "lin-2",
+    "nome": "Figuras de linguagem",
+    "guia": {
+     "ideia": "São usos especiais da língua para dar mais força à ideia.",
+     "macete": "<b>Metáfora</b>: compara sem \"como\". <b>Comparação</b>: usa \"como\". <b>Hipérbole</b>: exagera. <b>Eufemismo</b>: suaviza. <b>Ironia</b>: diz o contrário.",
+     "passos": [
+      {
+       "t": "De semelhança",
+       "x": "Metáfora compara sem \"como\". Personificação dá ação humana a coisas. Sinestesia mistura sentidos."
+      },
+      {
+       "t": "De troca",
+       "x": "Metonímia troca por algo próximo: autor pela obra, parte pelo todo, marca pelo produto."
+      },
+      {
+       "t": "De oposição",
+       "x": "Antítese aproxima contrários. Paradoxo junta contrários que parecem impossíveis. Ironia diz o oposto do que pensa."
+      }
+     ],
+     "exemplo": {
+      "p": "\"É ferida que dói e não se sente.\" Que figura é essa?",
+      "passos": [
+       "Doer e não sentir se opõem",
+       "Os dois acontecem ao mesmo tempo",
+       "Isso parece impossível",
+       "Resposta: paradoxo"
+      ]
+     },
+     "cuidado": "Na antítese, os contrários convivem: \"dia e noite\". No paradoxo, eles se contradizem na mesma ideia."
+    }
+   },
+   {
+    "id": "lin-3",
+    "nome": "Variação linguística",
+    "guia": {
+     "ideia": "A língua muda conforme o lugar, a época, o grupo e a situação. Nenhuma variedade é inferior.",
+     "macete": "Pergunte: <b>onde</b> (regional), <b>quando</b> (histórica), <b>quem</b> (social), <b>em que situação</b> (formal ou informal).",
+     "passos": [
+      {
+       "t": "A língua muda",
+       "x": "No espaço, no tempo, no grupo social e na situação. Mudança não é defeito."
+      },
+      {
+       "t": "Formal e informal",
+       "x": "A norma-padrão é uma das variedades. É cobrada em provas e documentos. A informal cabe na conversa."
+      },
+      {
+       "t": "No ENEM",
+       "x": "A resposta certa costuma <b>reconhecer</b> a variedade e sua função. Desconfie da opção que chama de erro ou ignorância."
+      }
+     ],
+     "exemplo": {
+      "p": "Um cordel escreve \"nóis vai\". A questão pergunta o efeito. Como pensar?",
+      "passos": [
+       "Quem fala? Um personagem popular",
+       "Para quê? Marcar origem e voz",
+       "Há julgamento? O texto valoriza a fala",
+       "Resposta: caracteriza o grupo social do personagem"
+      ]
+     },
+     "cuidado": "Dizer que toda forma vale em qualquer lugar também é errado. O critério é a adequação."
+    }
+   },
+   {
+    "id": "lin-4",
+    "nome": "Redação dissertativa",
+    "guia": {
+     "ideia": "A dissertação defende um ponto de vista com argumentos. No ENEM, termina com uma proposta de intervenção.",
+     "macete": "Proposta completa: <b>quem</b> faz, <b>o quê</b>, <b>como</b>, <b>para quê</b> e um <b>detalhe</b>.",
+     "passos": [
+      {
+       "t": "Antes de escrever",
+       "x": "Leia o tema e sublinhe as palavras centrais. Fugir do tema zera. Reserve 10 minutos para o plano."
+      },
+      {
+       "t": "Introdução",
+       "x": "Contexto em uma ou duas frases, o problema e a <b>tese</b>, com os dois argumentos que virão."
+      },
+      {
+       "t": "Desenvolvimento",
+       "x": "Dois parágrafos. Em cada um: ideia, explicação, exemplo ou dado e fechamento. Ligue com conectivos."
+      },
+      {
+       "t": "Conclusão no ENEM",
+       "x": "Proposta com cinco itens: <b>agente, ação, meio, finalidade e detalhe</b>. Respeite os direitos humanos."
+      }
+     ],
+     "exemplo": {
+      "p": "\"O governo deve investir em educação.\" Como completar esta proposta?",
+      "passos": [
+       "Agente: Ministério da Educação",
+       "Ação e meio: criar oficinas digitais nas escolas, com verba federal",
+       "Finalidade: reduzir a exclusão digital de idosos",
+       "Detalhe: aulas aos sábados, com monitores"
+      ]
+     },
+     "cuidado": "Repertório só vale se conversar com o argumento. Citação decorada e solta não ajuda."
+    }
+   }
+  ]
+ },
+ {
+  "id": "fac",
+  "nome": "Trabalhos e TCC",
+  "area": "Faculdade e pós",
+  "topicos": [
+   {
+    "id": "fac-1",
+    "nome": "Escolher tema e problema",
+    "guia": {
+     "ideia": "O tema diz o assunto. O problema é a pergunta que o trabalho vai responder.",
+     "macete": "Um bom problema é uma <b>pergunta</b> que dá para responder com o tempo e os dados que você tem.",
+     "passos": [
+      {
+       "t": "Comece pelo incômodo",
+       "x": "O que no trabalho ou no curso dá errado sempre? Daí sai um tema com sentido para você."
+      },
+      {
+       "t": "Recorte",
+       "x": "Diminua com três perguntas: <b>quem, onde e quando</b>. \"Segurança\" vira \"phishing em um hospital, em 2026\"."
+      },
+      {
+       "t": "Pergunta, objetivo e justificativa",
+       "x": "Pergunta: o que quero saber. Objetivo: o que vou fazer. Justificativa: por que importa."
+      }
+     ],
+     "exemplo": {
+      "p": "Transforme \"computação em nuvem\" em um problema de pesquisa.",
+      "passos": [
+       "Quem? Pequenas empresas",
+       "O quê? O custo de sair do servidor próprio",
+       "Onde e quando? Em Sergipe, nos últimos 2 anos",
+       "Resposta: a mudança para a nuvem reduziu o custo de TI de pequenas empresas de Sergipe?"
+      ]
+     },
+     "cuidado": "Se a resposta é só sim ou não, sem dado para medir, reescreva a pergunta."
+    }
+   },
+   {
+    "id": "fac-2",
+    "nome": "Tipos de pesquisa",
+    "guia": {
+     "ideia": "O método explica como a resposta será encontrada.",
+     "macete": "<b>Bibliográfica</b>: usa livros e artigos. <b>Estudo de caso</b>: olha um caso a fundo. <b>Quantitativa</b>: números. <b>Qualitativa</b>: significados.",
+     "passos": [
+      {
+       "t": "Pelo caminho",
+       "x": "Bibliográfica, documental, de campo, estudo de caso, experimental."
+      },
+      {
+       "t": "Pelo tipo de dado",
+       "x": "<b>Quantitativa</b> mede. <b>Qualitativa</b> interpreta. A mista usa as duas."
+      },
+      {
+       "t": "Pelo objetivo",
+       "x": "Exploratória conhece um assunto novo. Descritiva mostra como é. Explicativa busca a causa."
+      },
+      {
+       "t": "Escolher",
+       "x": "Pergunte: que dado eu consigo mesmo obter no meu prazo?"
+      }
+     ],
+     "exemplo": {
+      "p": "Você quer entender por que colegas não usam a senha forte. Que método cabe?",
+      "passos": [
+       "A pergunta é \"por quê\", sobre motivos",
+       "Entrevistas mostram motivos",
+       "Poucas pessoas, mais fundo",
+       "Resposta: qualitativa, com entrevistas"
+      ]
+     },
+     "cuidado": "Pesquisa com pessoas pode exigir aprovação do Comitê de Ética <b>antes</b> de coletar dados."
+    }
+   },
+   {
+    "id": "fac-3",
+    "nome": "Citações (ABNT NBR 10520)",
+    "guia": {
+     "ideia": "Toda ideia de outro autor precisa de crédito. A citação pode ser direta, com as palavras dele, ou indireta, com as suas.",
+     "macete": "Direta com <b>mais de 3 linhas</b>: recuo de <b>4 cm</b>, letra menor e sem aspas. <b>Até 3 linhas</b>: no texto, com aspas.",
+     "passos": [
+      {
+       "t": "Direta",
+       "x": "As palavras exatas do autor. Curta, até 3 linhas: entre aspas, no texto. Longa: recuo, letra menor, sem aspas."
+      },
+      {
+       "t": "Indireta",
+       "x": "A ideia com suas palavras. Precisa de autor e ano. A página é opcional."
+      },
+      {
+       "t": "Citação de citação",
+       "x": "Você leu Silva dentro do livro de Souza. Use <b>apud</b>, só quando não achar o original."
+      },
+      {
+       "t": "Forma atual",
+       "x": "Desde 2023, o nome entre parênteses vai só com a inicial maiúscula: (Silva, 2024, p. 10)."
+      }
+     ],
+     "exemplo": {
+      "p": "Transforme em citação indireta: \"O phishing explora a pressa das pessoas\" (Lima, 2025, p. 8).",
+      "passos": [
+       "Entenda a ideia: a pressa facilita o golpe",
+       "Escreva do seu jeito",
+       "Dê o crédito",
+       "Resposta: Segundo Lima (2025), o golpe funciona melhor com quem está com pressa"
+      ]
+     },
+     "cuidado": "Trocar três palavras por sinônimos ainda é plágio se não houver crédito."
+    }
+   },
+   {
+    "id": "fac-4",
+    "nome": "Referências (ABNT NBR 6023)",
+    "guia": {
+     "ideia": "A lista de referências mostra todas as fontes citadas no trabalho.",
+     "macete": "Livro: <b>SOBRENOME, Nome. Título. Edição. Cidade: Editora, ano.</b> Fonte da internet leva também \"Disponível em\" e \"Acesso em\".",
+     "passos": [
+      {
+       "t": "Livro",
+       "x": "SOBRENOME, Nome. <b>Título</b>. Edição. Cidade: Editora, ano."
+      },
+      {
+       "t": "Artigo",
+       "x": "SOBRENOME, Nome. Título do artigo. <b>Nome da revista</b>, cidade, volume, número, páginas, ano."
+      },
+      {
+       "t": "Site",
+       "x": "Autor ou entidade. <b>Título</b>. Ano. Disponível em: endereço. Acesso em: dia mês ano."
+      },
+      {
+       "t": "Forma",
+       "x": "Alinhada à esquerda, espaço simples, uma linha em branco entre elas."
+      }
+     ],
+     "exemplo": {
+      "p": "Monte a referência: livro \"Redes\", de Ana Costa, 2ª edição, editora Alfa, São Paulo, 2024.",
+      "passos": [
+       "Sobrenome primeiro: COSTA, Ana.",
+       "Título em destaque e edição: Redes. 2. ed.",
+       "Local, editora e ano: São Paulo: Alfa, 2024.",
+       "Resposta: COSTA, Ana. Redes. 2. ed. São Paulo: Alfa, 2024."
+      ]
+     },
+     "cuidado": "Programas ajudam, mas erram. Confira cada referência gerada por gerador ou IA: ela pode nem existir."
+    }
+   },
+   {
+    "id": "fac-5",
+    "nome": "Apresentar o trabalho",
+    "guia": {
+     "ideia": "A apresentação mostra o caminho: pergunta, método, resultado e conclusão.",
+     "macete": "Regra simples: <b>uma ideia por slide</b> e pouco texto. Ensaie com relógio.",
+     "passos": [
+      {
+       "t": "Tempo",
+       "x": "Para 15 minutos, cerca de 10 slides. Metade do tempo vai para método e resultados."
+      },
+      {
+       "t": "Slide",
+       "x": "Um título que já diz a conclusão. Uma imagem ou três linhas. Letra grande."
+      },
+      {
+       "t": "Fala",
+       "x": "Ensaie em voz alta, com relógio, duas vezes. Leve o começo decorado: ajuda no nervosismo."
+      },
+      {
+       "t": "Perguntas",
+       "x": "Ouça até o fim, repita com suas palavras e responda curto."
+      }
+     ],
+     "exemplo": {
+      "p": "Um slide tem o título \"Resultados\" e 12 linhas. Como melhorar?",
+      "passos": [
+       "Qual é a descoberta principal?",
+       "Ponha no título: \"Treino reduziu cliques pela metade\"",
+       "Deixe só o gráfico",
+       "Resposta: o resto você fala"
+      ]
+     },
+     "cuidado": "Não leia o slide. A banca lê mais rápido do que você fala."
+    }
+   }
+  ]
+ },
+ {
+  "id": "enf",
+  "nome": "Fundamentos de enfermagem",
+  "area": "Enfermagem",
+  "topicos": [
+   {
+    "id": "enf-1",
+    "nome": "Sinais vitais",
+    "guia": {
+     "ideia": "Temperatura, pulso, respiração, pressão e saturação mostram depressa como o corpo está.",
+     "macete": "Adulto em repouso, valores comuns: pulso <b>60 a 100</b> por minuto, respiração <b>12 a 20</b>, saturação <b>95% ou mais</b>. Siga sempre o protocolo do serviço.",
+     "passos": [
+      {
+       "t": "O que se mede",
+       "x": "São cinco medidas: <b>temperatura, pulso, respiração, pressão arterial e saturação de oxigênio</b>. A dor costuma ser avaliada junto."
+      },
+      {
+       "t": "Antes de medir",
+       "x": "Deixe a pessoa descansar alguns minutos, sentada e com o braço apoiado na altura do coração. Conversa, bexiga cheia e esforço alteram a pressão."
+      },
+      {
+       "t": "Como contar",
+       "x": "Conte o pulso por <b>1 minuto inteiro</b> se estiver irregular. Conte a respiração sem avisar, porque a pessoa muda o ritmo quando percebe."
+      }
+     ],
+     "exemplo": {
+      "p": "Repouso: pulso 112, respiração 24, saturação 91%. O que chama atenção?",
+      "passos": [
+       "Pulso acima de 100: taquicardia",
+       "Respiração acima de 20: taquipneia",
+       "Saturação abaixo de 95%",
+       "Resposta: avaliar a pessoa, comunicar logo e registrar com horário"
+      ]
+     },
+     "cuidado": "Um número sozinho não fecha a avaliação. Quem tem doença pulmonar crônica pode ter outra meta de saturação.",
+     "termos": "sinais vitais; pressão arterial; frequência cardíaca; saturação"
+    }
+   },
+   {
+    "id": "enf-2",
+    "nome": "Higiene das mãos",
+    "guia": {
+     "ideia": "É a medida mais simples para evitar infecção ligada ao cuidado.",
+     "macete": "Os 5 momentos da OMS: <b>antes</b> de tocar o paciente, <b>antes</b> de procedimento limpo, <b>após</b> risco com fluidos, <b>após</b> tocar o paciente, <b>após</b> tocar o que está perto dele.",
+     "passos": [
+      {
+       "t": "Por que importa",
+       "x": "As mãos levam microrganismos de uma pessoa para outra. Muita infecção no serviço de saúde começa assim."
+      },
+      {
+       "t": "Os 5 momentos",
+       "x": "Dois são <b>antes</b>: tocar o paciente e fazer procedimento limpo. Três são <b>depois</b>: risco com fluidos, tocar o paciente e tocar o que está perto dele."
+      },
+      {
+       "t": "Álcool ou sabão",
+       "x": "Álcool a 70% serve quando as mãos parecem limpas, por 20 a 30 segundos. Água e sabão quando há sujeira visível, de 40 a 60 segundos."
+      }
+     ],
+     "exemplo": {
+      "p": "Você vai trocar um curativo. Em que horas higienizar?",
+      "passos": [
+       "Antes de tocar o paciente",
+       "Antes do procedimento limpo e de calçar as luvas",
+       "Depois de tirar as luvas",
+       "Resposta: nas três, porque a luva pode furar e contamina ao ser retirada"
+      ]
+     },
+     "cuidado": "A luva não substitui a higiene. Trocar de luva entre pacientes sem higienizar as mãos é erro.",
+     "termos": "higiene das mãos; higienização; infecção; precaução"
+    }
+   },
+   {
+    "id": "enf-3",
+    "nome": "Medicação segura",
+    "guia": {
+     "ideia": "A maioria dos erros se evita conferindo antes, durante e depois.",
+     "macete": "Confira sempre: <b>paciente, medicamento, dose, via, hora</b> e <b>registro</b> certos. Muitos serviços usam listas com 9 itens ou mais.",
+     "passos": [
+      {
+       "t": "Conferir",
+       "x": "Confira paciente, medicamento, dose, via e hora. Depois, <b>registre</b>. Pergunte sobre alergias antes."
+      },
+      {
+       "t": "A conta das gotas",
+       "x": "Em macrogotas: <b>volume ÷ (3 × horas)</b>. O 3 vem de 60 minutos ÷ 20 gotas. Em microgotas por minuto: <b>volume ÷ horas</b>."
+      },
+      {
+       "t": "A regra de três",
+       "x": "Escreva o que há no frasco e, embaixo, o que foi prescrito, com as mesmas unidades."
+      }
+     ],
+     "exemplo": {
+      "p": "Prescrição: 250 mg. Frasco: 500 mg em 10 mL. Quantos mL?",
+      "passos": [
+       "Escreva 500 mg para 10 mL",
+       "Embaixo, 250 mg para x mL",
+       "x = 250 × 10 ÷ 500",
+       "Resposta: 5 mL"
+      ]
+     },
+     "cuidado": "Dose estranha, letra ilegível ou dúvida: pare e confirme com quem prescreveu. Este conteúdo é para estudo e não substitui o protocolo do serviço.",
+     "termos": "administração de medicamentos; gotejamento; dose; prescrição"
+    }
+   },
+   {
+    "id": "enf-4",
+    "nome": "Processo de enfermagem",
+    "guia": {
+     "ideia": "É o método que organiza o cuidado, da coleta de dados até ver se funcionou.",
+     "macete": "As 5 etapas: <b>avaliação, diagnóstico, planejamento, implementação e evolução</b>.",
+     "passos": [
+      {
+       "t": "Para que serve",
+       "x": "O processo organiza o raciocínio e deixa registrado o porquê de cada cuidado."
+      },
+      {
+       "t": "As etapas",
+       "x": "<b>Avaliação</b> colhe dados. <b>Diagnóstico</b> interpreta. <b>Planejamento</b> define resultado e prescrição. <b>Implementação</b> executa. <b>Evolução</b> confere."
+      },
+      {
+       "t": "Quem faz",
+       "x": "Toda a equipe participa. Diagnóstico e prescrição de enfermagem cabem ao <b>enfermeiro</b>. O técnico executa e anota."
+      }
+     ],
+     "exemplo": {
+      "p": "Idoso acamado, pele do sacro avermelhada. Como aplicar?",
+      "passos": [
+       "Avaliação: examinar a pele e aplicar Braden",
+       "Diagnóstico: risco de lesão por pressão",
+       "Planejamento e implementação: mudar de posição e hidratar a pele",
+       "Resposta: na evolução, conferir se a pele melhorou e ajustar o plano"
+      ]
+     },
+     "cuidado": "Não confunda: o diagnóstico médico nomeia a doença. O de enfermagem descreve a resposta da pessoa.",
+     "termos": "processo de enfermagem; sistematização da assistência; diagnóstico de enfermagem",
+     "fonte": {
+      "n": "Resolução Cofen nº 736/2024",
+      "link": "https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/",
+      "dia": "28/12/2026"
+     }
+    }
+   },
+   {
+    "id": "enf-5",
+    "nome": "Lesão por pressão",
+    "guia": {
+     "ideia": "Pressão prolongada sobre um osso fecha a circulação e fere a pele.",
+     "macete": "Estágio 1: pele íntegra com <b>vermelhidão que não some</b> ao apertar. Estágio 2: perda parcial. Estágio 3: <b>gordura</b> visível. Estágio 4: <b>músculo ou osso</b>.",
+     "passos": [
+      {
+       "t": "Por que aparece",
+       "x": "Pressão, atrito, umidade, má nutrição e pouca mobilidade somam forças contra a pele."
+      },
+      {
+       "t": "Os estágios",
+       "x": "1: pele inteira, vermelhidão que não some. 2: perda parcial ou bolha. 3: aparece gordura. 4: aparece músculo, tendão ou osso. Coberta por tecido morto: <b>não classificável</b>."
+      },
+      {
+       "t": "Prevenir",
+       "x": "Mude a posição conforme o plano, em geral <b>a cada 2 horas</b> no leito. Alivie os calcanhares, cuide da umidade e da alimentação."
+      }
+     ],
+     "exemplo": {
+      "p": "Bolha com líquido claro no calcanhar. Qual estágio?",
+      "passos": [
+       "A pele não está mais íntegra",
+       "Não se vê gordura",
+       "A perda é parcial",
+       "Resposta: estágio 2"
+      ]
+     },
+     "cuidado": "Não massageie área avermelhada sobre osso. Isso pode piorar a lesão.",
+     "termos": "lesão por pressão; escala de Braden; mudança de decúbito"
+    }
+   }
+  ]
+ },
+ {
+  "id": "art",
+  "nome": "História da arte",
+  "area": "Artes",
+  "topicos": [
+   {
+    "id": "art-1",
+    "nome": "Ler uma imagem",
+    "guia": {
+     "ideia": "Antes de decorar datas, aprenda a olhar: linha, forma, cor, luz, espaço e composição.",
+     "macete": "Três perguntas: <b>o que vejo?</b> <b>como foi feito?</b> <b>o que isso quer dizer?</b> Nessa ordem.",
+     "passos": [
+      {
+       "t": "Descrever",
+       "x": "Diga o que está ali, sem opinar: pessoas, objetos, cores, luz e lugar. Demore um minuto olhando."
+      },
+      {
+       "t": "Analisar",
+       "x": "Veja como foi feito. Para onde o olho vai primeiro? As linhas são retas ou agitadas? A luz vem de onde?"
+      },
+      {
+       "t": "Interpretar",
+       "x": "Junte com a época, o autor e o título. Só então diga o que a obra pode significar."
+      }
+     ],
+     "exemplo": {
+      "p": "Pintura com figura pequena, céu imenso e cores frias. O que dizer?",
+      "passos": [
+       "Descrever: pessoa sozinha diante do céu",
+       "Analisar: contraste de tamanho e tons frios",
+       "Interpretar: a composição diminui a pessoa",
+       "Resposta: sugere solidão ou a força da natureza"
+      ]
+     },
+     "cuidado": "\"Gostei\" não é análise. Diga o que na imagem causou a sensação.",
+     "termos": "composição visual; linguagem visual; elementos da arte"
+    }
+   },
+   {
+    "id": "art-2",
+    "nome": "Renascimento",
+    "guia": {
+     "ideia": "Entre os séculos XIV e XVI, artistas retomam a Antiguidade e colocam o ser humano no centro.",
+     "macete": "Marcas: <b>perspectiva</b>, <b>proporção</b>, estudo do corpo e equilíbrio. Nomes: Leonardo, Michelangelo e Rafael.",
+     "passos": [
+      {
+       "t": "O contexto",
+       "x": "Cidades italianas ricas, como <b>Florença</b>, e famílias como os Médici pagavam artistas. É o mecenato."
+      },
+      {
+       "t": "As novidades",
+       "x": "Perspectiva com ponto de fuga, estudo do corpo e uso da tinta a óleo."
+      },
+      {
+       "t": "Os nomes",
+       "x": "<b>Leonardo</b>: Mona Lisa e A Última Ceia. <b>Michelangelo</b>: Davi e Capela Sistina. <b>Rafael</b>: A Escola de Atenas."
+      }
+     ],
+     "exemplo": {
+      "p": "Por que A Última Ceia é renascentista?",
+      "passos": [
+       "As linhas da sala convergem para a cabeça de Cristo",
+       "Os apóstolos formam grupos equilibrados",
+       "Cada rosto mostra uma emoção",
+       "Resposta: une perspectiva, ordem e interesse pelo humano"
+      ]
+     },
+     "cuidado": "Tema religioso não quer dizer medieval. O Renascimento pintou muitos, mas com outra forma.",
+     "termos": "Renascimento; perspectiva; humanismo; Leonardo da Vinci"
+    }
+   },
+   {
+    "id": "art-3",
+    "nome": "Barroco",
+    "guia": {
+     "ideia": "No século XVII, a arte busca emoção: drama, movimento e luz intensa.",
+     "macete": "Renascimento é <b>equilíbrio</b>. Barroco é <b>contraste</b>. O claro-escuro forte é a grande marca.",
+     "passos": [
+      {
+       "t": "O contexto",
+       "x": "A Igreja Católica reagia à Reforma Protestante e queria imagens que emocionassem."
+      },
+      {
+       "t": "A forma",
+       "x": "Diagonais, corpos em movimento, luz forte contra fundo escuro e muito ornamento."
+      },
+      {
+       "t": "No Brasil",
+       "x": "Chegou forte no século XVIII, com o ouro de <b>Minas Gerais</b>. Destaques: Aleijadinho na escultura e Mestre Ataíde na pintura."
+      }
+     ],
+     "exemplo": {
+      "p": "Compare o Davi de Michelangelo com o de Bernini.",
+      "passos": [
+       "Michelangelo: parado, antes da luta",
+       "Bernini: corpo torcido, lançando a pedra",
+       "Um é calma, o outro é ação",
+       "Resposta: o primeiro é renascentista, e o segundo é barroco"
+      ]
+     },
+     "cuidado": "O Barroco brasileiro é mais tardio que o europeu. Não erre o século.",
+     "termos": "Barroco; Aleijadinho; claro-escuro; Contrarreforma"
+    }
+   },
+   {
+    "id": "art-4",
+    "nome": "Impressionismo",
+    "guia": {
+     "ideia": "No fim do século XIX, pintores saem do ateliê para registrar a luz do momento.",
+     "macete": "Pinceladas <b>soltas e visíveis</b>, cena do dia a dia e pintura <b>ao ar livre</b>. O tema real é a luz.",
+     "passos": [
+      {
+       "t": "O que mudou",
+       "x": "A tinta em tubo facilitou pintar na rua. A fotografia já registrava a realidade, e o pintor ficou livre para outra busca."
+      },
+      {
+       "t": "A técnica",
+       "x": "Pinceladas curtas, cores lado a lado e sombras coloridas, em vez de preto."
+      },
+      {
+       "t": "Os nomes",
+       "x": "Monet, Renoir, Degas, Pissarro e <b>Berthe Morisot</b>. Depois vêm os pós-impressionistas: Van Gogh, Cézanne e Gauguin."
+      }
+     ],
+     "exemplo": {
+      "p": "Um quadro mostra um lago com manchas de cor, quase sem contorno. Como identificar?",
+      "passos": [
+       "O tema é simples, sem história heroica",
+       "A pincelada aparece",
+       "O reflexo e a luz são o centro",
+       "Resposta: características impressionistas, como nas Ninfeias de Monet"
+      ]
+     },
+     "cuidado": "Impressionismo não é Expressionismo. O primeiro registra a luz, e o segundo deforma para mostrar emoção.",
+     "termos": "Impressionismo; Monet; pós-impressionismo"
+    }
+   },
+   {
+    "id": "art-5",
+    "nome": "Modernismo no Brasil",
+    "guia": {
+     "ideia": "A Semana de Arte Moderna de 1922, em São Paulo, defendeu uma arte livre das regras e com cara brasileira.",
+     "macete": "<b>Antropofagia</b>: \"devorar\" a influência de fora e criar algo próprio. \"Abaporu\", de Tarsila, inspirou o manifesto.",
+     "passos": [
+      {
+       "t": "Antes de 22",
+       "x": "Em 1917, a exposição de <b>Anita Malfatti</b> recebeu uma crítica dura de Monteiro Lobato e uniu os modernistas."
+      },
+      {
+       "t": "A Semana",
+       "x": "De 13 a 17 de fevereiro de 1922, no Theatro Municipal de São Paulo, houve música, poesia e artes visuais. Parte do público vaiou."
+      },
+      {
+       "t": "Depois",
+       "x": "Vieram o Manifesto Antropófago, em 1928, e uma fase mais social, com <b>Portinari</b>."
+      }
+     ],
+     "exemplo": {
+      "p": "Por que o Abaporu é antropófago?",
+      "passos": [
+       "Usa ideias vindas da arte europeia",
+       "Traz cacto, sol e cores brasileiras",
+       "Deforma o corpo de propósito",
+       "Resposta: \"devora\" o que vem de fora e cria algo próprio"
+      ]
+     },
+     "cuidado": "Tarsila não esteve na Semana de 1922. É pegadinha comum.",
+     "termos": "Semana de Arte Moderna; Modernismo; Tarsila do Amaral; antropofagia"
+    }
+   }
+  ]
+ },
+ {
+  "id": "prg",
+  "nome": "Lógica de programação",
+  "area": "Programação",
+  "topicos": [
+   {
+    "id": "prg-1",
+    "nome": "Variáveis e tipos",
+    "guia": {
+     "ideia": "Variável é um nome que aponta para um valor guardado na memória.",
+     "macete": "Tipos básicos: <b>texto, inteiro, decimal e verdadeiro/falso</b>. O que você digita chega como texto.",
+     "passos": [
+      {
+       "t": "Guardar",
+       "x": "<b>idade = 30</b> guarda 30 com o nome idade. Depois, use o nome no lugar do número."
+      },
+      {
+       "t": "Os tipos",
+       "x": "Texto vai entre aspas: \"Ana\". Inteiro: 30. Decimal usa ponto: 1.75. Lógico: True ou False."
+      },
+      {
+       "t": "Converter",
+       "x": "Texto não soma como número. Em Python, <b>int(\"30\")</b> vira o número 30."
+      }
+     ],
+     "exemplo": {
+      "p": "Peça dois números e some, em Python.",
+      "passos": [
+       "a = int(input(\"Primeiro: \"))",
+       "b = int(input(\"Segundo: \"))",
+       "print(a + b)",
+       "Resposta: sem o int, \"2\" e \"3\" virariam \"23\""
+      ]
+     },
+     "cuidado": "O nome diferencia maiúsculas: Idade e idade são duas variáveis em Python.",
+     "termos": "variáveis; tipos de dados; Python"
+    }
+   },
+   {
+    "id": "prg-2",
+    "nome": "Condições",
+    "guia": {
+     "ideia": "O programa escolhe um caminho conforme a resposta de uma pergunta.",
+     "macete": "<b>e</b> exige tudo verdadeiro. <b>ou</b> aceita um só. Teste sempre o valor do limite.",
+     "passos": [
+      {
+       "t": "Se, senão",
+       "x": "<b>if</b> testa. <b>else</b> é o que sobra. Em Python, o recuo mostra o que está dentro."
+      },
+      {
+       "t": "Vários casos",
+       "x": "Com <b>elif</b>, o programa para no primeiro que for verdadeiro. Por isso a ordem importa."
+      },
+      {
+       "t": "Juntar condições",
+       "x": "<b>and</b> exige as duas. <b>or</b> aceita uma. <b>not</b> inverte."
+      }
+     ],
+     "exemplo": {
+      "p": "Nota 7 ou mais passa, de 5 a 6,9 recupera, abaixo reprova.",
+      "passos": [
+       "if nota >= 7: aprovado",
+       "elif nota >= 5: recuperação",
+       "else: reprovado",
+       "Resposta: teste 7, 6.9, 5 e 4.9, que são os limites"
+      ]
+     },
+     "cuidado": "Se você testar nota >= 5 primeiro, quem tirou 9 cai em recuperação.",
+     "termos": "estrutura condicional; if; else; operadores lógicos"
+    }
+   },
+   {
+    "id": "prg-3",
+    "nome": "Repetição",
+    "guia": {
+     "ideia": "Um laço repete um bloco sem copiar o código.",
+     "macete": "<b>for</b> quando você sabe por onde passar. <b>while</b> enquanto algo for verdade. Garanta que ele termina.",
+     "passos": [
+      {
+       "t": "Percorrer",
+       "x": "<b>for nome in nomes:</b> passa por cada item da lista, do primeiro ao último."
+      },
+      {
+       "t": "Enquanto",
+       "x": "<b>while tentativas < 3:</b> repete enquanto for verdade. Algo lá dentro precisa mudar a condição."
+      },
+      {
+       "t": "Acumular",
+       "x": "Comece com <b>total = 0</b> antes do laço e some dentro dele."
+      }
+     ],
+     "exemplo": {
+      "p": "Some os números de 1 a 5.",
+      "passos": [
+       "total = 0",
+       "for i in range(1, 6):",
+       "total = total + i, dentro do laço",
+       "Resposta: 15"
+      ]
+     },
+     "cuidado": "Se total = 0 ficar dentro do laço, ele zera a cada volta.",
+     "termos": "laço de repetição; for; while"
+    }
+   },
+   {
+    "id": "prg-4",
+    "nome": "Funções",
+    "guia": {
+     "ideia": "Função é um bloco com nome que recebe dados, faz uma tarefa e pode devolver um resultado.",
+     "macete": "<b>return</b> devolve o valor para quem chamou. <b>print</b> só mostra na tela.",
+     "passos": [
+      {
+       "t": "Criar e chamar",
+       "x": "<b>def dobro(n): return n * 2</b> cria. <b>dobro(4)</b> chama e vale 8."
+      },
+      {
+       "t": "Uma tarefa",
+       "x": "Boa função faz uma coisa só e tem nome de ação: calcular_total, enviar_email."
+      },
+      {
+       "t": "Testar",
+       "x": "Chame com casos simples e com os estranhos: zero, vazio, negativo."
+      }
+     ],
+     "exemplo": {
+      "p": "Faça uma função que calcula 10% de desconto.",
+      "passos": [
+       "def com_desconto(preco):",
+       "return preco * 0.9",
+       "print(com_desconto(50))",
+       "Resposta: 45.0"
+      ]
+     },
+     "cuidado": "Mostrar com print não devolve. Quem chamou recebe None e a conta seguinte quebra.",
+     "termos": "funções; parâmetros; retorno; escopo"
+    }
+   },
+   {
+    "id": "prg-5",
+    "nome": "Git e versões",
+    "guia": {
+     "ideia": "Git guarda o histórico do projeto e permite voltar ou trabalhar em paralelo.",
+     "macete": "Caminho básico: <b>git add</b>, <b>git commit</b>, <b>git push</b>. Escolher, gravar e enviar.",
+     "passos": [
+      {
+       "t": "Os três lugares",
+       "x": "Seus arquivos, a <b>área de preparação</b> (git add) e o <b>histórico</b> (git commit)."
+      },
+      {
+       "t": "Branch e merge",
+       "x": "Crie uma linha com <b>git switch -c nova-tela</b>. Quando ficar pronta, junte com <b>git merge</b>."
+      },
+      {
+       "t": "Boa mensagem",
+       "x": "Diga o que mudou: \"Corrige cálculo do frete\". \"Ajustes\" não ajuda ninguém depois."
+      }
+     ],
+     "exemplo": {
+      "p": "Corrigir um erro sem mexer na versão principal.",
+      "passos": [
+       "git switch -c corrige-login",
+       "alterar e testar o arquivo",
+       "git add login.py e git commit -m \"Corrige login vazio\"",
+       "Resposta: git push -u origin corrige-login e abrir um pull request"
+      ]
+     },
+     "cuidado": "Nunca grave senhas no repositório. Mesmo apagadas depois, elas continuam no histórico.",
+     "termos": "Git; GitHub; controle de versão; branch"
+    }
+   }
+  ]
+ }
+]

@@ -1,5 +1,5 @@
 // Telas do Laboratório: viagem do pacote, sub-redes e chamados.
-import * as R from '/redes.js';
+import * as R from './redes.js';
 export function laboratorio(X) {
   const { esc, avisar, salvar, draw, ir } = X; let V = { v: 0, i: 0, resp: null }, S = { pref: 26, n: 77 }, E = null, C = null, anim = [], ordem = null;
   const $ = (q) => document.querySelector(q), lab = () => (X.P.lab ||= { chamados: {}, contas: [0, 0], viagens: {} }), ABAS = [['viagem', 'Viagem do pacote'], ['subredes', 'Sub-redes'], ['chamados', 'Chamados de suporte']];

@@ -134,7 +134,7 @@ export const novoPerfil = (x = {}) => ({
 
 // ---------- Prática: revisões espaçadas, questões e caderno de erros ----------
 // revisao[id] = { nivel, prox } · erros[id] = { dia, seguidas, prox, nota } · treinos = [[dia, id, acertou]]
-function PRATICA() { return { cartoes: [], revisao: {}, erros: {}, treinos: [], onde: {}, tirados: [], biblioteca: '', noticias: null, planos: [], notas: [], questoes: [], simulados: [], redacoes: [], tarefas: [], guardados: [] }; }
+function PRATICA() { return { cartoes: [], revisao: {}, erros: {}, treinos: [], onde: {}, tirados: [], biblioteca: '', noticias: null, planos: [], notas: [], questoes: [], simulados: [], redacoes: [], tarefas: [], guardados: [], aulas: {} }; }
 export const completar = (p) => { for (const [k, v] of Object.entries(PRATICA())) p[k] ??= v; return p; }; // perfis de versões anteriores
 export const ESPERA = [1, 3, 7, 30, 90];
 const topicosDe = (p) => p.materias.flatMap((m) => (m.topicos || []).map((t) => ({ ...t, materia: m })));
@@ -211,7 +211,7 @@ export function juntar(a, b) {
   for (const k of ['planos', 'notas', 'questoes', 'simulados', 'redacoes', 'tarefas', 'guardados']) r[k] = maisNovo(n[k], o[k]);
   r.cartoes = porId(n.cartoes, o.cartoes); r.datas = porId(n.datas, o.datas);
   if (n.lab || o.lab) { const x = n.lab || {}, y = o.lab || {}; r.lab = { chamados: { ...y.chamados, ...x.chamados }, viagens: { ...y.viagens, ...x.viagens }, contas: (x.contas?.[1] || 0) >= (y.contas?.[1] || 0) ? x.contas || [0, 0] : y.contas }; }
-  r.revisao = novos(n.revisao, o.revisao); r.erros = novos(n.erros, o.erros); r.onde = novos(n.onde, o.onde);
+  r.revisao = novos(n.revisao, o.revisao); r.erros = novos(n.erros, o.erros); r.onde = novos(n.onde, o.onde); r.aulas = novos(n.aulas, o.aulas);
   r.materias = porId(n.materias, o.materias).map((m) => {
     const y = o.materias.find((x) => x.id === m.id); if (!y || y === m) return m;
     if (m.tipo === 'aulas') { const novo = (y.em || 0) > (m.em || 0), une = (k) => ({ ...(novo ? m : y)[k], ...(novo ? y : m)[k] }); return { ...m, ...(novo && { feitas: Math.min(y.feitas, m.total), em: y.em }), ...((m.sei || y.sei) && { sei: une('sei') }), ...((m.provas || y.provas) && { provas: une('provas') }) }; }
@@ -290,7 +290,7 @@ export function semana(perfil, hoje) {
 export const calor = (perfil, hoje, semanas = 12) => { const ini = somar(hoje, -((diaSemana(hoje) + 6) % 7) - 7 * (semanas - 1)), v = {}; for (const x of perfil.sessoes) v[x.dia] = (v[x.dia] || 0) + x.min; return Array.from({ length: entre(ini, hoje) + 1 }, (_, i) => { const s = somar(ini, i); return { dia: s, min: v[s] || 0 }; }); };
 export const doPlano = (perfil, id) => { const ms = perfil.materias.filter((m) => m.plano === id), a = ms.map(andamento), f = a.reduce((x, y) => x + y.feitos, 0), t = a.reduce((x, y) => x + y.total, 0); return { materias: ms, feitos: f, total: t, pct: t ? Math.round((f / t) * 100) : 0 }; };
 
-const semAcento = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+export const semAcento = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 export function buscar(perfil, base, termo, cursos = [], limite = 8) {
   const ps = semAcento(termo).split(/\s+/).filter(Boolean); if (!ps.length || ps.join('').length < 2) return [];
   const tem = (...x) => { const t = semAcento(x.join(' ')); return ps.every((p) => t.includes(p)); }, r = [], por = (tipo, l) => l.length && r.push({ tipo, itens: l.slice(0, limite) });
@@ -406,7 +406,7 @@ export function ordenar(itens, { assunto, contexto = '', bloco = 25, tipo = '', 
     const noTitulo = conta(p, t) / p.length, noTodo = conta(p, tudo) / p.length, ctx = c.length ? conta(c, tudo) > 0 : true;
     // Corta o que só cita o assunto de passagem. Assunto de uma palavra precisa também do contexto.
     // Verbete com o nome por extenso: "Address Resolution Protocol" serve para ARP.
-    const extenso = tipo === 'ler' && noTitulo < 0.5 && noTodo >= 0.5 && ctx && conta(p, palavras(x.d.slice(0, 120))) > 0;
+    const extenso = tipo === 'ler' && /^[A-Z0-9]{2,6}([\s/,-]+(e\s+)?[A-Z0-9]{2,6})*$/.test(pt.a.trim()) && noTitulo < 0.5 && noTodo >= 0.5 && ctx && conta(p, palavras(x.d.slice(0, 120))) > 0;
     if (!extenso && (noTitulo < 0.5 || noTodo < 0.6 || (!ctx && (p.length === 1 || noTitulo < 1)))) continue;
     let nota = noTitulo * 5 + noTodo * 2 + (ctx ? 2 : 0) - Math.min(2, Math.max(0, t.length - p.length - 4) * 0.2) + Math.max(-3, Math.min(3, gosto[x.autor] || 0)) + (x.cit ? Math.min(1, Math.log10(x.cit + 1) / 2) : 0); const por = [];
     if (tipo === 'audio') { if (!x.min || x.min > bloco * 5) nota -= 3; else if (x.min <= bloco) { nota += 2; por.push(`${x.min} min, cabe no seu bloco`); } else { nota -= 1; por.push(`${x.min} min, dá para ouvir em ${Math.ceil(x.min / bloco)} partes`); } }
@@ -424,4 +424,17 @@ export function pedeReforco(perfil, hoje, base, n = 6) {
   for (const [k, q] of [...erros].sort((a, b) => b[1] - a[1])) poe(ativos.get(k).m, k, ativos.get(k).t.nome, `${q} ${q > 1 ? 'erros' : 'erro'} para vencer`);
   for (const m of perfil.materias.filter((x) => x.ativa)) { const p = proximo(m); if (p) poe(m, p.id, p.nome, 'próximo da matéria'); }
   return [...r.values()].slice(0, n);
+}
+// O verbete com o nome exato fala mesmo do assunto? O contexto separa "Escalas" de música de outras escalas.
+export function serveDireto(pagina, assunto, contexto = '') {
+  const { a } = partes(assunto), p = palavras(a).map(raiz), t = palavras(pagina.t), x = palavras(pagina.texto.slice(0, 6000)), c = [...new Set(palavras(contexto).filter((y) => !GENERICAS.has(y)).map(raiz))].filter((y) => !p.includes(y));
+  if (!p.length || /desambigua|pode referir-se a|pode se referir a/i.test(pagina.texto.slice(0, 400)) || !p.some((y) => [...t, ...x.slice(0, 60)].some((z) => z.startsWith(y)))) return false;
+  // Nome próprio do assunto, sem outros significados: "Bioquímica" e "Processo penal" servem mesmo sem citar o contexto.
+  if (t.map(raiz).join() === p.join() && (p.length > 1 || a.length >= 8) && !/outros significados/i.test(pagina.texto.slice(0, 300))) return true;
+  return !c.length || c.some((y) => x.filter((z) => z.startsWith(y)).length >= 2);
+}
+// O texto achado pela pesquisa é da mesma área? "Classificação de risco" de enfermagem não é a de crédito.
+export function mesmaArea(pagina, assunto, contexto = '') {
+  const p = palavras(partes(assunto).a).map(raiz), c = [...new Set(palavras(contexto).filter((y) => !GENERICAS.has(y)).map(raiz))].filter((y) => !p.includes(y)); if (!c.length || serveDireto(pagina, assunto, contexto)) return true;
+  const x = palavras(pagina.t + ' ' + pagina.texto); return c.some((y) => x.filter((z) => z.startsWith(y)).length >= 2);
 }

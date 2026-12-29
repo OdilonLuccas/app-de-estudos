@@ -5,14 +5,18 @@ Servidor em Node.js e telas em JavaScript puro, sem dependências para instalar.
 | Onde | O que faz |
 |---|---|
 | `servidor.mjs` | Gravação dos perfis, notícias e arquivos |
-| `achar.mjs` | Busca em Wikipédia, Wikilivros, podcasts da Apple e OpenAlex |
+| `web/fontes.js` | Busca em Wikipédia, Wikilivros, podcasts da Apple e OpenAlex |
 | `biblioteca.mjs`, `textos.mjs` | PDFs, áudios e pesquisa dentro dos PDFs |
+| `web/montar.js`, `web/montagem.js` | Transforma texto aberto em aula (regras e telas) |
+| `web/local.js` | Gravação sem servidor: navegador e Android |
 | `web/nucleo.js` | Regras puras: rotina, plano, revisões, domínio |
 | `web/app.js` | Telas do dia a dia e ligação entre os módulos |
 | `web/guiada.js`, `centro.js`, `foco.js`, `achar.js`, `laboratorio.js`, `provas.js` | Uma área do app em cada arquivo |
 | `conteudo/*.txt` | Aulas, questões e cartões em texto simples |
 
 Os dados ficam em `~/.local/share/app-estudos` no Linux e em `%APPDATA%\AppEstudos` no Windows.
+
+A versão do navegador fica em `docs/app` e é uma cópia de `web/` gerada na publicação: mude sempre `web/`.
 
 ## Comandos
 

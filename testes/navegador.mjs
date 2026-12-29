@@ -23,5 +23,7 @@ try {
   await passos({ d, u, a, fs, js, cmd, espera, ate, clicar, por, tem, tam, foto, gravado });
   a.deepEqual(falhas, []); console.log(titulo + ': tudo certo');
 } catch (e) { console.error(titulo + ' FALHOU:', e.message, falhas); process.exitCode = 1; }
-finally { c.kill(); s.close(); s.closeAllConnections(); await espera(500); fs.rmSync(d, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); }
+finally { // espera o navegador fechar de verdade; no Windows ele ainda segura arquivos por alguns instantes
+  const fechou = new Promise((r) => c.once('exit', r)); await Promise.race([cmd('Browser.close').catch(() => {}), espera(1500)]); await Promise.race([fechou, espera(3000)]); c.kill(); s.close(); s.closeAllConnections(); await espera(300);
+  try { fs.rmSync(d, { recursive: true, force: true, maxRetries: 10, retryDelay: 300 }); } catch (e) { console.warn('Sobrou uma pasta temporária: ' + e.code); } }
 }

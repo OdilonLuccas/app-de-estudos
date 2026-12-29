@@ -1,5 +1,5 @@
 // Pós e cursos por prova: uma lista de disciplinas e uma triagem que separa o que já sabe do que precisa rever.
-import * as N from '/nucleo.js';
+import * as N from './nucleo.js';
 export function provas(X) {
   const { esc, draw, ir, avisar, salvar, bar, br } = X, hoje = () => N.iso(), mat = (i) => X.P.materias.find((m) => m.id === i);
   let PT = {}, chamada = 0, esp = null; // pontos já buscados nesta sessão

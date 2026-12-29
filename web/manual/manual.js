@@ -1,4 +1,4 @@
-window.voltar = () => { location.href = '/'; return true; }; // botão Voltar do celular
+window.voltar = () => { location.href = './'; return true; }; // botão Voltar do celular
 // Informações para pedir ajuda: versão, sistema e últimos erros. Só saem daqui se a pessoa copiar.
 (async () => { try {
   const v = await (await fetch('/api/versao')).json(), erros = JSON.parse(localStorage.getItem('erros') || '[]'), t = document.querySelector('#r-info'); if (!v.versao) return;

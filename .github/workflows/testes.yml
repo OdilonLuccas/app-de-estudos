@@ -26,7 +26,7 @@ jobs:
       - run: docker compose up -d --build --wait
       - run: |
           curl -sf http://localhost:8095/ | grep -q 'App de estudos'
-          curl -sf -X POST -H 'content-type: application/json' -d '{"nome":"Lia"}' http://localhost:8095/api/perfis > /dev/null
+          curl -sf -X POST -H 'content-type: application/json' -d "$(node -e 'import("./web/nucleo.js").then((n) => console.log(JSON.stringify(n.novoPerfil({ nome: "Lia" }))))')" http://localhost:8095/api/perfis > /dev/null
           docker compose down && docker compose up -d --wait
           curl -sf http://localhost:8095/api/perfis | grep -q Lia
           test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: exemplo.com' http://localhost:8095/api/perfis)" = 403

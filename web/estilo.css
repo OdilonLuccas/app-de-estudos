@@ -126,3 +126,4 @@ a.bt{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;borde
 @media(max-width:900px){.ac-item{display:grid}#tocador{flex-wrap:wrap}}
 .fc-area[aria-pressed=true]{outline:3px solid var(--btn)}.fc-escolha{display:grid;gap:8px;padding:14px 16px;border-radius:14px;background:var(--soft)}#n-res .op small{color:var(--sub)}#n-res:empty{display:none}
 a.mini{color:inherit;display:inline-flex;align-items:center}
+main small a{color:inherit}.mt-cred{display:block;margin-top:14px}

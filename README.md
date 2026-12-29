@@ -5,7 +5,7 @@
 <a href="https://odilonluccas.github.io/app-de-estudos/"><b>Ver a apresentação</b></a> ·
 <a href="https://github.com/OdilonLuccas/app-de-estudos/releases/latest"><b>Baixar</b></a> ·
 <a href="#como-instalar"><b>Instalar</b></a> ·
-<a href="docs/DESENVOLVIMENTO.md"><b>Para quem programa</b></a>
+<a href="docs/DESENVOLVIMENTO.md"><b>Manual para quem quer mexer</b></a>
 </p>
 
 **App de estudos** decide com você o que estudar hoje. Ele olha a sua rotina, o tempo que sobra e o que você já sabe, e mostra **uma tarefa por vez**.
@@ -119,6 +119,13 @@ Abra `http://localhost:8095`. Na Biblioteca, os seus arquivos aparecem em `/mate
 ## Antes de confiar no conteúdo
 
 As aulas e questões são para estudo e **não foram revisadas por professores**. Leis mudam: confira a versão atual. Na área da saúde, siga sempre o protocolo do serviço. Achou um erro? [Conte aqui](https://github.com/OdilonLuccas/app-de-estudos/issues).
+
+## Quer mexer ou melhorar?
+
+O código é aberto. Dá para ajudar corrigindo uma aula, que é um arquivo de texto, ou criando telas novas.
+
+- [Como ajudar](CONTRIBUTING.md): por onde começar e como enviar a mudança.
+- [Manual de desenvolvimento](docs/DESENVOLVIMENTO.md): como o app é montado, regras do código e receitas passo a passo.
 
 ## Licença
 

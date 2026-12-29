@@ -30,6 +30,7 @@ Section
   nsExec::Exec '${PS} "$PLUGINSDIR\parar.ps1" -Pasta "$INSTDIR"'
   Pop $0
   RMDir /r "$INSTDIR\web"
+  RMDir /r "$INSTDIR\servico"
   SetOutPath "$INSTDIR"
   File /r "${PROG}\*.*"
   CreateShortcut "$DESKTOP\App de estudos.lnk" "$WINDIR\System32\wscript.exe" '"$INSTDIR\windows\abrir.vbs"' "$INSTDIR\windows\icone.ico"
@@ -48,6 +49,7 @@ Section "Uninstall"
   nsExec::Exec '${PS} "$PLUGINSDIR\parar.ps1" -Pasta "$INSTDIR"'
   Pop $0
   RMDir /r "$INSTDIR\web"
+  RMDir /r "$INSTDIR\servico"
   RMDir /r "$INSTDIR\node"
   RMDir /r "$INSTDIR\windows"
   Delete "$INSTDIR\*.mjs"

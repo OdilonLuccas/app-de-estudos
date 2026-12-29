@@ -1,2 +1,24 @@
-{ "name": "app-estudos", "version": "0.14.1", "private": true, "type": "module",
-  "scripts": { "abrir": "./abrir.sh", "testar": "node --test testes/nucleo.test.mjs testes/servidor.test.mjs testes/redes.test.mjs", "tudo": "./testes/tudo.sh" } }
+{
+  "name": "app-estudos",
+  "version": "0.15.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "abrir": "./abrir.sh",
+    "servidor": "node servidor.mjs",
+    "testar": "node --test testes/nucleo.test.mjs testes/servidor.test.mjs testes/redes.test.mjs",
+    "tudo": "./testes/tudo.sh",
+    "verificar": "eslint . && prettier --check .",
+    "arrumar": "eslint . --fix && prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3"
+  }
+}

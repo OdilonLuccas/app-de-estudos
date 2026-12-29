@@ -1,6 +1,7 @@
 FROM node:22-alpine
 WORKDIR /app
 COPY package.json *.mjs ./
+COPY servico ./servico
 COPY web ./web
 ENV NODE_ENV=production PORTA=8095 DADOS=/dados MATERIAIS=/materiais ESCUTA=0.0.0.0
 RUN mkdir -p /dados /materiais && chown node:node /dados

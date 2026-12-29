@@ -1,0 +1,14 @@
+web/pdf
+web/*.json
+conteudo
+dist
+desenho
+android
+publico
+docs
+*.md
+*.html
+*.css
+*.yaml
+*.yml
+package-lock.json

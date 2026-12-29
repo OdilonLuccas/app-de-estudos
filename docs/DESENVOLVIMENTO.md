@@ -36,3 +36,7 @@ Edite os arquivos de `conteudo/` e rode o gerador. Não edite `web/trilhas.json`
 `conteudo/pos.txt` e `conteudo/provas.txt` servem para ligar perguntas às aulas de um curso seu. Aqui eles trazem só um exemplo.
 
 O conteúdo de lei traz a data da conferência. Ao corrigir, cite a fonte oficial.
+
+## Teste ao acaso
+
+`node testes/acaso.mjs "" 7 60` clica e escreve ao acaso por 60 segundos, com a semente 7. A mesma semente ajuda a repetir um erro. Com `ALVO=http://localhost:8000/app/`, testa a versão do navegador.

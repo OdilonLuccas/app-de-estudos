@@ -130,7 +130,8 @@ await usar(
     await tem('1. Diga o assunto');
     a.match(await js('document.querySelector("[data-g=\\"ia:texto\\"]").value'), /Um\s+Dois/);
     await js('document.dispatchEvent(new KeyboardEvent("keydown",{key:"k",ctrlKey:true}))');
-    await por('#busca', 'cabos');
+    await por('dialog.ir input', 'cabos');
+    await js('document.querySelector("dialog.ir [data-f=buscartudo]").click()');
     await tem('Aulas');
     await por('#busca', 'texto exemplo');
     await tem('Dentro dos seus PDFs');

@@ -95,6 +95,8 @@ Usamos **funções** nas regras, que não guardam nada, e nas telas, que são m�
 | `web/achar.js`, `web/fontes.js` | Achar material: telas e buscas |
 | `web/noticias.js`, `web/copias.js` | Notícias; cópia do perfil |
 | `web/menu.js`, `web/html.js`, `web/ambiente.js` | Menu; peças de tela; onde o app está rodando |
+| `web/conforto.js`, `web/ouvir.js` | Conforto de leitura; leitura em voz alta |
+| `web/atalhos.js`, `web/sons.js` | Ir ou fazer (Ctrl+K) e atalhos; som de fundo do cronômetro |
 | `web/aula.js` | Leitor de PDF e tocador de áudio |
 | `web/local.js`, `web/cofre.js` | Gravação sem servidor; proteção com código |
 | `conteudo/*.txt` | Aulas, cartões e questões |

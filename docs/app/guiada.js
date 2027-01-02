@@ -161,7 +161,7 @@ export function guiada(ctx) {
         })
         .join(
           '',
-        )}</div></div><section class="etapa ${visto === aulaAtual.i ? '' : 'nova'}" id="etapa">${corpo}</section><div class="row etapa-pe">${pe}${aulaAtual.i && etapa().k !== 'q' && etapa().k !== 'c' && !'qc'.includes(aulaAtual.etapas[aulaAtual.i - 1].k) ? '<button class="alt" data-f="gvolta">Voltar</button>' : ''}</div>`;
+        )}</div>${ctx.ouvir.botoes(true)}</div><section class="etapa ${visto === aulaAtual.i ? '' : 'nova'}" id="etapa" data-ouvir>${corpo}</section><div class="row etapa-pe">${pe}${aulaAtual.i && etapa().k !== 'q' && etapa().k !== 'c' && !'qc'.includes(aulaAtual.etapas[aulaAtual.i - 1].k) ? '<button class="alt" data-f="gvolta">Voltar</button>' : ''}</div>`;
     },
     fimaula() {
       if (!resumoFinal)

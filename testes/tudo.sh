@@ -21,6 +21,6 @@ rodar() {
 }
 export -f rodar
 
-testes=(unidades acaso telas telas-materiais telas-centro telas-guiada telas-lab telas-achar telas-foco telas-provas
+testes=(unidades acaso telas telas-conforto telas-materiais telas-centro telas-guiada telas-lab telas-achar telas-foco telas-provas
   telas-montar telas-web telas-extremos telas-visual)
 printf '%s\n' "${testes[@]}" | xargs -P "${JUNTOS:-$(nproc)}" -I{} bash -c 'rodar {}'

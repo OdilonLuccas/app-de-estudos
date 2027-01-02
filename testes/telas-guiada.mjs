@@ -11,7 +11,12 @@ await usar('Aula guiada', async ({ a, js, cmd, espera, clicar, por, tem, tam, fo
   await clicar('Montar meu plano');
   await tem('Começar aula guiada');
   await foto('g-hoje');
-  await clicar('Começar aula guiada');
+  // Em dia de descanso ou feriado o botão principal abre a aula curta: aqui interessa a completa.
+  await clicar(
+    (await js(`[...document.querySelectorAll('button')].some(b=>b.textContent==='Aula completa')`))
+      ? 'Aula completa'
+      : 'Começar aula guiada',
+  );
   await tem('Por que camadas');
   await foto('g-passo');
   await clicar('Continuar');

@@ -179,7 +179,7 @@ await usar('Uso do dia a dia', async ({ d, a, js, cmd, espera, ate, clicar, por,
     await foto('cel-' + v);
   }
   await clicar('Mais');
-  await js("[...document.querySelectorAll('.op')].find(b=>b.textContent==='Perfil').click()");
+  await js("[...document.querySelectorAll('.blocos button')].find(b=>b.textContent==='Perfil').click()");
   await foto('cel-perfil');
   await clicar('Conta');
   await clicar('Apagar perfil');

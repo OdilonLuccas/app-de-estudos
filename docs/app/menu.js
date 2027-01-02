@@ -1,7 +1,8 @@
 // O menu lateral, que vira barra embaixo no celular.
 import { NO_ANDROID, NO_SITE } from './ambiente.js';
 
-const ICONES = {
+export const ICONES = {
+  conforto: 'M3 19 8 5l5 14M4.7 14h6.6M21 19v-7M18.5 12a3 3.5 0 1 0 0 7 3 3.5 0 0 0 0-7z',
   buscar: 'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.5 15.5 21 21',
   hoje: 'M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19',
   objetivos: 'M5 21V4h13l-3 4 3 4H5',
@@ -51,6 +52,7 @@ const MENU = [
   [
     'fim',
     [
+      ['conforto', 'Conforto', 'pc'],
       ['perfil', 'Perfil', 'pc'],
       ['ajuda', 'Ajuda', 'pc'],
       ['mais', 'Mais', 'cel'],
@@ -82,18 +84,47 @@ export const TELA_ACIMA = {
   fixar: 'praticar',
 };
 
+// Estes itens fazem algo em vez de abrir uma tela.
+const ACOES = new Set(['ajuda', 'conforto']);
+const NOMES_LONGOS = { ajuda: 'Ajuda e manual', conforto: 'Conforto de leitura' };
+const desenho = (destino) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONES[destino]}"/></svg>`;
+const acaoDe = (destino) => (ACOES.has(destino) ? `data-f="${destino}"` : `data-f="ir" data-x="${destino}"`);
+const aparece =
+  (comLaboratorio) =>
+  ([destino]) =>
+    destino !== 'laboratorio' || comLaboratorio;
+
 const itemDoMenu = ([destino, nome, classe = ''], telaAberta) => {
-  const acao = destino === 'ajuda' ? 'data-f="ajuda"' : `data-f="ir" data-x="${destino}"`;
   const atual = destino === (TELA_ACIMA[telaAberta] || telaAberta) ? 'aria-current="page"' : '';
-  return `<button class="${classe}" ${acao} ${atual}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONES[destino]}"/></svg>${nome}</button>`;
+  return `<button class="${classe}" ${acaoDe(destino)} ${atual}>${desenho(destino)}${nome}</button>`;
 };
 
 export function menu({ tela, emFoco, comLaboratorio }) {
   const grupos = MENU.map(([titulo, itens]) => {
-    const visiveis = itens.filter(([destino]) => destino !== 'laboratorio' || comLaboratorio);
+    const visiveis = itens.filter(aparece(comLaboratorio));
     const cabeca = titulo && titulo !== 'fim' ? `<small>${titulo}</small>` : '';
     return `<div class="${titulo === 'fim' ? 'fim' : ''}">${cabeca}${visiveis.map((i) => itemDoMenu(i, tela)).join('')}</div>`;
   });
   const foco = emFoco && tela !== 'foco' ? itemDoMenu(['foco', 'Em foco', 'emfoco'], tela) : '';
   return `<b>App de estudos</b>${foco}${grupos.join('')}`;
 }
+
+/** As telas do menu, [destino, nome], para a caixa Ir ou fazer. */
+export const paginas = (comLaboratorio) =>
+  MENU.flatMap(([, itens]) => itens)
+    .filter(aparece(comLaboratorio))
+    .filter(([destino]) => destino !== 'mais' && !ACOES.has(destino));
+
+/** A tela Mais, do celular: tudo que não cabe na barra de baixo, nos mesmos grupos do menu do computador. */
+export const telaMais = (comLaboratorio) =>
+  `<h1>Mais</h1>${MENU.map(([titulo, itens]) => {
+    const visiveis = itens.filter(([, , onde]) => onde === 'pc').filter(aparece(comLaboratorio));
+    if (!visiveis.length) return '';
+    const nome = titulo === 'fim' ? 'O app' : titulo;
+    return `<section class="stackd">${nome ? `<h2>${nome}</h2>` : ''}<div class="blocos">${visiveis
+      .map(
+        ([destino, rotulo]) =>
+          `<button ${acaoDe(destino)}>${desenho(destino)}${NOMES_LONGOS[destino] || rotulo}</button>`,
+      )
+      .join('')}</div></section>`;
+  }).join('')}`;

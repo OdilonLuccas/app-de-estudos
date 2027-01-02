@@ -12,7 +12,11 @@ import { leitorDeNoticias } from './noticias.js';
 import { copias } from './copias.js';
 import { cifrar, decifrar } from './cofre.js';
 import { NO_ANDROID, NO_SITE, SEM_SERVIDOR } from './ambiente.js';
-import { menu, TELA_ACIMA } from './menu.js';
+import { menu, TELA_ACIMA, telaMais } from './menu.js';
+import { aplicarConforto, conforto, confortoGuardado } from './conforto.js';
+import { atalhos } from './atalhos.js';
+import { ouvir } from './ouvir.js';
+import { sons } from './sons.js';
 import {
   $,
   alterna,
@@ -199,10 +203,7 @@ function entrar({ chave: c, perfil: recebido }) {
   irPara(bloco ? 'foco' : 'hoje');
 }
 function aparencia() {
-  const a = perfil?.ajustes || {};
-  const h = document.documentElement;
-  h.style.fontSize = (a.letra || 16) + 'px';
-  a.tema ? (h.dataset.theme = a.tema) : delete h.dataset.theme;
+  aplicarConforto(perfil?.ajustes);
 }
 const irPara = (v) => {
   const [n, ...a] = v.split(':');
@@ -241,15 +242,17 @@ const relogio = () => {
   const s = Math.ceil(bloco.dur - decorrido());
   return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 };
+// Quanto do anel do cronômetro já passou, de 0 a 100.
+const anel = () => ((decorrido() / bloco.dur) * 100).toFixed(1);
 const minutos = 'min="0" max="600" step="5"';
 
 function guia(g) {
   if (!g) return '';
   if (g.auto)
-    return `<article class="guia">${g.passos.map((p) => `<h3>${escapar(p.t)}</h3><p>${rico(p.x)}</p>`).join('')}${telasDeMontagem.credito(g.fonte)}</article>`;
+    return `${telasDeOuvir.botoes()}<article class="guia" data-ouvir>${g.passos.map((p) => `<h3>${escapar(p.t)}</h3><p>${rico(p.x)}</p>`).join('')}${telasDeMontagem.credito(g.fonte)}</article>`;
   if (g.passos)
-    return `<article class="guia">${g.exs ? '' : `<p>${rico(g.ideia)}</p>`}${g.passos.map((p) => `<h3>${escapar(p.t)}</h3><p>${rico(p.x)}</p>`).join('')}${g.exs ? '' : `<section><h3>Para lembrar</h3><p>${rico(g.macete)}</p></section>`}<section><h3>Exemplo resolvido</h3><p>${rico(g.exemplo.p)}</p><ol>${g.exemplo.passos.map((x) => `<li>${rico(x.replace(/^\d+\. /, ''))}</li>`).join('')}</ol></section>${g.cuidado ? `<section class="alerta"><h3>Cuidado na prova</h3><p>${rico(g.cuidado)}</p></section>` : ''}${g.exs ? `<section><h3>Agora você</h3><ol>${g.exs.map((x) => `<li>${rico(x)}</li>`).join('')}</ol><details><summary>Ver respostas</summary><ol>${g.resp.map((x) => `<li>${rico(x)}</li>`).join('')}</ol></details></section>` : ''}${g.fonte ? `<small>Conferido em ${g.fonte.dia} com o texto oficial: <a href="${escapar(g.fonte.link)}" target="_blank" rel="noopener noreferrer">${escapar(g.fonte.n)}</a>. Lei muda: antes da prova, confira de novo.</small>` : ''}</article>`;
-  return `<article class="guia"><p>${rico(g.ideia)}</p><section><h3>Para lembrar</h3><p>${rico(g.macete)}</p></section></article>`;
+    return `${telasDeOuvir.botoes()}<article class="guia" data-ouvir>${g.exs ? '' : `<p>${rico(g.ideia)}</p>`}${g.passos.map((p) => `<h3>${escapar(p.t)}</h3><p>${rico(p.x)}</p>`).join('')}${g.exs ? '' : `<section><h3>Para lembrar</h3><p>${rico(g.macete)}</p></section>`}<section><h3>Exemplo resolvido</h3><p>${rico(g.exemplo.p)}</p><ol>${g.exemplo.passos.map((x) => `<li>${rico(x.replace(/^\d+\. /, ''))}</li>`).join('')}</ol></section>${g.cuidado ? `<section class="alerta"><h3>Cuidado na prova</h3><p>${rico(g.cuidado)}</p></section>` : ''}${g.exs ? `<section><h3>Agora você</h3><ol>${g.exs.map((x) => `<li>${rico(x)}</li>`).join('')}</ol><details><summary>Ver respostas</summary><ol>${g.resp.map((x) => `<li>${rico(x)}</li>`).join('')}</ol></details></section>` : ''}${g.fonte ? `<small>Conferido em ${g.fonte.dia} com o texto oficial: <a href="${escapar(g.fonte.link)}" target="_blank" rel="noopener noreferrer">${escapar(g.fonte.n)}</a>. Lei muda: antes da prova, confira de novo.</small>` : ''}</article>`;
+  return `${telasDeOuvir.botoes()}<article class="guia" data-ouvir><p>${rico(g.ideia)}</p><section><h3>Para lembrar</h3><p>${rico(g.macete)}</p></section></article>`;
 }
 const PASSOS = () => [
   [
@@ -368,6 +371,7 @@ function montar() {
   const pf = nucleo.novoPerfil({
     planos,
     nome: x.nome.trim(),
+    ajustes: { letra: 16, tema: '', ...confortoGuardado() },
     objetivos: x.obj,
     bloco: x.trava.includes('Me distraio fácil') ? Math.min(15, +x.bloco) : +x.bloco,
     jeito: x.jeito,
@@ -417,11 +421,10 @@ const telas = {
   entrada: () =>
     pedir
       ? `<h1>${escapar(pedir.nome)}</h1><label>Senha<input type="password" id="senha" autocomplete="off"></label><div class="row"><button class="go" data-f="senhaok">Entrar</button><button class="alt" data-f="voltarlista">Voltar</button></div>`
-      : `<h1>Quem vai estudar?</h1>${lista.length ? `<div>${lista.map((p) => `<div class="li"><h3>${escapar(p.nome)}</h3><button class="go" data-f="entrar" data-x="${p.id}">Entrar</button></div>`).join('')}</div>` : '<p>Crie o primeiro perfil. São seis perguntas rápidas, e tudo pode mudar depois.</p>'}${NO_SITE ? '<p>É grátis e não pede cadastro. O que você escreve fica só neste navegador.</p>' : ''}<button class="${lista.length ? 'alt' : 'go'}" data-f="novo">Criar perfil</button>${NO_ANDROID ? '<button class="alt" data-f="ir" data-x="juntar">Trazer do computador</button>' : ''}<div class="fields"><label>Trazer de uma cópia guardada<input type="file" id="trazer" accept=".json,.txt,application/json,text/plain"></label></div>`,
+      : `<h1>Quem vai estudar?</h1>${lista.length ? `<div>${lista.map((p) => `<div class="li"><h3>${escapar(p.nome)}</h3><button class="go" data-f="entrar" data-x="${p.id}">Entrar</button></div>`).join('')}</div>` : '<p>Crie o primeiro perfil. São seis perguntas rápidas, e tudo pode mudar depois.</p>'}${NO_SITE ? '<p>É grátis e não pede cadastro. O que você escreve fica só neste navegador.</p>' : ''}<button class="${lista.length ? 'alt' : 'go'}" data-f="novo">Criar perfil</button><button class="alt" data-f="conforto">Conforto de leitura</button>${NO_ANDROID ? '<button class="alt" data-f="ir" data-x="juntar">Trazer do computador</button>' : ''}<div class="fields"><label>Trazer de uma cópia guardada<input type="file" id="trazer" accept=".json,.txt,application/json,text/plain"></label></div>`,
   juntar: () =>
     `<h1>Conectar ao computador</h1><p>No computador, abra o app em Perfil e toque em <b>Conectar celular</b>. Os dois precisam estar no mesmo Wi-Fi.</p><div class="stackd"><label>Endereço<input id="j-end" inputmode="decimal" autocomplete="off" placeholder="192.168.0.10" value="${escapar(localStorage.getItem('pc') || '')}"></label><label>Código<input id="j-cod" autocapitalize="characters" autocomplete="off" maxlength="12"></label></div><div class="row"><button class="go" data-f="juntarok">Juntar agora</button><button class="alt" data-f="ir" data-x="${perfil ? 'perfil:aparelhos' : 'entrada'}">Voltar</button></div>`,
-  mais: () =>
-    `<h1>Mais</h1><div class="stackd">${[['buscar', 'Buscar'], ['meufoco', 'Meu foco'], ['objetivos', 'Objetivos'], ...(SEM_SERVIDOR ? [] : [['biblioteca', 'Biblioteca']]), ...(NO_ANDROID ? [] : [['achar', 'Achar material']]), ...(telasDeFoco.menuLab() ? [['laboratorio', 'Laboratório']] : []), ['painel', 'Progresso'], ...(NO_SITE ? [] : [['noticias', 'Notícias']]), ['perfil', 'Perfil']].map(([v, x]) => `<button class="op" data-f="ir" data-x="${v}">${x}</button>`).join('')}<button class="op" data-f="ajuda">Ajuda e manual</button></div>`,
+  mais: () => telaMais(telasDeFoco.menuLab()),
   biblioteca() {
     if (pastaAberta)
       return `<h1>Escolha a pasta</h1><p>${escapar(pastaAberta.pasta)}</p><div class="row"><button class="go" data-f="usarpasta">Usar esta pasta</button><button class="alt" data-f="pasta" data-x="${escapar(pastaAberta.acima)}">Subir</button><button class="alt" data-f="fecharpasta">Cancelar</button></div><div class="stackd">${pastaAberta.pastas.map((x) => `<button class="op" data-f="subpasta" data-x="${escapar(x)}">${escapar(x)}</button>`).join('')}</div>`;
@@ -492,7 +495,7 @@ ${pdfs.length > 1 ? `<div class="row">${pdfs.map((x, i) => `<button class="chip"
         ? `<h2 class="tit">Nenhuma matéria com assunto pendente</h2><div class="row"><button class="go" data-f="ir" data-x="meufoco">Escolher um foco</button><button class="alt" data-f="ir" data-x="adicionar">Adicionar matéria</button></div>`
         : t.tipo === 'revisar'
           ? `<p>${energia === 'leve' ? 'Algo leve, que você já viu' : 'Comece relembrando'}</p><h2 class="tit">${t.n} ${t.n > 1 ? 'revisões rápidas' : 'revisão rápida'}</h2><p>Cerca de ${t.min} min. Tente lembrar antes de ver a resposta.</p><div class="row"><button class="go" data-f="revisar" data-x="${t.n}">Começar</button><button class="alt" data-f="energia" data-x="bem">Prefiro matéria nova</button></div>`
-          : `<p>${parado ? 'Nada obrigatório agora. Se quiser:' : t.tipo === 'relembrar' ? 'Algo leve, que você já viu' : 'O que estudo agora?'}</p><h2 class="tit">${escapar(t.nome)}</h2><p>${escapar(m.nome)}</p><div class="row">${telasDeAula.temAula(t.topico) ? `<button class="${parado ? 'alt' : 'go'}" data-f="guiar" data-x="${t.materia}:${t.topico}${t.min <= 10 ? ':curta' : ''}">Começar aula guiada</button>${t.min > 10 ? `<button class="alt" data-f="guiar" data-x="${t.materia}:${t.topico}:curta">Versão curta</button>` : ''}<button class="alt" data-f="focar" data-x="${t.min}">Só o cronômetro, ${t.min} min</button>` : `${m.pasta && !SEM_SERVIDOR && perfil.biblioteca ? `<button class="${parado ? 'alt' : 'go'}" data-f="aulaja" data-x="${t.min}">Abrir a aula e começar</button><button class="alt" data-f="focar" data-x="${t.min}">Só o cronômetro, ${t.min} min</button>` : `${NO_ANDROID ? '' : `<button class="${parado ? 'alt' : 'go'}" data-f="mtabrir" data-x="${t.materia}:${t.topico}">${t.nome === 'Primeiro assunto' ? 'Montar os assuntos' : 'Montar aula'} com a internet</button>`}<button class="${parado || !NO_ANDROID ? 'alt' : 'go'}" data-f="focar" data-x="${t.min}">${NO_ANDROID ? 'Começar' : 'Só o cronômetro,'} ${t.min} min</button>`}${t.min > 5 ? '<button class="alt" data-f="focar" data-x="5">Só 5 minutos</button>' : ''}`}</div>`;
+          : `<p>${parado ? 'Nada obrigatório agora. Se quiser:' : t.tipo === 'relembrar' ? 'Algo leve, que você já viu' : 'O que estudo agora?'}</p><h2 class="tit">${escapar(t.nome)}</h2><p>${escapar(m.nome)}</p><div class="row">${telasDeAula.temAula(t.topico) ? `<button class="${parado ? 'alt' : 'go'}" data-f="guiar" data-x="${t.materia}:${t.topico}${t.min <= 10 ? ':curta' : ''}">Começar aula guiada</button>${t.min > 10 ? `<button class="alt" data-f="guiar" data-x="${t.materia}:${t.topico}:curta">Versão curta</button>` : `<button class="alt" data-f="guiar" data-x="${t.materia}:${t.topico}">Aula completa</button>`}<button class="alt" data-f="focar" data-x="${t.min}">Só o cronômetro, ${t.min} min</button>` : `${m.pasta && !SEM_SERVIDOR && perfil.biblioteca ? `<button class="${parado ? 'alt' : 'go'}" data-f="aulaja" data-x="${t.min}">Abrir a aula e começar</button><button class="alt" data-f="focar" data-x="${t.min}">Só o cronômetro, ${t.min} min</button>` : `${NO_ANDROID ? '' : `<button class="${parado ? 'alt' : 'go'}" data-f="mtabrir" data-x="${t.materia}:${t.topico}">${t.nome === 'Primeiro assunto' ? 'Montar os assuntos' : 'Montar aula'} com a internet</button>`}<button class="${parado || !NO_ANDROID ? 'alt' : 'go'}" data-f="focar" data-x="${t.min}">${NO_ANDROID ? 'Começar' : 'Só o cronômetro,'} ${t.min} min</button>`}${t.min > 5 ? '<button class="alt" data-f="focar" data-x="5">Só 5 minutos</button>' : ''}`}</div>`;
     const w = nucleo.semana(perfil, h);
     const pz = telasDoCentro.prazosHoje();
     const G = [telasDeAula.aberta()].find((x) => x && (!materiaPorId(x.materia) || materiaPorId(x.materia).ativa));
@@ -523,7 +526,7 @@ ${versaoNova ? `<div class="row"><span>Saiu a versão ${escapar(versaoNova.versa
     ].filter(Boolean);
     const cx = bloco.fim
       ? `<h1>${decorrido() >= bloco.dur ? 'Tempo completo!' : 'Boa, isso já conta.'}</h1><p>Foram ${Math.max(1, Math.round(decorrido() / 60))} min. ${tp?.feito ? 'Você relembrou este assunto.' : m?.tipo === 'aulas' ? 'Terminou esta aula?' : 'Já dá para passar ao próximo assunto?'}</p><div class="row">${tp?.feito ? '<button class="go" data-f="registrar">Salvar</button>' : '<button class="go" data-f="registrar" data-x="1">Sim, terminei</button><button class="alt" data-f="registrar">Ainda falta</button>'}<button class="alt" data-f="descartar">Não contar</button></div>`
-      : `<p>${escapar(m?.nome)}</p><h2>${escapar(bloco.nome)}</h2><div class="t" id="t">${relogio()}</div><div class="row"><button class="go" data-f="pausa">${bloco.ini ? 'Pausar' : 'Continuar'}</button><button class="alt" data-f="parar">Parar aqui</button></div>${arqAula() ? '<button class="alt" data-f="aulafoco">Abrir o material</button>' : ''}<p>Parar antes também conta.</p>`;
+      : `<p>${escapar(m?.nome)}</p><h2>${escapar(bloco.nome)}</h2><div class="anel"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56"/><circle id="anel" cx="60" cy="60" r="56" pathLength="100" stroke-dashoffset="${anel()}"/></svg><div class="t" id="t" role="timer">${relogio()}</div></div><div class="row"><button class="go" data-f="pausa">${bloco.ini ? 'Pausar' : 'Continuar'}</button><button class="alt" data-f="parar">Parar aqui</button>${document.fullscreenEnabled ? `<button class="alt" data-f="cheia">${document.fullscreenElement ? 'Sair da tela cheia' : 'Tela cheia'}</button>` : ''}</div>${telasDeSons.controles()}${arqAula() ? '<button class="alt" data-f="aulafoco">Abrir o material</button>' : ''}<p>Parar antes também conta.</p>`;
     return `<section class="focus lado">${cx}</section><label>Anotação deste assunto<textarea class="papel" rows="4" data-g="nf" placeholder="Escreva com suas palavras. Linha com pergunta :: resposta pode virar cartão.">${escapar(telasDoCentro.notaFoco())}</textarea></label>${g ? guia(g) : dicas.length ? `<section class="stackd"><h2>Como fazer</h2>${dicas.map((x) => `<p>${x}</p>`).join('')}</section>` : ''}`;
   },
   rodada() {
@@ -538,7 +541,7 @@ ${versaoNova ? `<div class="row"><span>Saiu a versão ${escapar(versaoNova.versa
       };
       return `${topo}<small>${escapar(x.nome)}</small><button class="card" id="cartao" data-f="virar">${escapar(rodadaAtual.vira ? x.r : x.p)}<small>${rodadaAtual.vira ? escapar(x.p) : 'Pense na resposta e toque para ver'}</small></button>${rodadaAtual.vira ? `<p>Você lembrou?</p><div class="row"><button class="chip" data-f="nota" data-x="0">Não: volta ${d(0)}</button><button class="chip" data-f="nota" data-x="1">Quase: volta ${d(1)}</button><button class="chip" data-f="nota" data-x="2">Sim: volta ${d(2)}</button></div>` : ''}`;
     }
-    return `${topo}${x.texto ? `<p class="guia">${escapar(x.texto)}</p>` : ''}<h2>${escapar(x.p)}</h2><div class="stackd">${rodadaAtual.ordem.map((k) => `<button class="op ${rodadaAtual.resp == null ? '' : k === 0 ? 'ok' : k === rodadaAtual.resp ? 'no' : ''}" data-f="responder" data-x="${k}" ${rodadaAtual.resp == null ? '' : 'disabled'}>${escapar(x.o[k])}</button>`).join('')}</div>${rodadaAtual.resp == null ? '' : `<div class="stackd" role="status"><h3>${rodadaAtual.resp === 0 ? 'Certo!' : 'Ainda não. Foi para o caderno de erros.'}</h3><p>${escapar(x.e)}</p></div><button class="go" id="prox" data-f="seguir">${rodadaAtual.i + 1 < rodadaAtual.fila.length ? 'Próxima' : 'Concluir'}</button>${ruim(x)}`}`;
+    return `${topo}${x.texto ? `<p class="guia">${escapar(x.texto)}</p>` : ''}<h2 class="perg">${escapar(x.p)}</h2><div class="stackd letras">${rodadaAtual.ordem.map((k) => `<button class="op ${rodadaAtual.resp == null ? '' : k === 0 ? 'ok' : k === rodadaAtual.resp ? 'no' : ''}" data-f="responder" data-x="${k}" ${rodadaAtual.resp == null ? '' : 'disabled'}>${escapar(x.o[k])}</button>`).join('')}</div>${rodadaAtual.resp == null ? '' : `<div class="stackd" role="status"><h3>${rodadaAtual.resp === 0 ? 'Certo!' : 'Ainda não. Foi para o caderno de erros.'}</h3><p>${escapar(x.e)}</p></div><button class="go" id="prox" data-f="seguir">${rodadaAtual.i + 1 < rodadaAtual.fila.length ? 'Próxima' : 'Concluir'}</button>${ruim(x)}`}`;
   },
   fixar: () =>
     `<section class="focus"><h1>Estudo registrado</h1><p>Quer fixar com 3 questões de ${escapar(fixar.nome)}? Leva uns 2 minutos.</p><div class="row"><button class="go" data-f="praticar" data-x="${fixar.id}:3">Fazer 3 questões</button><button class="alt" data-f="ir" data-x="hoje">Agora não</button></div></section>`,
@@ -557,23 +560,7 @@ ${!r.livre && (!c || c.cada > 2) ? `<div class="sem"><small></small><small>Minut
           'bloco',
           [10, 15, 25, 40, 50].map((x) => [x, x + ' min']),
           perfil.bloco,
-        )}<small>Jeito de aprender</small>${chips('jeito', iguais(Object.keys(DICA_DO_JEITO)), perfil.jeito)}<small>O que mais atrapalha</small>${chips('trava', iguais(Object.keys(DICA_DA_TRAVA)), perfil.trava || [])}</section><section class="stackd"><h2>Aparência</h2><small>Tamanho da letra</small>${chips(
-          'letra',
-          [
-            [16, 'Normal'],
-            [18, 'Grande'],
-            [20, 'Maior'],
-          ],
-          perfil.ajustes.letra,
-        )}<small>Cores</small>${chips(
-          'tema',
-          [
-            ['', 'Automático'],
-            ['light', 'Claro'],
-            ['dark', 'Escuro'],
-          ],
-          perfil.ajustes.tema,
-        )}</section>`,
+        )}<small>Jeito de aprender</small>${chips('jeito', iguais(Object.keys(DICA_DO_JEITO)), perfil.jeito)}<small>O que mais atrapalha</small>${chips('trava', iguais(Object.keys(DICA_DA_TRAVA)), perfil.trava || [])}</section><section class="stackd"><h2>Aparência</h2>${telasDeConforto.pecas()}</section>`,
       aparelhos: () =>
         `${NO_SITE ? '<section class="stackd"><h2>Onde ficam seus dados</h2><p>Só neste navegador, neste aparelho. Se você limpar os dados do navegador, eles somem: guarde uma cópia de vez em quando.</p><p>Para abrir como aplicativo, use no menu do navegador a opção <b>Instalar</b> ou <b>Adicionar à tela inicial</b>.</p></section>' : `<section class="stackd"><h2>${NO_ANDROID ? 'Computador e celular' : 'Celular'}</h2>${NO_ANDROID ? '<p>Junta os estudos feitos aqui e no computador. Nada se perde.</p><button class="go" data-f="ir" data-x="juntar">Juntar com o computador</button>' : conexaoDoCelular ? `<p>No celular, toque em <b>Trazer do computador</b> ou <b>Juntar com o computador</b> e digite:</p><p>Endereço</p><p class="codigo">${conexaoDoCelular.enderecos.map(escapar).join(' ou ') || 'Sem rede: ligue o Wi-Fi'}</p><p>Código</p><p class="codigo">${escapar(conexaoDoCelular.codigo)}</p><small>Vale por 10 minutos, e só na sua rede.</small><div><button class="alt" data-f="desligarcel">Já terminei</button></div>` : '<p>Leva este perfil para o celular e junta o que você estudou nos dois.</p><button class="go" data-f="ligarcel">Conectar celular</button>'}${NO_ANDROID ? `<label class="top1"><input type="checkbox" data-c="lembrete" ${perfil.ajustes.lembrete === false ? '' : 'checked'}><span>Avisar na hora de estudar</span></label>` : ''}</section>`}<section class="stackd"><h2>Cópia de segurança</h2><p>Guarda tudo deste perfil em um arquivo. Para usar, escolha o arquivo na tela "Quem vai estudar?".</p><div><button class="alt" data-f="copia">Guardar uma cópia</button></div></section>${NO_ANDROID ? '' : '<section class="stackd"><h2>Usar em dois aparelhos</h2><ol><li>No primeiro aparelho, toque em <b>Guardar uma cópia</b> e mande o arquivo para o outro.</li><li>No outro, abra o app e escolha o arquivo em "Quem vai estudar?".</li><li>Depois, para juntar o que estudou nos dois, traga a cópia mais nova aqui embaixo.</li></ol><label>Juntar com uma cópia<input type="file" id="juntarcopia" accept=".json,.txt,application/json,text/plain"></label></section>'}`,
       conta: () =>
@@ -592,13 +579,41 @@ ${!r.livre && (!c || c.cada > 2) ? `<div class="sem"><small></small><small>Minut
   },
 };
 
+// Redesenhar troca os botões por outros iguais. Sem isto, quem usa o teclado voltaria ao começo da página a cada toque.
+const focoAtual = () => {
+  const e = document.activeElement;
+  const dentro = e?.closest?.('#nav') ? '#nav' : e?.closest?.('#m') ? '#m' : '';
+  return dentro && e.dataset.f ? { dentro, f: e.dataset.f, x: e.dataset.x, tela: document.body.dataset.tela } : null;
+};
+function devolverFoco(antes) {
+  if (!antes) return;
+  const igual = [...document.querySelectorAll(`${antes.dentro} [data-f="${antes.f}"]`)].find(
+    (b) => b.dataset.x === antes.x && !b.disabled,
+  );
+  if (igual) return igual.focus({ preventScroll: true });
+  // A tela mudou: o foco vai para o título dela, e o leitor de tela diz onde a pessoa está.
+  if (antes.tela === tela) return;
+  const titulo = $('#m h1') || $('#m h2');
+  if (!titulo) return;
+  titulo.tabIndex = -1;
+  titulo.focus({ preventScroll: true });
+}
+const nomeDaTela = () => {
+  const titulo = perfil && $('#m h1')?.textContent.trim();
+  return titulo ? `${titulo.slice(0, 60)} · App de estudos` : 'App de estudos';
+};
 function desenhar() {
+  const antes = focoAtual();
   const nav = $('#nav');
   const fora = !perfil;
   nav.classList.toggle('fora', fora);
   if (!fora) nav.innerHTML = menu({ tela, emFoco: !!bloco, comLaboratorio: telasDeFoco.menuLab() });
   $('#m').innerHTML = telas[tela](...argumentos);
-  document.title = 'App de estudos';
+  document.body.dataset.tela = tela;
+  document.title = nomeDaTela();
+  devolverFoco(antes);
+  telasDeSons.acertar();
+  telasDeOuvir.depois(tela);
   telasDeAula.depois(tela, argumentos);
   telasDoLaboratorio.depois(tela, argumentos);
   telasDeProvas.depois(tela, argumentos);
@@ -641,6 +656,8 @@ const contexto = {
   },
   temPc: !SEM_SERVIDOR,
   temRede: !NO_ANDROID,
+  paraRever: () => nucleo.devidos(perfil, nucleo.iso(), bancoDeQuestoes()).length,
+  comLaboratorio: () => telasDeFoco.menuLab(),
   hoje: () => nucleo.iso(),
   abertos,
   escapar,
@@ -693,6 +710,11 @@ const telasDeMaterial = achador(contexto);
 const telasDeMontagem = montador(contexto);
 const telasDeNoticias = leitorDeNoticias(contexto);
 const copiasDoPerfil = copias(contexto);
+const telasDeConforto = conforto(contexto);
+const telasDeAtalhos = atalhos(contexto);
+const telasDeOuvir = ouvir(contexto);
+const telasDeSons = sons(contexto);
+contexto.ouvir = telasDeOuvir;
 contexto.telasDeMaterial = telasDeMaterial;
 contexto.telasDeMontagem = telasDeMontagem;
 // Cada módulo devolve { telas, acoes }. Os nomes não podem se repetir entre eles.
@@ -706,6 +728,10 @@ const MODULOS = [
   telasDeMontagem,
   telasDeNoticias,
   copiasDoPerfil,
+  telasDeConforto,
+  telasDeAtalhos,
+  telasDeOuvir,
+  telasDeSons,
 ];
 Object.assign(telas, ...MODULOS.map((modulo) => modulo.telas));
 const porTrilha = (t, plano) => {
@@ -769,6 +795,7 @@ const encerrar = () => {
   bloco.ini = null;
   bloco.fim = true;
   guardarFoco();
+  if (document.fullscreenElement) document.exitFullscreen();
   irPara('foco');
 };
 
@@ -1078,6 +1105,15 @@ const acoes = {
     location.href = 'manual.html';
   },
   ir: irPara,
+  buscartudo: (x) => {
+    telasDoCentro.procurarPor(x);
+    irPara('buscar');
+  },
+  cheia: async () => {
+    if (document.fullscreenElement) await document.exitFullscreen();
+    else await document.documentElement.requestFullscreen();
+    desenhar();
+  },
   energia: (x) => {
     energia = x;
     desenhar();
@@ -1287,16 +1323,6 @@ const acoes = {
     perfil.jeito = alterna(perfil.jeito, x);
     mudou();
   },
-  letra: (x) => {
-    perfil.ajustes.letra = +x;
-    aparencia();
-    mudou();
-  },
-  tema: (x) => {
-    perfil.ajustes.tema = x;
-    aparencia();
-    mudou();
-  },
   maisdata: () => {
     const nome = $('#d-nome').value.trim();
     const data = $('#d-data').value;
@@ -1372,13 +1398,29 @@ document.addEventListener('input', (ev) => {
   const k = ev.target.dataset.n;
   if (k) novo[k] = ev.target.value;
   if (k === 'outras') $('#n-fim').innerHTML = fimNovo();
+  if ('volume' in ev.target.dataset) telasDeSons.volume(ev.target.value);
   if (ev.target.dataset.g) telasDoCentro.digitar(ev.target);
 });
 document.addEventListener('keydown', (ev) => {
   if (perfil && (ev.ctrlKey || ev.metaKey) && ev.key.toLowerCase() === 'k') {
     ev.preventDefault();
-    return irPara('buscar');
+    return acoes.irfazer();
   }
+  const escrevendo = /INPUT|TEXTAREA|SELECT/.test(ev.target.tagName);
+  const comTecla = ev.ctrlKey || ev.metaKey || ev.altKey;
+  if (document.querySelector('dialog[open]') || comTecla) return;
+  if (perfil && ev.key === '?' && !escrevendo) return acoes.verteclas();
+  if (perfil && ev.key === ' ' && !/INPUT|TEXTAREA|SELECT|BUTTON|SUMMARY|AUDIO/.test(ev.target.tagName)) {
+    const b = tela === 'foco' && !bloco?.fim ? $('[data-f=pausa]') : $('#m .card');
+    if (b) {
+      ev.preventDefault();
+      return b.click();
+    }
+  }
+  // No cartão virado, 1, 2 e 3 dizem se lembrou.
+  const lembrou =
+    /^[123]$/.test(ev.key) && !escrevendo && $(`#m :is([data-f=nota],[data-f=gnota])[data-x="${ev.key - 1}"]`);
+  if (lembrou) return lembrou.click();
   if (
     (perfil &&
       ['sessao', 'rodada', 'prova', 'recordar'].includes(tela) &&
@@ -1460,6 +1502,7 @@ setInterval(() => {
     return encerrar();
   }
   if ($('#t')) $('#t').textContent = relogio();
+  $('#anel')?.setAttribute('stroke-dashoffset', anel());
   document.title = `${relogio()} · ${bloco.nome}`;
 }, 500);
 let hojeVisto = nucleo.iso();

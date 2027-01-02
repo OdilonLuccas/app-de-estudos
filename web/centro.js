@@ -1187,6 +1187,9 @@ ${n.porMateria.length ? `<section class="stackd"><h2>Por matéria, nos últimos 
     abrir,
     material,
     prazosHoje,
+    procurarPor: (x) => {
+      busca = x;
+    },
     achados,
     notaFoco: () =>
       ctx.perfil.notas.find((x) => x.materia === ctx.bloco.materia && x.topico === ctx.bloco.topico)?.texto || '',

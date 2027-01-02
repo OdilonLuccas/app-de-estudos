@@ -45,6 +45,12 @@ As perguntas usam definições reais de termos do assunto. Se alguma ficar estra
 
 Ele usa só frases do próprio texto e dos verbetes ligados a ele, com a fonte sempre indicada. Não usa inteligência artificial, então nada é inventado, mas ninguém revisa: confira antes de usar em prova ou trabalho.
 
+## Do jeito que for melhor para você ler
+
+Toque em **Aa**, no alto: dá para aumentar tudo, reforçar o contraste, separar mais as linhas, trocar a letra e tirar o movimento. Cada aula também pode ser **ouvida**, com a frase da vez marcada, e há **sons de fundo** para se concentrar.
+
+Aperte **Ctrl + K** e escreva o que quer: abrir uma tela, achar um assunto ou começar a estudar.
+
 ## Encontre vídeos, áudios e textos
 
 O app procura pelo seu assunto e coloca na frente o que cabe no seu tempo. Podcasts tocam ali mesmo. Dizer "Não serve" melhora as próximas sugestões.
